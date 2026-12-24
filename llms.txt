@@ -1,0 +1,57 @@
+# Brillante Engineers
+
+> Engineering design company with offices in Lahore (head office) and Karachi, Pakistan. FEED, basic and detailed engineering, 3D modelling and EPC proposal support for oil and gas, petrochemical, chemical and power plants.
+
+Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Office +92 21 34832916.
+
+## Company
+
+- [Brillante Engineers](https://www.brillante-engineers.com/): Engineering design company in Lahore and Karachi for oil and gas, petrochemical, chemical and power plants.
+- [About](https://www.brillante-engineers.com/about/): Who Brillante Engineers are, how they work, quality, industries and offices.
+- [Contact](https://www.brillante-engineers.com/contact/): Enquiry form, phone numbers and the Lahore and Karachi offices.
+- [Privacy policy](https://www.brillante-engineers.com/privacy/): What the website collects and how it is kept.
+- [Accessibility statement](https://www.brillante-engineers.com/accessibility/): How the website is built and checked for accessibility, and how to report a problem.
+
+## Services
+
+- [Services](https://www.brillante-engineers.com/services/): The nine engineering disciplines, project support, procurement support and quality.
+- [Process Engineering](https://www.brillante-engineers.com/services/process-engineering/): Process design from concept selection and FEED to simulation, heat and material balances, PFDs, P&IDs, flare network analysis and field engineering.
+- [Piping Engineering](https://www.brillante-engineers.com/services/piping-engineering/): Piping engineering from plot plans and conceptual layouts to isometrics, CAESAR II stress analysis, pipe supports, 3D models and as-built drawings.
+- [Mechanical and Static Equipment](https://www.brillante-engineers.com/services/mechanical-engineering/): Design of pressure vessels, drums, columns, TEMA heat exchangers and storage tanks, with technical specifications, field engineering and as-built records.
+- [Pipeline Engineering](https://www.brillante-engineers.com/services/pipeline-engineering/): Pipeline engineering for oil and gas projects, including pipeline design, network hydraulics, flowlines and trunk lines, alongside the piping team.
+- [Electrical Engineering](https://www.brillante-engineers.com/services/electrical-engineering/): Electrical design for plants, from hazardous area classification, single line diagrams and substations to lighting, earthing and cathodic protection.
+- [Instrumentation and Controls](https://www.brillante-engineers.com/services/instrumentation-control-engineering/): Instrumentation and control design: process control, ESD and fire and gas systems, PLC and SCADA, field instruments, control rooms and FAT and SAT.
+- [Civil and Structure](https://www.brillante-engineers.com/services/civil-structural-engineering/): Civil and structural design for industrial plants: site grading, foundations, steel and concrete structures, pipe racks, tank dikes and flare stacks.
+- [3D Modelling](https://www.brillante-engineers.com/services/3d-modelling/): 3D plant modelling in E3D, SP3D, CADWorx and AutoCAD Plant 3D, plus point cloud models, for oil and gas, petrochemical and power facilities.
+- [EPC Proposal Support](https://www.brillante-engineers.com/services/epc-proposal-support/): Pre-bid engineering for EPC contractors: ITB review, FEED verification, simulations, P&IDs, vendor quotes, bid evaluation, cost estimates and compilation.
+
+## Projects
+
+- [Major projects](https://www.brillante-engineers.com/projects/): Gas processing, well test, manifold, flowline and trunk line projects shown as 3D models.
+
+## News
+
+- [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [Working with a Lahore design office from the Gulf: standards, time zones and deliverables](https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/): What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.
+- [From point cloud to 3D model: laser scanning for brownfield revamps](https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/): How laser scan data supports brownfield tie-ins and clash checks in E3D and Smart 3D, what accuracy to specify, and where scan-based models still mislead.
+- [Oil trunk line engineering: pressure, surge, pigging and leak detection](https://www.brillante-engineers.com/news/oil-trunk-line-engineering-asme-b31-4/): How an oil trunk line is engineered to the ASME liquid pipeline code: wall thickness, pressure profile, surge, pigging, hydrotest and leak detection.
+- [Well manifolds and flowlines for multi-well pads](https://www.brillante-engineers.com/news/well-manifolds-flowlines-multi-well-pads/): How to size flowlines and lay out a well manifold on a multi-well pad: erosional velocity, pressure ratings, chokes, test headers and spare slots.
+- [Fired heater engineering basics for operators](https://www.brillante-engineers.com/news/fired-heater-engineering-basics/): Draft, excess air, burners, tube temperature and the API standards behind them, with the operating numbers engineers check on a fired heater.
+- [Hazardous area classification: how zones are set and what they decide](https://www.brillante-engineers.com/news/hazardous-area-classification-zones-explained/): How release grades, ventilation and gas properties set the three gas zones under IEC and API practice, and how the zones drive electrical equipment selection.
+- [What a good pressure vessel calculation package contains](https://www.brillante-engineers.com/news/pressure-vessel-calculation-package-pv-elite/): The loads, checks and reports a pressure vessel design package to ASME Section VIII should include, and what to look for when reviewing PV Elite output.
+- [Pipe stress analysis with CAESAR II: which lines need it and why](https://www.brillante-engineers.com/news/pipe-stress-analysis-caesar-ii-which-lines/): Which lines need pipe stress analysis under the ASME process piping code, how critical line lists differ, how far hot pipe grows and what CAESAR II checks.
+- [How EPC contractors use proposal engineering to win bids](https://www.brillante-engineers.com/news/epc-proposal-engineering-win-bids/): From ITB review to basis of estimate: the engineering an EPC contractor does in a tender, the AACE class a bid needs, and how vendor quotes are checked.
+- [FEED or detailed engineering: what an operator should get at each stage](https://www.brillante-engineers.com/news/feed-or-detailed-engineering/): What a FEED package contains, what detailed engineering adds, the AACE estimate class at each stage, and what an incomplete FEED costs a plant project.
+- [Designing an amine sweetening unit: the choices that decide performance](https://www.brillante-engineers.com/news/amine-sweetening-unit-design/): How an amine sweetening unit works and the design choices that make it meet spec: solvent, lean amine temperature, loading, regeneration and foaming.
+- [TEG gas dehydration for large trains: design choices that matter](https://www.brillante-engineers.com/news/teg-gas-dehydration-design/): How to design TEG gas dehydration: lean glycol purity, circulation rate, contactor trays and sizing, reboiler limits and BTEX control, with a worked example.
+- [Electrical engineering for a process plant: from load list to energisation](https://www.brillante-engineers.com/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/): How a plant’s electrical load list becomes transformer sizes, which system studies test them, why motor starting can decide, and what to check before power on.
+- [Industrial engineering for an existing plant: how to debottleneck before buying equipment](https://www.brillante-engineers.com/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/): A step by step way to debottleneck an existing plant: find the real limit with a test run, get more from it, check relief and flare, then decide what to buy.
+- [Mechanical engineering and running cost: where pumps and heat exchangers waste energy](https://www.brillante-engineers.com/news/why-mechanical-engineering-is-essential-for-efficient-industrial-systems/): How stacked margins oversize a pump, why extra heat exchanger area can foul faster, and what to check on mechanical data sheets before equipment is ordered.
+
+## Careers
+
+- [Careers](https://www.brillante-engineers.com/careers/): Openings and how to apply.
+
+## Optional
+
+- [Full text of every page](https://www.brillante-engineers.com/llms-full.txt)

@@ -1,0 +1,1 @@
+import{r as e,t}from"./stage.CKdEdI2Z.js";var n=document.querySelector(`[data-service]`);if(t()){let t=()=>e(n).catch(()=>n.classList.remove(`is-live`));document.readyState===`complete`?t():addEventListener(`load`,()=>void t(),{once:!0})}
