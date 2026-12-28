@@ -1,0 +1,452 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Relief Valve Sizing: How to Find the Governing Case</title><meta name="description" content="How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve."><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/"><link rel="preload" href="/brillante-preview-v2/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/brillante-preview-v2/fonts/sofia-xcond.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/brillante-preview-v2/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/brillante-preview-v2/apple-touch-icon.png"><meta name="theme-color" content="#0054a2"><meta property="og:site_name" content="Brillante Engineers"><meta property="og:type" content="article"><meta property="og:title" content="Relief Valve Sizing: How to Find the Governing Case"><meta property="og:description" content="How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve."><meta property="og:url" content="https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/"><meta property="og:image" content="https://www.brillante-engineers.com/_astro/ai-separator-cutaway-share.CWWOvdI6_21T7yW.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Relief Valve Sizing: How to Find the Governing Case"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Relief Valve Sizing: How to Find the Governing Case"><meta name="twitter:description" content="How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve."><meta name="twitter:image" content="https://www.brillante-engineers.com/_astro/ai-separator-cutaway-share.CWWOvdI6_21T7yW.jpg"><link rel="sitemap" href="/brillante-preview-v2/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Brillante Engineers news" href="/brillante-preview-v2/news/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.brillante-engineers.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.brillante-engineers.com/news/"},{"@type":"ListItem","position":3,"name":"Relief valve sizing: which relief case sets the size?","item":"https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Relief valve sizing: which relief case sets the size?","description":"How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve.","url":"https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/","mainEntityOfPage":"https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/","datePublished":"2026-12-25T00:00:00.000Z","dateModified":"2026-12-25T00:00:00.000Z","image":"https://www.brillante-engineers.com/_astro/ai-separator-cutaway.CKYPqMKj_2atvIk.jpg","author":{"@type":"Organization","name":"Brillante Engineers","url":"https://www.brillante-engineers.com"},"publisher":{"@id":"https://www.brillante-engineers.com/#org"},"citation":[{"@type":"CreativeWork","name":"AIChE, CEP magazine, October 2013: Sizing Pressure-Relief Devices","url":"https://www.aiche.org/sites/default/files/cep/20131068_r.pdf"},{"@type":"CreativeWork","name":"FEEC: PSV fire-case sizing to API 521","url":"https://www.front-end-engineering.com/blog/psv-fire-case-sizing-api-521"},{"@type":"CreativeWork","name":"Kezar Engineering: Pressure relief valve sizing, API 520 Part I method and worked examples","url":"https://kezareng.com/articles/pressure-relief-valve-sizing-api-520"},{"@type":"CreativeWork","name":"Jeferson Costa: PSV relief load calculation, four common scenarios (API 521)","url":"https://jefersoncosta.com/psv-relief-load-calculation"},{"@type":"CreativeWork","name":"PetroWiki (Society of Petroleum Engineers): Relief valves and relief systems","url":"https://onepetro.org/spe/general-information/2045/Relief-valves-and-relief-systems"},{"@type":"CreativeWork","name":"ioMosaic: Pressure relief device inlet pressure loss, a primer","url":"https://iomosaic.com/docs/default-source/papers/pressure-relief-device-inlet-pressure-loss-a-primer-2016.pdf?sfvrsn=662ccdd4_6"},{"@type":"CreativeWork","name":"IChemE Symposium Series 149: Design and protection of pressure systems to withstand severe fires","url":"https://www.icheme.org/media/10037/xvii-paper-22.pdf"},{"@type":"CreativeWork","name":"NIST Chemistry WebBook: n-butane saturation properties","url":"https://webbook.nist.gov/cgi/fluid.cgi?Action=Data&Wide=on&ID=C106978&Type=SatT&Digits=5&PLow=1.30&PHigh=1.32&PInc=0.0005&RefState=DEF&TUnit=K&PUnit=MPa&DUnit=kg%2Fm3&HUnit=kJ%2Fkg&WUnit=m%2Fs&VisUnit=uPa*s&STUnit=N%2Fm"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the governing case in relief valve sizing?","acceptedAnswer":{"@type":"Answer","text":"It is the relief case that needs the largest orifice area. Each credible case is worked out separately with its own flow, fluid and relieving pressure. The largest flow does not always win, because a liquid needs far less area per kilogram than a gas."}},{"@type":"Question","name":"What overpressure is allowed when a relief valve is open?","acceptedAnswer":{"@type":"Answer","text":"For a pressure vessel, the pressure may rise to 110% of the maximum allowable working pressure with a single valve, 116% with more than one valve, and 121% in a fire case. The relieving pressure used in the area equation follows from that limit. Strictly, the rise above the vessel rating is called accumulation, and overpressure is the rise above set pressure. They are equal when the valve is set at the vessel rating."}},{"@type":"Question","name":"What is the 3% rule for relief valves?","acceptedAnswer":{"@type":"Answer","text":"For a spring-loaded valve, the non-recoverable pressure loss between the protected equipment and the valve should not exceed 3% of set pressure, calculated at the valve’s rated capacity. A higher loss needs a documented engineering analysis, because the valve may chatter."}},{"@type":"Question","name":"Can a relief valve be too big?","acceptedAnswer":{"@type":"Answer","text":"Yes. A valve much larger than its load can open and close rapidly, called chatter, which damages it. It also flows more than the case requires, so the inlet and outlet pipes must be checked for that larger flow. A jump to a much bigger orifice can fail those checks."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.brillante-engineers.com/#org","name":"Brillante Engineers","url":"https://www.brillante-engineers.com","logo":"https://www.brillante-engineers.com/media/logo.png","email":"info@brillante-engineers.com"}</script><link rel="stylesheet" href="/brillante-preview-v2/_astro/Base.D8PnFe7j.css"><style>.reach[data-astro-cid-3drm2kog]{background:var(--blue);color:#e3eefa}.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1.7fr 1fr 1fr;width:min(100%,1536px);display:grid}.reach__main[data-astro-cid-3drm2kog]{padding:clamp(40px, 5vw, 80px) var(--s7) clamp(40px, 5vw, 80px) 48px}.reach[data-astro-cid-3drm2kog] h2[data-astro-cid-3drm2kog]{color:var(--white);margin-bottom:var(--s3);max-width:14ch}.reach__a[data-astro-cid-3drm2kog]{gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap;display:flex}.reach__o[data-astro-cid-3drm2kog]{justify-content:flex-start;gap:var(--s2);border-left:2px solid #ffffff59;flex-direction:column;padding:clamp(40px,5vw,80px) clamp(24px,3vw,44px) 40px;font-style:normal;display:flex}.reach__o[data-astro-cid-3drm2kog] strong[data-astro-cid-3drm2kog]{font:750 2.5rem/1 var(--display);color:var(--white)}.reach__o[data-astro-cid-3drm2kog] a[data-astro-cid-3drm2kog]{color:var(--white);align-items:center;min-height:44px;font-size:1.25rem;font-weight:700;display:inline-flex}@media (width<=1000px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr 1fr}.reach__main[data-astro-cid-3drm2kog]{grid-column:1/-1;padding:48px 24px 32px}.reach__o[data-astro-cid-3drm2kog]{border-top:2px solid #ffffff59;border-left:0;padding-top:28px}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:2px solid #ffffff59}}@media (width<=560px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:0}.reach__a[data-astro-cid-3drm2kog] .btn[data-astro-cid-3drm2kog]{width:100%}}
+.ac[data-astro-cid-ce4x22dx]{gap:var(--s5);grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none;display:grid}.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:repeat(2,minmax(0,1fr))}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]{background:var(--white);border:1px solid var(--line);height:100%;color:var(--ink-2);flex-direction:column;text-decoration:none;transition:border-color .2s;display:flex}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover{border-color:var(--blue)}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover .ac__t[data-astro-cid-ce4x22dx]{color:var(--blue)}.ac[data-astro-cid-ce4x22dx] img{aspect-ratio:16/9;object-fit:cover;width:100%}.ac__b[data-astro-cid-ce4x22dx]{gap:var(--s2);padding:var(--s5);flex-direction:column;flex:1;display:flex}.ac__t[data-astro-cid-ce4x22dx]{font:750 1.9rem/1 var(--display);color:var(--ink);text-wrap:balance}.ac__d[data-astro-cid-ce4x22dx]{font-size:1.0625rem;line-height:1.45}.ac__m[data-astro-cid-ce4x22dx]{padding-top:var(--s2);font-size:var(--fs-sm);color:var(--muted);margin-top:auto}@media (width<=1000px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr 1fr}}@media (width<=680px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/brillante-preview-v2/_astro/_slug_.CE8P4YO2.css"><meta name="robots" content="noindex, nofollow"></head> <body><style>#pv-note{display:block;margin:0;background:#111;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center}.pv-form-note{background:#fff4d6;border:1px solid #e0b84a;color:#3a2a00;padding:12px 14px;border-radius:8px;font:500 15px/1.5 system-ui,sans-serif;margin:0 0 16px;grid-column:1/-1}</style><div id="pv-note" role="note">Version 2 preview, not the live site</div> <a class="skip" href="#main">Skip to content</a> <header class="hdr" data-astro-cid-nen7h5rs> <div class="wrap hdr__in" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/" class="hdr__logo" aria-label="Brillante Engineers home" data-astro-cid-nen7h5rs>  <img src="/brillante-preview-v2/_astro/brillante-logo.DeZVROZO_2wsTKH.webp" alt="Brillante Engineers" loading="eager" fetchpriority="high" data-astro-cid-nen7h5rs="true" decoding="async" width="107" height="44"> </a> <a class="hdr__call" href="tel:+924235313338" aria-label="Call the Lahore office" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-astro-cid-nen7h5rs>Call</span></a> <nav class="hdr__nav" aria-label="Main" data-astro-cid-nen7h5rs> <button class="hdr__toggle" type="button" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-open" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-close" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Menu</span> </button> <ul id="menu" class="hdr__menu" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/about/" data-astro-cid-nen7h5rs>About</a></li><li class="has-sub" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/services/" data-astro-cid-nen7h5rs>Services</a> <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Show disciplines</span> </button> <ul id="sub-services" class="sub" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-nen7h5rs>Process Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-nen7h5rs>Piping Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-nen7h5rs>Mechanical and Static Equipment</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-nen7h5rs>Pipeline Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-nen7h5rs>Electrical Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-nen7h5rs>Instrumentation and Controls</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-nen7h5rs>Civil and Structure</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-nen7h5rs>3D Modelling</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-nen7h5rs>EPC Proposal Support</a></li> </ul> </li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/news/" aria-current="page" data-astro-cid-nen7h5rs>News</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/careers/" data-astro-cid-nen7h5rs>Careers</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/contact/" data-astro-cid-nen7h5rs>Contact</a></li> <li class="hdr__cta" data-astro-cid-nen7h5rs><a class="btn" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs>Request a proposal</a></li> </ul> </nav> </div> </header> <nav class="mbar" aria-label="Quick contact" data-astro-cid-nen7h5rs> <a href="tel:+924235313338" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a> <a href="mailto:info@brillante-engineers.com" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a> <a href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Proposal</a> </nav><script type="module">var e=document.querySelector(`.hdr__toggle`),t=document.getElementById(`menu`),n=()=>e?.getAttribute(`aria-expanded`)===`true`,r=r=>{e&&r!==n()&&(e.setAttribute(`aria-expanded`,String(r)),t?.classList.toggle(`open`,r),document.body.style.overflow=r?`hidden`:``,document.querySelectorAll(`body > :not(.hdr, [data-consent], script, style)`).forEach(e=>{e.inert=r}))};e?.addEventListener(`click`,()=>r(!n())),t?.addEventListener(`click`,e=>{e.target.closest(`a`)&&r(!1)});var i=matchMedia(`(min-width: 1081px)`);i.addEventListener(`change`,()=>{i.matches&&r(!1)});var a=()=>i.matches;document.querySelectorAll(`.sub-toggle`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.closest(`li`),n=!t?.classList.contains(`open`);t?.classList.toggle(`open`,n),e.setAttribute(`aria-expanded`,String(n||a()&&!!t?.matches(`:hover`)))});let t=e.closest(`li`);t?.addEventListener(`mouseenter`,()=>{a()&&e.setAttribute(`aria-expanded`,`true`)}),t?.addEventListener(`mouseleave`,()=>{t.classList.contains(`open`)||e.setAttribute(`aria-expanded`,`false`)});let n=()=>{t?.classList.remove(`open`),e.setAttribute(`aria-expanded`,`false`)};t?.addEventListener(`focusout`,e=>{a()&&!t.contains(e.relatedTarget)&&n()}),t?.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())})});var o=document.querySelector(`.mbar`);if(o){let e=()=>o.classList.toggle(`mbar--away`,scrollY<innerHeight*.4);e(),addEventListener(`scroll`,e,{passive:!0})}document.addEventListener(`keydown`,t=>{t.key===`Escape`&&(document.querySelectorAll(`.has-sub.open`).forEach(e=>{e.classList.remove(`open`),e.querySelector(`.sub-toggle`)?.setAttribute(`aria-expanded`,`false`)}),n()&&(r(!1),e?.focus()))});</script> <main id="main" tabindex="-1">  <article class="post" data-astro-cid-hqq7p32a> <header class="post__head" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-hqq7p32a><ol role="list" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/" data-astro-cid-hqq7p32a>Home</a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>News</a></li><li data-astro-cid-hqq7p32a><span aria-current="page" data-astro-cid-hqq7p32a>Article</span></li></ol></nav> <h1 data-astro-cid-hqq7p32a>Relief valve sizing: which relief case sets the size?</h1> <p class="post__meta" data-astro-cid-hqq7p32a> <span data-astro-cid-hqq7p32a>Brillante Engineers</span> <span data-astro-cid-hqq7p32a>Published <time datetime="2026-12-25T00:00:00.000Z" data-nofact data-astro-cid-hqq7p32a>25 December 2026</time></span>  <span data-nofact data-astro-cid-hqq7p32a>19 min read</span> </p> <p class="post__gap" data-astro-cid-hqq7p32a><span class="gap" data-gap="G17"><strong>Content to come:</strong> review by a Brillante engineer before this article is published.</span></p> </div> </header> <figure class="wrap post__cover" data-astro-cid-hqq7p32a> <span class="blur"> <img class="blur__ph" src="data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAAAQBQCdASogABUAPu1qrE8ppiQiMBgIATAdiUAZZ7/+7bgSpq35KPJkr/NFpdUeI6AAAP7zbvwW2ymWahVVcpATY3JWVwzzXoLx7TNi3m23yM/TKIdfxCN/FeJLT0einWAaPWKWYGUAs/pTljJGVCw3VnAyOcGqSF08VGAFwe5UeOA7vRrPF+8cHWIeyVxvAiYDT+mjAOUTtod5QS50sLaS0QbdtR2uqroe6/TkfbeDtzezhDZyJb89SjNlfPyuon588YszspmzMgAA" alt="" aria-hidden="true" width="1536" height="1024" decoding="sync">  <img src="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Z23INRz.webp" srcset="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_ZvOhCH.webp 640w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_1zMl0i.webp 960w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_294BT5.webp 1320w" alt="Illustration: a horizontal separator cut open to show the inlet baffle, liquid layers, weir and mist pad" sizes="(max-width: 1360px) 100vw, 1320px" loading="eager" decoding="async" fetchpriority="high" data-blur="true" width="1536" height="1024" class="blur__full"> </span> <figcaption class="post__ill" data-astro-cid-hqq7p32a>Illustration, not a photograph of a Brillante project.</figcaption> </figure> <div class="wrap post__grid" data-astro-cid-hqq7p32a> <aside class="post__side" aria-label="About this article" data-astro-cid-hqq7p32a> <nav class="side-block" aria-label="In this article" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>In this article</p> <ol role="list" class="toc" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="#how-does-relief-valve-sizing-work-step-by-step" data-astro-cid-hqq7p32a>How does relief valve sizing work, step by step?</a></li><li data-astro-cid-hqq7p32a><a href="#which-relief-cases-should-be-checked" data-astro-cid-hqq7p32a>Which relief cases should be checked?</a></li><li data-astro-cid-hqq7p32a><a href="#how-much-pressure-rise-is-allowed-in-each-case" data-astro-cid-hqq7p32a>How much pressure rise is allowed in each case?</a></li><li data-astro-cid-hqq7p32a><a href="#worked-example-which-case-governs-on-this-separator" data-astro-cid-hqq7p32a>Worked example: which case governs on this separator?</a></li><li data-astro-cid-hqq7p32a><a href="#how-much-do-site-conditions-change-the-fire-case" data-astro-cid-hqq7p32a>How much do site conditions change the fire case?</a></li><li data-astro-cid-hqq7p32a><a href="#what-numbers-does-an-engineer-need-for-relief-valve-sizing" data-astro-cid-hqq7p32a>What numbers does an engineer need for relief valve sizing?</a></li><li data-astro-cid-hqq7p32a><a href="#what-has-to-be-checked-after-the-orifice-is-chosen" data-astro-cid-hqq7p32a>What has to be checked after the orifice is chosen?</a></li><li data-astro-cid-hqq7p32a><a href="#when-should-relief-valve-sizing-be-done-again" data-astro-cid-hqq7p32a>When should relief valve sizing be done again?</a></li><li data-astro-cid-hqq7p32a><a href="#frequently-asked-questions" data-astro-cid-hqq7p32a>Frequently asked questions</a></li></ol> </nav> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Related services</p> <ul role="list" class="side-links" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-hqq7p32a>Process Engineering <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-hqq7p32a>Mechanical and Static Equipment <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li></ul> </div> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Share</p> <ul role="list" class="share" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Frelief-valve-sizing-governing-case%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>LinkedIn<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://wa.me/?text=Relief%20valve%20sizing%3A%20which%20relief%20case%20sets%20the%20size%3F%20https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Frelief-valve-sizing-governing-case%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>WhatsApp<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="mailto:?subject=Relief%20valve%20sizing%3A%20which%20relief%20case%20sets%20the%20size%3F&amp;body=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Frelief-valve-sizing-governing-case%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>Email<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ul> </div> </aside> <div class="prose" data-astro-cid-hqq7p32a> <div class="ab__intro"><div><p>Relief valve sizing starts with a list of what can go wrong, not with an equation. Each credible cause of overpressure gives its own flow, its own fluid and its own orifice area. The case that needs the largest area is the governing case, and it sets the valve. This article works one separator through three cases to show how that choice is made.</p>
+</div><aside class="kp" aria-label="Key points"><p class="kp__t">Key points</p><ul>
+<li>Compare areas, not flows: the case that needs the biggest opening sets the valve.</li>
+<li>In the worked example, liquid flows at three times the rate of the gas and needs about a quarter of the area, as long as it does not flash.</li>
+<li>The allowed pressure rise depends on the case: <span data-nofact>110%</span> of vessel rating for a single valve, <span data-nofact>121%</span> in a fire.</li>
+<li>Fire load depends on the site as well as the vessel. Poor drainage raises the heat input by about <span data-nofact>64%</span>.</li>
+<li>Inlet and outlet pipes are checked at the rated capacity of the chosen valve, not at the calculated load.</li>
+</ul></aside><div class="ab__after">
+</div></div> <section class="sheet ab"><h2 id="how-does-relief-valve-sizing-work-step-by-step">How does relief valve sizing work, step by step?</h2>
+<p>Relief valve sizing takes six steps. List the credible causes of overpressure, calculate the relief load for each, turn each load into an orifice area, take the largest area, choose the next standard orifice and a valve type, then check the inlet and outlet pipes. If the pipe check fails, the valve or the pipework changes.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief valve sizing workflow diagram">
+<svg viewBox="0 0 680 290" width="100%" role="img" aria-labelledby="rv-flow-t rv-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-flow-t">Relief valve sizing workflow</title>
+<desc id="rv-flow-d">Six boxes. Top row, left to right: list the credible causes; find the relief load for each; find the area for each. The path then drops to the bottom row and runs right to left: the largest area governs; choose the orifice and valve type; check the inlet and outlet pipes at rated capacity. An arrow marked fails returns from the pipe check to the choice of orifice and valve type.</desc>
+<defs>
+<marker id="rv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="20" width="190" height="72" rx="6"/>
+<rect x="480" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="150" width="190" height="72" rx="6"/>
+<rect x="10" y="150" width="190" height="72" rx="6"/>
+</g>
+<rect x="480" y="150" width="190" height="72" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M200 56H243" marker-end="url(#rv-ar)"/>
+<path d="M435 56H478" marker-end="url(#rv-ar)"/>
+<path d="M575 92V148" marker-end="url(#rv-ar)"/>
+<path d="M480 186H437" marker-end="url(#rv-ar)"/>
+<path d="M245 186H202" marker-end="url(#rv-ar)"/>
+<path d="M105 222V256H340V224" stroke-dasharray="5 4" marker-end="url(#rv-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="105" y="52" font-weight="650">List the causes</text>
+<text x="105" y="70">fire, failed valve, blocked line</text>
+<text x="340" y="52" font-weight="650">Load for each case</text>
+<text x="340" y="70">flow at relieving conditions</text>
+<text x="575" y="52" font-weight="650">Area for each case</text>
+<text x="575" y="70">gas, steam or liquid equation</text>
+<text x="575" y="182" font-weight="650" fill="#ffffff">Largest area governs</text>
+<text x="575" y="200" fill="#ffffff">not the largest flow</text>
+<text x="340" y="182" font-weight="650">Choose the valve</text>
+<text x="340" y="200">next orifice up, valve type</text>
+<text x="105" y="182" font-weight="650">Check the pipes</text>
+<text x="105" y="200">at the valve’s rated capacity</text>
+<text x="222" y="276">Fails: change the valve or the pipework</text>
+</g>
+</svg>
+</div>
+<figcaption>The order of work in relief valve sizing. The area comparison sits in the middle: until every case has an area, nobody knows which one governs.</figcaption>
+</figure>
+<p>Two terms need fixing first. Set pressure is where the valve starts to open. Relieving pressure is the higher pressure at which it passes its full flow, and it is the one that goes into the sizing equation, as an absolute pressure.</p>
+</section><section class="sheet ab"><h2 id="which-relief-cases-should-be-checked">Which relief cases should be checked?</h2>
+<p>Check every cause that could credibly push the equipment past its design pressure. PetroWiki, hosted by the Society of Petroleum Engineers, names blocked discharge, gas blowby and fire as the most common ones upstream. A control valve that fails open belongs on the list too, along with cooling loss and trapped liquid where they apply.</p>
+<table>
+<thead>
+<tr>
+<th>Relief case</th>
+<th>What happens</th>
+<th>What the relief load is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blocked outlet</td>
+<td>A valve downstream is closed while feed keeps coming</td>
+<td>Everything that still flows in, plus any vapour made inside</td>
+</tr>
+<tr>
+<td>Inlet control valve fails open</td>
+<td>The valve goes wide open whatever its fail position</td>
+<td>Flow through the fully open valve, less only the minimum normal outflow at turndown</td>
+</tr>
+<tr>
+<td>Gas blowby</td>
+<td>Liquid level is lost upstream and gas rushes into a lower pressure vessel</td>
+<td>The gas the failed level valve can pass at that pressure drop</td>
+</tr>
+<tr>
+<td>External fire</td>
+<td>A pool fire heats the wetted wall and boils the liquid</td>
+<td>Heat absorbed divided by the latent heat of the liquid</td>
+</tr>
+</tbody>
+</table>
+<p>Unrelated failures are not added together: a fire and an unconnected valve failure, for example, are two separate cases. Two other details are often missed. The PetroWiki guidance is to use the full-size trim of a control valve, even when a reduced trim is fitted. That is sensible, since a trim can be changed later. The bypass around the valve also counts if it can be open while the plant runs.</p>
+</section><section class="sheet ab"><h2 id="how-much-pressure-rise-is-allowed-in-each-case">How much pressure rise is allowed in each case?</h2>
+<p>The allowed rise depends on the case. For a pressure vessel, the pressure in the vessel may reach <span data-nofact>110%</span> of the maximum allowable working pressure (MAWP) with one valve, <span data-nofact>116%</span> with several, and <span data-nofact>121%</span> in a fire. A higher relieving pressure pushes more flow through the same orifice, so the fire case gets some help.</p>
+<p>For a vessel with an MAWP and set pressure of <span data-nofact>1,000 kPa</span> gauge, that gives two relieving pressures:</p>
+<ul>
+<li><strong>Operating cases:</strong> <span data-nofact>1,000 × 1.10 + 101.3 = 1,201.3 kPa</span> absolute.</li>
+<li><strong>Fire case:</strong> <span data-nofact>1,000 × 1.21 + 101.3 = 1,311.3 kPa</span> absolute.</li>
+</ul>
+<p>Outside the fire case, low pressure vessels have a minimum allowance instead: <span data-nofact>20 kPa</span> with one valve or <span data-nofact>30 kPa</span> with several, where that is more than the percentage.</p>
+<p>With several valves, the first is set no higher than the MAWP and the others may be set up to <span data-nofact>105%</span> of it. An extra valve fitted only for fire may be set up to <span data-nofact>110%</span>.</p>
+</section><section class="sheet ab"><h2 id="worked-example-which-case-governs-on-this-separator">Worked example: which case governs on this separator?</h2>
+<p>The gas case governs. On this separator the failed inlet valve needs <span data-nofact>2,378 mm²</span>, the blocked liquid outlet <span data-nofact>631 mm²</span> and the fire <span data-nofact>520 mm²</span>. The liquid case has three times the mass flow of the gas case, yet needs about a quarter of its area. Sizing on the largest flow would have picked the wrong case.</p>
+<p>This is an illustration with round numbers, not a project. The separator is horizontal, <span data-nofact>2.0 m</span> in diameter and <span data-nofact>6.0 m</span> long between tangent lines, half full, bare, with the liquid less than <span data-nofact>7.6 m</span> above grade. It has one conventional valve and no rupture disc.</p>
+<p>Three cases are worked in full below. A fourth, a blocked gas outlet, uses the same gas equation: at a normal feed of <span data-nofact>15,000 kg/h</span> it needs about <span data-nofact>1,784 mm²</span>, just inside an L orifice, so the failed inlet valve still governs. That would change if the normal feed were above <span data-nofact>20,000 kg/h</span>. A full study would add any other credible case.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Inlet valve fails open</th>
+<th>Blocked liquid outlet</th>
+<th>External fire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fluid relieved</td>
+<td>Gas, molecular weight <span data-nofact>22</span></td>
+<td>Liquid, <span data-nofact>750 kg/m³</span></td>
+<td>Boiling liquid, taken as n-butane</td>
+</tr>
+<tr>
+<td>Relief load</td>
+<td><span data-nofact>20,000 kg/h</span></td>
+<td><span data-nofact>60,000 kg/h</span></td>
+<td><span data-nofact>7,519 kg/h</span></td>
+</tr>
+<tr>
+<td>Relieving pressure, absolute</td>
+<td><span data-nofact>1,201.3 kPa</span></td>
+<td><span data-nofact>1,201.3 kPa</span></td>
+<td><span data-nofact>1,311.3 kPa</span></td>
+</tr>
+<tr>
+<td>Required area</td>
+<td><span data-nofact>2,378 mm²</span></td>
+<td><span data-nofact>631 mm²</span></td>
+<td><span data-nofact>520 mm²</span></td>
+</tr>
+<tr>
+<td>Smallest standard orifice</td>
+<td>N, <span data-nofact>2,800 mm²</span></td>
+<td>J, <span data-nofact>830.3 mm²</span></td>
+<td>J, <span data-nofact>830.3 mm²</span></td>
+</tr>
+<tr>
+<td>Share of that orifice used</td>
+<td><span data-nofact>85%</span></td>
+<td><span data-nofact>76%</span></td>
+<td><span data-nofact>63%</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief flow and required area compared for three cases">
+<svg viewBox="0 0 680 300" width="100%" role="img" aria-labelledby="rv-bar-t rv-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-bar-t">Relief flow and required area for the three cases</title>
+<desc id="rv-bar-d">Two sets of bars drawn to scale. By mass flow, the blocked liquid outlet is by far the largest, the failed inlet valve is a third of it and the fire is the smallest. By required orifice area, the failed inlet valve is by far the largest, the blocked liquid outlet is about a quarter of it and the fire is slightly smaller again.</desc>
+<g font-weight="650">
+<text x="150" y="26">Relief flow, by mass</text>
+<text x="420" y="26">Required orifice area</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M150 40V262M420 40V262"/></g>
+<g text-anchor="end">
+<text x="140" y="76">Inlet valve</text><text x="140" y="92">fails open</text>
+<text x="140" y="152">Blocked</text><text x="140" y="168">liquid outlet</text>
+<text x="140" y="232">External fire</text>
+</g>
+<g fill="#6f8f1c">
+<rect x="150" y="62" width="80" height="36"/>
+<rect x="150" y="138" width="240" height="36"/>
+<rect x="150" y="210" width="30" height="36"/>
+</g>
+<g fill="#0054a2">
+<rect x="420" y="62" width="240" height="36"/>
+<rect x="420" y="138" width="64" height="36"/>
+<rect x="420" y="210" width="52" height="36"/>
+</g>
+<text x="540" y="85" text-anchor="middle" fill="#ffffff" font-weight="650">Governs</text>
+<text x="270" y="161" text-anchor="middle" fill="#0b1b33" font-weight="650">Largest flow</text>
+<text x="150" y="286" font-size="12">Bars in each set are to scale with each other.</text>
+</svg>
+</div>
+<figcaption>The same three cases ranked two ways, from the worked example above. Ranked by flow, the liquid case looks worst. Ranked by area, the gas case sets the valve.</figcaption>
+</figure>
+<h3 id="case-one-the-inlet-control-valve-fails-open">Case one: the inlet control valve fails open</h3>
+<p>Fully open, the valve passes <span data-nofact>28,000 kg/h</span> of gas. The gas outlet is credited only with its minimum normal flow at turndown, corrected to relieving conditions: <span data-nofact>8,000 kg/h</span>. The relief valve must pass the other <span data-nofact>20,000 kg/h</span>. Some companies allow no credit at all. The area would then be <span data-nofact>3,329 mm²</span> and the orifice a P, so the basis for the credit belongs in the file. The gas is at <span data-nofact>320 K</span>, with a compressibility of <span data-nofact>0.90</span> and a specific heat ratio of <span data-nofact>1.25</span>.</p>
+<p>Critical flow means the gas has reached its top speed through the orifice, so a lower outlet pressure no longer adds flow. It holds while the outlet pressure stays below P<sub><span data-nofact>1</span></sub> × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>k ÷ (k − <span data-nofact>1</span>)</sup>. For this gas that is <span data-nofact>0.555 × 1,201.3 = 667 kPa</span> absolute, far above atmospheric pressure. The API <span data-nofact>520</span> equation for critical flow is:</p>
+<ul>
+<li>A = W ÷ (C × K<sub>d</sub> × P<sub><span data-nofact>1</span></sub> × K<sub>b</sub> × K<sub>c</sub>) × √(T × Z ÷ M)</li>
+</ul>
+<p>A is the area in mm², W the flow in kg/h, P<sub><span data-nofact>1</span></sub> the relieving pressure in kPa absolute, T the temperature in kelvin, Z the compressibility and M the molecular weight. C comes from the specific heat ratio k:</p>
+<ul>
+<li>C = <span data-nofact>0.03948</span> × √(k × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>(k + <span data-nofact>1</span>) ÷ (k − <span data-nofact>1</span>)</sup>), which is <span data-nofact>0.02598</span> for k = <span data-nofact>1.25</span></li>
+</ul>
+<p>The discharge coefficient K<sub>d</sub> is <span data-nofact>0.975</span> for gas, and the back pressure and rupture disc factors are both <span data-nofact>1.0</span>.</p>
+<ul>
+<li>A = <span data-nofact>20,000 ÷ (0.02598 × 0.975 × 1,201.3) × √(320 × 0.90 ÷ 22) = 2,378 mm²</span></li>
+</ul>
+<h3 id="case-two-the-liquid-outlet-is-blocked">Case two: the liquid outlet is blocked</h3>
+<p>Liquid keeps arriving at <span data-nofact>60,000 kg/h</span>. At <span data-nofact>750 kg/m³</span> that is <span data-nofact>80 m³/h</span>, or <span data-nofact>1,333 L/min</span>. For a valve with certified liquid capacity, the equation uses the flow Q in L/min, the specific gravity G and the pressure drop across the valve in kPa:</p>
+<ul>
+<li>A = <span data-nofact>11.78</span> × Q ÷ K<sub>d</sub> × √(G ÷ pressure drop), with the other correction factors at <span data-nofact>1.0</span></li>
+<li>A = <span data-nofact>11.78 × 1,333 ÷ 0.65 × √(0.75 ÷ 1,100) = 631 mm²</span></li>
+</ul>
+<p>The pressure drop is the gauge relieving pressure, because back pressure is taken as zero. Viscosity is ignored for a first pass.</p>
+<p>Two assumptions carry this result: the vessel has already filled, so only liquid reaches the valve while the gas still finds its own way out, and the liquid does not flash. In a real separator the liquid is often close to boiling, and gas can reach the valve with it. The single-phase equation does not apply then. AIChE puts the area for two-phase flow at typically <span data-nofact>two to ten times</span> the single-phase area, which could make this the governing case.</p>
+<h3 id="case-three-a-fire-under-the-vessel">Case three: a fire under the vessel</h3>
+<p>Only the wall wetted by liquid counts. Half the shell is <span data-nofact>18.85 m²</span> and half of two elliptical heads is <span data-nofact>4.34 m²</span>, so the wetted area is <span data-nofact>23.19 m²</span>. With good drainage and prompt firefighting, API <span data-nofact>521</span> gives the heat absorbed in watts as <span data-nofact>43,200</span> × F × wetted area to the power <span data-nofact>0.82</span>. F is <span data-nofact>1.0</span> for a bare vessel.</p>
+<ul>
+<li>Heat absorbed: <span data-nofact>43,200 × 1.0 × 23.19<sup>0.82</sup> = 568.9 kW</span></li>
+<li>Vapour made: <span data-nofact>568.9 × 3,600 ÷ 272.4 = 7,519 kg/h</span></li>
+<li>Area, from the gas equation with C = <span data-nofact>0.02464</span>: <span data-nofact>7,519 ÷ (0.02464 × 0.975 × 1,311.3) × √(365.5 × 0.755 ÷ 58.12) = 520 mm²</span></li>
+</ul>
+<p>The liquid is treated as n-butane, whose boiling point at this pressure is <span data-nofact>365.5 K</span> and latent heat <span data-nofact>272.4 kJ/kg</span> in the NIST tables. The area uses a compressibility of <span data-nofact>0.755</span>, worked from the NIST vapour density, and an ideal gas specific heat ratio of <span data-nofact>1.08</span>. Butane is not a safe default: a heavier liquid often has a lower latent heat, which makes more vapour. A real separator holds a mixture, so a real study takes these values from a process simulation.</p>
+<p>Sizing the valve does not make the vessel safe in a fire. The wall above the liquid has nothing boiling against it, so it heats quickly and loses strength, and it can fail before the relief valve opens. Depressuring is the main protection, because it takes the stress off the hot wall. Fireproofing and water spray buy time for it to work. The relief file should say what covers this risk.</p>
+<h3 id="what-if-the-fluid-is-steam-or-the-flow-is-not-critical">What if the fluid is steam, or the flow is not critical?</h3>
+<p>Steam has its own equation, which holds for critical flow. K<sub>N</sub> corrects for very high pressure and K<sub>SH</sub> for superheat. Both are <span data-nofact>1.0</span> for saturated steam below <span data-nofact>10,339 kPa</span> absolute.</p>
+<ul>
+<li>A = <span data-nofact>190.5</span> × W ÷ (P<sub><span data-nofact>1</span></sub> × K<sub>d</sub> × K<sub>b</sub> × K<sub>c</sub> × K<sub>N</sub> × K<sub>SH</sub>)</li>
+</ul>
+<p>In Kezar Engineering’s published example, <span data-nofact>8,000 kg/h</span> of saturated steam at <span data-nofact>1,861.3 kPa</span> absolute needs <span data-nofact>840 mm²</span>, just over a J orifice, so a K is chosen. If back pressure rises above the critical limit, the gas equation changes to a subcritical form that depends on the pressure drop. A thick liquid needs a viscosity factor, worked again once the orifice is known.</p>
+</section><section class="sheet ab"><h2 id="how-much-do-site-conditions-change-the-fire-case">How much do site conditions change the fire case?</h2>
+<p>They can change it a great deal. Without adequate drainage and firefighting, the constant rises from <span data-nofact>43,200</span> to <span data-nofact>70,900</span>. On the example separator the fire area grows from <span data-nofact>520</span> to about <span data-nofact>850 mm²</span>, which moves that case from a J orifice to a K. Fire-rated insulation works the other way and can cut the load sharply.</p>
+<table>
+<thead>
+<tr>
+<th>Condition of the example separator</th>
+<th>F</th>
+<th>Heat absorbed</th>
+<th>Required area</th>
+<th>Orifice</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bare, good drainage and firefighting</td>
+<td><span data-nofact>1.0</span></td>
+<td><span data-nofact>568.9 kW</span></td>
+<td><span data-nofact>520 mm²</span></td>
+<td>J</td>
+</tr>
+<tr>
+<td>Bare, drainage or firefighting not adequate</td>
+<td><span data-nofact>1.0</span></td>
+<td><span data-nofact>933.7 kW</span></td>
+<td>About <span data-nofact>850 mm²</span></td>
+<td>K</td>
+</tr>
+<tr>
+<td>Fire-rated insulation, conductance <span data-nofact>22.7 W/m²K</span>, good drainage</td>
+<td><span data-nofact>0.3</span></td>
+<td><span data-nofact>170.7 kW</span></td>
+<td><span data-nofact>156 mm²</span></td>
+<td>F</td>
+</tr>
+</tbody>
+</table>
+<p>The credit for insulation only holds if the insulation stays on during the fire. Ordinary cladding over heat insulation does not count. Water spray earns no credit in the sizing either: a bare vessel with water facilities still has a factor of <span data-nofact>1.0</span>. The drainage claim deserves a check on site, since one blocked channel can undo it.</p>
+</section><section class="sheet ab"><h2 id="what-numbers-does-an-engineer-need-for-relief-valve-sizing">What numbers does an engineer need for relief valve sizing?</h2>
+<p>Most first-pass sizing needs only a short list of values: the allowed pressure rise, the discharge coefficients, the fire constants and the pipework limits. The table gathers them with the public source for each. The final calculation uses the current edition of the standard and the certified capacity of the valve that is bought.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maximum pressure, one valve</td>
+<td><span data-nofact>110%</span> of MAWP</td>
+<td>AIChE CEP</td>
+</tr>
+<tr>
+<td>Maximum pressure, several valves</td>
+<td><span data-nofact>116%</span> of MAWP</td>
+<td>AIChE CEP</td>
+</tr>
+<tr>
+<td>Maximum pressure, fire case</td>
+<td><span data-nofact>121%</span> of MAWP</td>
+<td>AIChE CEP</td>
+</tr>
+<tr>
+<td>Discharge coefficient, gas and steam</td>
+<td><span data-nofact>0.975</span></td>
+<td>AIChE CEP; Kezar</td>
+</tr>
+<tr>
+<td>Discharge coefficient, liquid</td>
+<td><span data-nofact>0.65</span></td>
+<td>AIChE CEP; Kezar</td>
+</tr>
+<tr>
+<td>Fire heat input constant, good drainage and firefighting</td>
+<td><span data-nofact>43,200</span> (SI units)</td>
+<td>Jeferson Costa</td>
+</tr>
+<tr>
+<td>Fire heat input constant, not adequate</td>
+<td><span data-nofact>70,900</span> (SI units)</td>
+<td>Jeferson Costa; IChemE gives <span data-nofact>71.0</span> in kW</td>
+</tr>
+<tr>
+<td>Factor F, bare vessel, with or without water spray</td>
+<td><span data-nofact>1.0</span></td>
+<td>FEEC</td>
+</tr>
+<tr>
+<td>Factor F, fire-rated insulation, by conductance</td>
+<td><span data-nofact>0.3</span> at <span data-nofact>22.7 W/m²K</span>, <span data-nofact>0.15</span> at <span data-nofact>11.4</span>, <span data-nofact>0.075</span> at <span data-nofact>5.7</span></td>
+<td>FEEC</td>
+</tr>
+<tr>
+<td>Height limit for wetted area</td>
+<td><span data-nofact>7.6 m</span> above the source of flame</td>
+<td>Jeferson Costa</td>
+</tr>
+<tr>
+<td>Inlet pressure loss</td>
+<td><span data-nofact>3%</span> of set pressure</td>
+<td>ioMosaic; PetroWiki</td>
+</tr>
+<tr>
+<td>Back pressure, conventional valve</td>
+<td>Under <span data-nofact>10%</span> of set pressure</td>
+<td>PetroWiki; Kezar</td>
+</tr>
+<tr>
+<td>Back pressure, balanced valve</td>
+<td><span data-nofact>40%</span> (PetroWiki) to about <span data-nofact>50%</span> (Kezar) of set pressure</td>
+<td>PetroWiki; Kezar</td>
+</tr>
+</tbody>
+</table>
+<h3 id="standard-orifice-letters-and-areas">Standard orifice letters and areas</h3>
+<p>A calculated area is rounded up to the next letter. The letters and effective areas come from API <span data-nofact>526</span>, as listed by Kezar Engineering.</p>
+<table>
+<thead>
+<tr>
+<th>Orifice</th>
+<th>Area, mm²</th>
+<th>Area, in²</th>
+<th>Orifice</th>
+<th>Area, mm²</th>
+<th>Area, in²</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D</td>
+<td><span data-nofact>71.0</span></td>
+<td><span data-nofact>0.110</span></td>
+<td>L</td>
+<td><span data-nofact>1,840.6</span></td>
+<td><span data-nofact>2.853</span></td>
+</tr>
+<tr>
+<td>E</td>
+<td><span data-nofact>126.5</span></td>
+<td><span data-nofact>0.196</span></td>
+<td>M</td>
+<td><span data-nofact>2,322.6</span></td>
+<td><span data-nofact>3.60</span></td>
+</tr>
+<tr>
+<td>F</td>
+<td><span data-nofact>198.1</span></td>
+<td><span data-nofact>0.307</span></td>
+<td>N</td>
+<td><span data-nofact>2,800.0</span></td>
+<td><span data-nofact>4.34</span></td>
+</tr>
+<tr>
+<td>G</td>
+<td><span data-nofact>324.5</span></td>
+<td><span data-nofact>0.503</span></td>
+<td>P</td>
+<td><span data-nofact>4,116.1</span></td>
+<td><span data-nofact>6.38</span></td>
+</tr>
+<tr>
+<td>H</td>
+<td><span data-nofact>506.5</span></td>
+<td><span data-nofact>0.785</span></td>
+<td>Q</td>
+<td><span data-nofact>7,129.0</span></td>
+<td><span data-nofact>11.05</span></td>
+</tr>
+<tr>
+<td>J</td>
+<td><span data-nofact>830.3</span></td>
+<td><span data-nofact>1.287</span></td>
+<td>R</td>
+<td><span data-nofact>10,322.6</span></td>
+<td><span data-nofact>16.0</span></td>
+</tr>
+<tr>
+<td>K</td>
+<td><span data-nofact>1,185.8</span></td>
+<td><span data-nofact>1.838</span></td>
+<td>T</td>
+<td><span data-nofact>16,774.2</span></td>
+<td><span data-nofact>26.0</span></td>
+</tr>
+</tbody>
+</table>
+<p>These are effective areas for sizing, used with the effective discharge coefficients in the table above. The certified check uses the real flow area and the certified coefficient of the valve. Keep each area with its own coefficient, or the calculated capacity will be wrong.</p>
+<h3 id="which-standard-covers-which-step">Which standard covers which step?</h3>
+<ul>
+<li><strong>API <span data-nofact>521</span>:</strong> the relief cases and the load from each.</li>
+<li><strong>API <span data-nofact>520</span> Part I:</strong> the equations that turn a load into an area.</li>
+<li><strong>API <span data-nofact>526</span>:</strong> the orifice letters, valve body sizes and flange ratings.</li>
+<li><strong>API <span data-nofact>520</span> Part II:</strong> the installation, including inlet loss, outlet piping and reaction force.</li>
+<li><strong>ASME Section VIII, Division <span data-nofact>1</span>:</strong> how far the vessel pressure may rise while the valve is open.</li>
+</ul>
+<p>Kezar Engineering works to the <span data-nofact>tenth edition (2020)</span> of API <span data-nofact>520</span> Part I and the <span data-nofact>eighth edition (2023)</span> of API <span data-nofact>526</span>. Use the editions named in the project specification.</p>
+</section><section class="sheet ab"><h2 id="what-has-to-be-checked-after-the-orifice-is-chosen">What has to be checked after the orifice is chosen?</h2>
+<p>Check the inlet loss, the back pressure and the valve type at the rated capacity of the chosen valve. A real valve passes what its orifice allows, not what the case asked for. In the example, the N orifice passes about <span data-nofact>23,550 kg/h</span> of gas, so its own pipes must suit that flow and not the <span data-nofact>20,000 kg/h</span> load.</p>
+<p>That capacity is a first estimate from the standard area. The final check uses the certified capacity of the valve that is bought.</p>
+<ul>
+<li><strong>Inlet pipe.</strong> At a set pressure of <span data-nofact>1,000 kPa</span>, the <span data-nofact>3%</span> limit is <span data-nofact>30 kPa</span>. A larger loss can make a valve chatter, which damages the valve and the pipe. Going above the limit needs an engineering analysis on file.</li>
+<li><strong>Outlet pipe and header.</strong> For a conventional valve, back pressure built up by its own flow should stay within <span data-nofact>10%</span> of set, here <span data-nofact>100 kPa</span>. Pressure already in the header counts too. If it varies, it shifts the pressure at which a conventional valve opens. If the header cannot meet these limits, a balanced or pilot-operated valve may suit it.</li>
+<li><strong>Reaction force.</strong> A valve that discharges to open air pushes back on its own nozzle and on the vessel wall. The support has to carry that force.</li>
+<li><strong>Flare header.</strong> Several valves can open together in one event. The header is then checked on the combined relief loads of that event, and the back pressure is found at each valve in the group.</li>
+<li><strong>Small loads on a big valve.</strong> The fire case needs only <span data-nofact>19%</span> of the N orifice. At that load the valve may not stay open steadily. Splitting the duty helps: a smaller valve set to open first handles the fire, and a second opens only for the gas case.</li>
+<li><strong>Just over a standard size.</strong> If the governing area is slightly larger than a standard orifice, take the next size up. Recheck the inputs too, but never trim a load to make the smaller valve fit.</li>
+</ul>
+<p>The nozzle that carries the valve belongs to the vessel design, so its size and loads should go into the <a href="/brillante-preview-v2/news/pressure-vessel-calculation-package-pv-elite/">pressure vessel calculation package</a> early.</p>
+</section><section class="sheet ab"><h2 id="when-should-relief-valve-sizing-be-done-again">When should relief valve sizing be done again?</h2>
+<p>Repeat it whenever something changes the load, the fluid or the pipework. Higher throughput, a new control valve trim, a changed set pressure or a new tie-in to the flare header can each move the governing case. The old calculation may still be correct arithmetic for a plant that no longer exists.</p>
+<p>A good relief file makes the repeat easy. It should hold:</p>
+<ul>
+<li>the list of cases, including those ruled out and the reason for each;</li>
+<li>the load, fluid properties and required area for every case kept;</li>
+<li>the governing case, the chosen orifice and the rated capacity;</li>
+<li>the inlet loss and back pressure at that rated capacity;</li>
+<li>the control valve sizes and trims the loads were based on.</li>
+</ul>
+<p>Brillante Engineers lists <span data-src="S1">flare network analysis</span> in its <a href="/brillante-preview-v2/services/process-engineering/">process engineering</a> scope. For a plant about to run harder, the wider checks are in <a href="/brillante-preview-v2/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/">finding the real limit of an existing plant</a>.</p>
+</section><section class="sheet ab"><h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-the-governing-case-in-relief-valve-sizing">What is the governing case in relief valve sizing?</h3>
+<p>It is the relief case that needs the largest orifice area. Each credible case is worked out separately with its own flow, fluid and relieving pressure. The largest flow does not always win, because a liquid needs far less area per kilogram than a gas.</p>
+<h3 id="what-overpressure-is-allowed-when-a-relief-valve-is-open">What overpressure is allowed when a relief valve is open?</h3>
+<p>For a pressure vessel, the pressure may rise to <span data-nofact>110%</span> of the maximum allowable working pressure with a single valve, <span data-nofact>116%</span> with more than one valve, and <span data-nofact>121%</span> in a fire case. The relieving pressure used in the area equation follows from that limit. Strictly, the rise above the vessel rating is called accumulation, and overpressure is the rise above set pressure. They are equal when the valve is set at the vessel rating.</p>
+<h3 id="what-is-the-3-rule-for-relief-valves">What is the <span data-nofact>3%</span> rule for relief valves?</h3>
+<p>For a spring-loaded valve, the non-recoverable pressure loss between the protected equipment and the valve should not exceed <span data-nofact>3%</span> of set pressure, calculated at the valve’s rated capacity. A higher loss needs a documented engineering analysis, because the valve may chatter.</p>
+<h3 id="can-a-relief-valve-be-too-big">Can a relief valve be too big?</h3>
+<p>Yes. A valve much larger than its load can open and close rapidly, called chatter, which damages it. It also flows more than the case requires, so the inlet and outlet pipes must be checked for that larger flow. A jump to a much bigger orifice can fail those checks.</p>
+<hr>
+<p><span data-src="S1">Flare network analysis</span> is part of our <a href="/brillante-preview-v2/services/process-engineering/">process engineering</a> service. To have a relief case checked, <a href="/brillante-preview-v2/contact/?discipline=process-engineering#enquiry">write to us</a> with the vessel data sheet and the P&amp;ID.</p>
+</section>  <section class="sources sheet" aria-labelledby="src-title" data-astro-cid-hqq7p32a> <h2 id="src-title" data-astro-cid-hqq7p32a>Sources</h2> <ol data-nofact data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.aiche.org/sites/default/files/cep/20131068_r.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>AIChE, CEP magazine, October 2013: Sizing Pressure-Relief Devices<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.front-end-engineering.com/blog/psv-fire-case-sizing-api-521" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>FEEC: PSV fire-case sizing to API 521<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://kezareng.com/articles/pressure-relief-valve-sizing-api-520" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Kezar Engineering: Pressure relief valve sizing, API 520 Part I method and worked examples<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://jefersoncosta.com/psv-relief-load-calculation" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Jeferson Costa: PSV relief load calculation, four common scenarios (API 521)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://onepetro.org/spe/general-information/2045/Relief-valves-and-relief-systems" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>PetroWiki (Society of Petroleum Engineers): Relief valves and relief systems<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://iomosaic.com/docs/default-source/papers/pressure-relief-device-inlet-pressure-loss-a-primer-2016.pdf?sfvrsn=662ccdd4_6" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>ioMosaic: Pressure relief device inlet pressure loss, a primer<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.icheme.org/media/10037/xvii-paper-22.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>IChemE Symposium Series 149: Design and protection of pressure systems to withstand severe fires<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://webbook.nist.gov/cgi/fluid.cgi?Action=Data&amp;Wide=on&amp;ID=C106978&amp;Type=SatT&amp;Digits=5&amp;PLow=1.30&amp;PHigh=1.32&amp;PInc=0.0005&amp;RefState=DEF&amp;TUnit=K&amp;PUnit=MPa&amp;DUnit=kg%2Fm3&amp;HUnit=kJ%2Fkg&amp;WUnit=m%2Fs&amp;VisUnit=uPa*s&amp;STUnit=N%2Fm" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>NIST Chemistry WebBook: n-butane saturation properties<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ol> </section> </div> </div> </article> <section class="section section--panel" aria-labelledby="rel-title" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <div class="section-head" data-astro-cid-hqq7p32a><div data-astro-cid-hqq7p32a><h2 id="rel-title" data-astro-cid-hqq7p32a>Related articles</h2></div><a class="btn btn--ghost" href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>All news <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div> <ul class="ac ac--3" role="list" data-astro-cid-ce4x22dx> <li data-s="process-engineering piping-engineering mechanical-engineering pipeline-engineering electrical-engineering instrumentation-control-engineering civil-structural-engineering 3d-modelling epc-proposal-support" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/working-with-lahore-design-office-from-gulf/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z1ptjk2.webp" srcset="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_23H802.webp 360w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z16kp5F.webp 560w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z29n8UF.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="2400" height="1602"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Working with a Lahore design office from the Gulf: standards, time zones and deliverables</span> <span class="ac__d" data-astro-cid-ce4x22dx>What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-22T00:00:00.000Z" data-astro-cid-ce4x22dx>22 December 2026</time>, 13 min read</span> </span> </a> </li><li data-s="pipeline-engineering process-engineering mechanical-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/oil-trunk-line-engineering-asme-b31-4/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/oil-trunk-lines.BYMvsQN9_Z2rmIXd.webp" srcset="/brillante-preview-v2/_astro/oil-trunk-lines.BYMvsQN9_ZD1vGC.webp 360w, /brillante-preview-v2/_astro/oil-trunk-lines.BYMvsQN9_Z1tlRhK.webp 560w, /brillante-preview-v2/_astro/oil-trunk-lines.BYMvsQN9_Z19yD7Q.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1715" height="738"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Oil trunk line engineering: pressure, surge, pigging and leak detection</span> <span class="ac__d" data-astro-cid-ce4x22dx>How an oil trunk line is engineered to the ASME liquid pipeline code: wall thickness, pressure profile, surge, pigging, hydrotest and leak detection.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-20T00:00:00.000Z" data-astro-cid-ce4x22dx>20 December 2026</time>, 20 min read</span> </span> </a> </li><li data-s="pipeline-engineering piping-engineering process-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/well-manifolds-flowlines-multi-well-pads/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/well-manifolds.BKW3q8VY_ZXVxch.webp" srcset="/brillante-preview-v2/_astro/well-manifolds.BKW3q8VY_Z1pmAIE.webp 360w, /brillante-preview-v2/_astro/well-manifolds.BKW3q8VY_Z4upqY.webp 560w, /brillante-preview-v2/_astro/well-manifolds.BKW3q8VY_Z1QeK69.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1515" height="740"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Well manifolds and flowlines for multi-well pads</span> <span class="ac__d" data-astro-cid-ce4x22dx>How to size flowlines and lay out a well manifold on a multi-well pad: erosional velocity, pressure ratings, chokes, test headers and spare slots.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-19T00:00:00.000Z" data-astro-cid-ce4x22dx>19 December 2026</time>, 17 min read</span> </span> </a> </li> </ul>  </div> </section><section class="reach" aria-labelledby="reach-t" data-astro-cid-3drm2kog> <div class="wrap reach__g" data-astro-cid-3drm2kog> <div class="reach__main" data-astro-cid-3drm2kog> <h2 id="reach-t" data-astro-cid-3drm2kog>Ask us about this</h2> <p data-astro-cid-3drm2kog>We reply with how we can help. For a tender, name the package and the bid date.</p> <div class="reach__a" data-astro-cid-3drm2kog> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-3drm2kog>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> <a class="btn btn--on-dark" href="mailto:inquiry@brillante-engineers.com" data-astro-cid-3drm2kog><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> inquiry@brillante-engineers.com</a> </div> </div> <address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Lahore</strong> <a href="tel:+924235313338" data-src="S1" data-astro-cid-3drm2kog>+92 42 35313338</a> <span data-src="S2" data-astro-cid-3drm2kog>318, Block H-3, Johar Town, Lahore</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address><address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Karachi</strong> <a href="tel:+922134832916" data-src="S1" data-astro-cid-3drm2kog>+92 21 34832916</a> <span data-src="S1" data-astro-cid-3drm2kog>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address> </div> </section>  </main> <footer class="ftr" data-astro-cid-jo6i4kqk> <div class="wrap ftr__grid" data-astro-cid-jo6i4kqk> <div class="ftr__brand" data-astro-cid-jo6i4kqk> <p class="ftr__name" data-astro-cid-jo6i4kqk>Brillante Engineers</p> <p class="ftr__slogan" data-src="S1" data-astro-cid-jo6i4kqk>From concept to reality</p> <p data-astro-cid-jo6i4kqk>Engineering and Project Management Services for oil and gas, petrochemical and power projects, from offices in Lahore and Karachi.</p> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-jo6i4kqk>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Disciplines</p> <ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-jo6i4kqk>Process Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-jo6i4kqk>Piping Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-jo6i4kqk>Mechanical and Static Equipment</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-jo6i4kqk>Pipeline Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-jo6i4kqk>Electrical Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-jo6i4kqk>Instrumentation and Controls</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-jo6i4kqk>Civil and Structure</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-jo6i4kqk>3D Modelling</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-jo6i4kqk>EPC Proposal Support</a></li></ul> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Company</p> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/about/" data-astro-cid-jo6i4kqk>About</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/projects/" data-astro-cid-jo6i4kqk>Projects</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/project-list/" data-astro-cid-jo6i4kqk>Full project list</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/news/" data-astro-cid-jo6i4kqk>News</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/careers/" data-astro-cid-jo6i4kqk>Careers</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/contact/" data-astro-cid-jo6i4kqk>Contact</a></li> </ul> </div> <div class="ftr__offices" data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Offices</p> <address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Lahore Office</strong> <span data-src="S2" data-astro-cid-jo6i4kqk>318, Block H-3, Johar Town, Lahore</span> <a href="tel:+924235313338" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 42 35313338</a> </address><address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Karachi Office</strong> <span data-src="S1" data-astro-cid-jo6i4kqk>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <a href="tel:+922134832916" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 21 34832916</a> </address> <p class="ftr__line" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:info@brillante-engineers.com" data-astro-cid-jo6i4kqk>info@brillante-engineers.com</a></p>  <p class="ftr__line" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Monday to Friday, 9:00 to 18:30</p> </div> </div> <div class="wrap ftr__base" data-astro-cid-jo6i4kqk> <p data-nofact data-astro-cid-jo6i4kqk>&copy; 2026 Brillante Engineers. All rights reserved.</p> <p data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/privacy/" data-astro-cid-jo6i4kqk>Privacy</a> <span aria-hidden="true" data-astro-cid-jo6i4kqk>&middot;</span> <a href="/brillante-preview-v2/accessibility/" data-astro-cid-jo6i4kqk>Accessibility</a></p> </div> </footer> <div class="gc" role="complementary" aria-label="Enquiry helper" data-gc data-email="info@brillante-engineers.com" data-project-email="inquiry@brillante-engineers.com" data-phone="+92 42 35313338" data-tel="+924235313338" data-sms data-disciplines="[&quot;Process Engineering&quot;,&quot;Piping Engineering&quot;,&quot;Mechanical and Static Equipment&quot;,&quot;Pipeline Engineering&quot;,&quot;Electrical Engineering&quot;,&quot;Instrumentation and Controls&quot;,&quot;Civil and Structure&quot;,&quot;3D Modelling&quot;,&quot;EPC Proposal Support&quot;]" data-astro-cid-arnkexwd> <a class="gc__fab" href="/brillante-preview-v2/contact/#enquiry" data-gc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="gc-panel" data-astro-cid-arnkexwd> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> <span data-astro-cid-arnkexwd>Ask us</span> </a> <section class="gc__panel" id="gc-panel" role="dialog" aria-modal="false" aria-labelledby="gc-title" hidden data-astro-cid-arnkexwd> <header class="gc__head" data-astro-cid-arnkexwd> <h2 id="gc-title" tabindex="-1" data-astro-cid-arnkexwd>How can we help?</h2> <button type="button" class="gc__x" data-gc-close aria-label="Close the chat" data-astro-cid-arnkexwd><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button> </header> <div class="gc__prog" data-gc-prog hidden data-astro-cid-arnkexwd> <p data-gc-step data-astro-cid-arnkexwd></p> <div class="gc__bar" aria-hidden="true" data-astro-cid-arnkexwd><i data-gc-bar data-astro-cid-arnkexwd></i></div> </div> <div class="gc__body" data-gc-body aria-live="polite" data-astro-cid-arnkexwd></div> <div class="gc__foot" data-gc-foot data-astro-cid-arnkexwd></div> <template data-gc-form data-astro-cid-arnkexwd> <form class="gc__form" data-form="chat" data-enhance="manual" action="https://brillante-forms.brillante-engineers.workers.dev/api/contact" method="post" enctype="multipart/form-data" novalidate data-astro-cid-arnkexwd><p role="note" class="pv-form-note">Preview copy: this form really sends. It goes to the Brillante inboxes as it will on the live site, so please use test details, not real CVs or personal data.</p> <input type="hidden" name="enquiry" data-astro-cid-arnkexwd> <input type="hidden" name="discipline" data-astro-cid-arnkexwd> <input type="hidden" name="deadline" data-astro-cid-arnkexwd> <input type="hidden" name="name" data-astro-cid-arnkexwd> <input type="hidden" name="company" data-astro-cid-arnkexwd> <input type="hidden" name="email" data-astro-cid-arnkexwd> <input type="hidden" name="phone" data-astro-cid-arnkexwd> <input type="hidden" name="message" data-astro-cid-arnkexwd> <div class="hp" data-hp aria-hidden="true" data-astro-cid-arnkexwd><label for="gc-website" data-astro-cid-arnkexwd>Leave this field empty</label><input id="gc-website" name="website" type="text" tabindex="-1" autocomplete="off" data-astro-cid-arnkexwd></div> <div class="field field--turnstile" data-field data-astro-cid-arnkexwd> <p class="field__hint" data-turnstile-note hidden data-astro-cid-arnkexwd>Please complete the spam check below; the message sends as soon as it passes.</p> <div class="turnstile" id="gc-turnstile" data-turnstile data-sitekey="0x4AAAAAAG_XHwHWQjXNZljd" hidden data-astro-cid-arnkexwd></div> <p class="field__error" id="gc-turnstile-error" hidden data-astro-cid-arnkexwd></p> </div> <button class="btn gc__send" type="submit" data-astro-cid-arnkexwd>Send message <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button> </form> </template> </section> </div>  </body> </html><script type="module" src="/brillante-preview-v2/_astro/Base.astro_astro_type_script_index_0_lang.DL7LeIDd.js"></script><script type="module">var e=`IntersectionObserver`in window?new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-in`),e.unobserve(t.target))}),{rootMargin:`0px 0px -10% 0px`}):null;document.querySelectorAll(`.reveal-img`).forEach(t=>e?e.observe(t):t.classList.add(`is-in`)),document.querySelectorAll(`img[data-blur]`).forEach(e=>{if(e.complete)return;e.classList.add(`is-loading`);let t=()=>e.classList.remove(`is-loading`);e.addEventListener(`load`,t,{once:!0}),e.addEventListener(`error`,t,{once:!0})});var t=!1,n=()=>{t||(t=!0,document.querySelectorAll(`img[data-blur][loading="lazy"]`).forEach(e=>e.loading=`eager`))};try{new PerformanceObserver((e,t)=>{e.getEntries().length&&(t.disconnect(),setTimeout(n,200))}).observe({type:`largest-contentful-paint`,buffered:!0})}catch{}var r=()=>setTimeout(n,2500);document.readyState===`complete`?r():addEventListener(`load`,r,{once:!0});var i=matchMedia(`(prefers-reduced-motion: reduce)`).matches,a=e=>{let t=e.firstChild,n=t?.nodeType===3?/^(\d+)(.*)$/s.exec(t.textContent):null;if(!n)return;let r=+n[1],i=performance.now(),a=e=>{let o=Math.min(1,(e-i)/900);t.textContent=Math.round(r*(1-(1-o)**3))+n[2],o<1&&requestAnimationFrame(a)};requestAnimationFrame(a)};if(!i&&`IntersectionObserver`in window){let e=new IntersectionObserver(t=>t.forEach(t=>{let n=t.target;if(n.dataset.seen)t.isIntersecting&&(e.unobserve(n),n.classList.add(`is-in`),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a));else{if(n.dataset.seen=`1`,t.isIntersecting){e.unobserve(n),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a);return}n.classList.add(`anim`)}}),{rootMargin:`0px 0px -15% 0px`});document.querySelectorAll(`.draw, .figures, .steps`).forEach(t=>e.observe(t))}document.querySelectorAll(`.pm__table`).forEach(e=>{let t=t=>{e.querySelectorAll(`.is-col`).forEach(e=>e.classList.remove(`is-col`));let n=t?.closest(`td, th`);!n||n.cellIndex<1||e.querySelectorAll(`tr`).forEach(e=>e.cells[n.cellIndex]?.classList.add(`is-col`))};e.addEventListener(`pointerover`,e=>t(e.target)),e.addEventListener(`pointerleave`,()=>t(null)),e.addEventListener(`focusin`,e=>t(e.target)),e.addEventListener(`focusout`,()=>t(null))});</script><script type="module">var e=new Map;document.querySelectorAll(`.prose table`).forEach((t,n)=>{let r=document.createElement(`div`);r.className=`tscroll`,r.setAttribute(`role`,`region`),r.tabIndex=0;let i=t.previousElementSibling;for(;i&&!/^H[23]$/.test(i.tagName);)i=i.previousElementSibling;let a=i?`Table: ${i.textContent?.trim()}`:`Table ${n+1}`,o=(e.get(a)??0)+1;e.set(a,o),r.setAttribute(`aria-label`,o>1?`${a} (${o})`:a),t.before(r),r.append(t);let s=document.createElement(`p`);s.className=`tscroll__hint`,s.textContent=`Swipe the table sideways to see every column.`,r.after(s);let c=()=>r.classList.toggle(`tscroll--wide`,r.scrollWidth>r.clientWidth+1);c(),addEventListener(`resize`,c,{passive:!0})}),document.querySelectorAll(`.prose .flow__scroll`).forEach((e,t)=>{let n=document.createElement(`p`);n.className=`flow__hint`,n.id=`flow-hint-${t+1}`,e.setAttribute(`aria-describedby`,n.id),n.textContent=`Swipe or scroll the diagram sideways to see all of it.`,e.after(n);let r=()=>{let t=e.scrollWidth>e.clientWidth+1;e.classList.toggle(`flow__scroll--wide`,t),t?e.tabIndex=0:e.removeAttribute(`tabindex`)};r(),addEventListener(`resize`,r,{passive:!0})});</script>

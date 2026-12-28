@@ -553,6 +553,302 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Relief valve sizing: which relief case sets the size?
+URL: https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/
+Date: 2026-12-25
+
+Relief valve sizing starts with a list of what can go wrong, not with an equation. Each credible cause of overpressure gives its own flow, its own fluid and its own orifice area. The case that needs the largest area is the governing case, and it sets the valve. This article works one separator through three cases to show how that choice is made.
+
+**Key points**
+
+- Compare areas, not flows: the case that needs the biggest opening sets the valve.
+- In the worked example, liquid flows at three times the rate of the gas and needs about a quarter of the area, as long as it does not flash.
+- The allowed pressure rise depends on the case: <span data-nofact>110%</span> of vessel rating for a single valve, <span data-nofact>121%</span> in a fire.
+- Fire load depends on the site as well as the vessel. Poor drainage raises the heat input by about <span data-nofact>64%</span>.
+- Inlet and outlet pipes are checked at the rated capacity of the chosen valve, not at the calculated load.
+
+## How does relief valve sizing work, step by step?
+
+Relief valve sizing takes six steps. List the credible causes of overpressure, calculate the relief load for each, turn each load into an orifice area, take the largest area, choose the next standard orifice and a valve type, then check the inlet and outlet pipes. If the pipe check fails, the valve or the pipework changes.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief valve sizing workflow diagram">
+<svg viewBox="0 0 680 290" width="100%" role="img" aria-labelledby="rv-flow-t rv-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-flow-t">Relief valve sizing workflow</title>
+<desc id="rv-flow-d">Six boxes. Top row, left to right: list the credible causes; find the relief load for each; find the area for each. The path then drops to the bottom row and runs right to left: the largest area governs; choose the orifice and valve type; check the inlet and outlet pipes at rated capacity. An arrow marked fails returns from the pipe check to the choice of orifice and valve type.</desc>
+<defs>
+<marker id="rv-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="20" width="190" height="72" rx="6"/>
+<rect x="480" y="20" width="190" height="72" rx="6"/>
+<rect x="245" y="150" width="190" height="72" rx="6"/>
+<rect x="10" y="150" width="190" height="72" rx="6"/>
+</g>
+<rect x="480" y="150" width="190" height="72" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M200 56H243" marker-end="url(#rv-ar)"/>
+<path d="M435 56H478" marker-end="url(#rv-ar)"/>
+<path d="M575 92V148" marker-end="url(#rv-ar)"/>
+<path d="M480 186H437" marker-end="url(#rv-ar)"/>
+<path d="M245 186H202" marker-end="url(#rv-ar)"/>
+<path d="M105 222V256H340V224" stroke-dasharray="5 4" marker-end="url(#rv-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="105" y="52" font-weight="650">List the causes</text>
+<text x="105" y="70">fire, failed valve, blocked line</text>
+<text x="340" y="52" font-weight="650">Load for each case</text>
+<text x="340" y="70">flow at relieving conditions</text>
+<text x="575" y="52" font-weight="650">Area for each case</text>
+<text x="575" y="70">gas, steam or liquid equation</text>
+<text x="575" y="182" font-weight="650" fill="#ffffff">Largest area governs</text>
+<text x="575" y="200" fill="#ffffff">not the largest flow</text>
+<text x="340" y="182" font-weight="650">Choose the valve</text>
+<text x="340" y="200">next orifice up, valve type</text>
+<text x="105" y="182" font-weight="650">Check the pipes</text>
+<text x="105" y="200">at the valve’s rated capacity</text>
+<text x="222" y="276">Fails: change the valve or the pipework</text>
+</g>
+</svg>
+</div>
+<figcaption>The order of work in relief valve sizing. The area comparison sits in the middle: until every case has an area, nobody knows which one governs.</figcaption>
+</figure>
+
+Two terms need fixing first. Set pressure is where the valve starts to open. Relieving pressure is the higher pressure at which it passes its full flow, and it is the one that goes into the sizing equation, as an absolute pressure.
+
+## Which relief cases should be checked?
+
+Check every cause that could credibly push the equipment past its design pressure. PetroWiki, hosted by the Society of Petroleum Engineers, names blocked discharge, gas blowby and fire as the most common ones upstream. A control valve that fails open belongs on the list too, along with cooling loss and trapped liquid where they apply.
+
+| Relief case | What happens | What the relief load is |
+|---|---|---|
+| Blocked outlet | A valve downstream is closed while feed keeps coming | Everything that still flows in, plus any vapour made inside |
+| Inlet control valve fails open | The valve goes wide open whatever its fail position | Flow through the fully open valve, less only the minimum normal outflow at turndown |
+| Gas blowby | Liquid level is lost upstream and gas rushes into a lower pressure vessel | The gas the failed level valve can pass at that pressure drop |
+| External fire | A pool fire heats the wetted wall and boils the liquid | Heat absorbed divided by the latent heat of the liquid |
+
+Unrelated failures are not added together: a fire and an unconnected valve failure, for example, are two separate cases. Two other details are often missed. The PetroWiki guidance is to use the full-size trim of a control valve, even when a reduced trim is fitted. That is sensible, since a trim can be changed later. The bypass around the valve also counts if it can be open while the plant runs.
+
+## How much pressure rise is allowed in each case?
+
+The allowed rise depends on the case. For a pressure vessel, the pressure in the vessel may reach <span data-nofact>110%</span> of the maximum allowable working pressure (MAWP) with one valve, <span data-nofact>116%</span> with several, and <span data-nofact>121%</span> in a fire. A higher relieving pressure pushes more flow through the same orifice, so the fire case gets some help.
+
+For a vessel with an MAWP and set pressure of <span data-nofact>1,000 kPa</span> gauge, that gives two relieving pressures:
+
+- **Operating cases:** <span data-nofact>1,000 × 1.10 + 101.3 = 1,201.3 kPa</span> absolute.
+- **Fire case:** <span data-nofact>1,000 × 1.21 + 101.3 = 1,311.3 kPa</span> absolute.
+
+Outside the fire case, low pressure vessels have a minimum allowance instead: <span data-nofact>20 kPa</span> with one valve or <span data-nofact>30 kPa</span> with several, where that is more than the percentage.
+
+With several valves, the first is set no higher than the MAWP and the others may be set up to <span data-nofact>105%</span> of it. An extra valve fitted only for fire may be set up to <span data-nofact>110%</span>.
+
+## Worked example: which case governs on this separator?
+
+The gas case governs. On this separator the failed inlet valve needs <span data-nofact>2,378 mm²</span>, the blocked liquid outlet <span data-nofact>631 mm²</span> and the fire <span data-nofact>520 mm²</span>. The liquid case has three times the mass flow of the gas case, yet needs about a quarter of its area. Sizing on the largest flow would have picked the wrong case.
+
+This is an illustration with round numbers, not a project. The separator is horizontal, <span data-nofact>2.0 m</span> in diameter and <span data-nofact>6.0 m</span> long between tangent lines, half full, bare, with the liquid less than <span data-nofact>7.6 m</span> above grade. It has one conventional valve and no rupture disc.
+
+Three cases are worked in full below. A fourth, a blocked gas outlet, uses the same gas equation: at a normal feed of <span data-nofact>15,000 kg/h</span> it needs about <span data-nofact>1,784 mm²</span>, just inside an L orifice, so the failed inlet valve still governs. That would change if the normal feed were above <span data-nofact>20,000 kg/h</span>. A full study would add any other credible case.
+
+| Item | Inlet valve fails open | Blocked liquid outlet | External fire |
+|---|---|---|---|
+| Fluid relieved | Gas, molecular weight <span data-nofact>22</span> | Liquid, <span data-nofact>750 kg/m³</span> | Boiling liquid, taken as n-butane |
+| Relief load | <span data-nofact>20,000 kg/h</span> | <span data-nofact>60,000 kg/h</span> | <span data-nofact>7,519 kg/h</span> |
+| Relieving pressure, absolute | <span data-nofact>1,201.3 kPa</span> | <span data-nofact>1,201.3 kPa</span> | <span data-nofact>1,311.3 kPa</span> |
+| Required area | <span data-nofact>2,378 mm²</span> | <span data-nofact>631 mm²</span> | <span data-nofact>520 mm²</span> |
+| Smallest standard orifice | N, <span data-nofact>2,800 mm²</span> | J, <span data-nofact>830.3 mm²</span> | J, <span data-nofact>830.3 mm²</span> |
+| Share of that orifice used | <span data-nofact>85%</span> | <span data-nofact>76%</span> | <span data-nofact>63%</span> |
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Relief flow and required area compared for three cases">
+<svg viewBox="0 0 680 300" width="100%" role="img" aria-labelledby="rv-bar-t rv-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="rv-bar-t">Relief flow and required area for the three cases</title>
+<desc id="rv-bar-d">Two sets of bars drawn to scale. By mass flow, the blocked liquid outlet is by far the largest, the failed inlet valve is a third of it and the fire is the smallest. By required orifice area, the failed inlet valve is by far the largest, the blocked liquid outlet is about a quarter of it and the fire is slightly smaller again.</desc>
+<g font-weight="650">
+<text x="150" y="26">Relief flow, by mass</text>
+<text x="420" y="26">Required orifice area</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M150 40V262M420 40V262"/></g>
+<g text-anchor="end">
+<text x="140" y="76">Inlet valve</text><text x="140" y="92">fails open</text>
+<text x="140" y="152">Blocked</text><text x="140" y="168">liquid outlet</text>
+<text x="140" y="232">External fire</text>
+</g>
+<g fill="#6f8f1c">
+<rect x="150" y="62" width="80" height="36"/>
+<rect x="150" y="138" width="240" height="36"/>
+<rect x="150" y="210" width="30" height="36"/>
+</g>
+<g fill="#0054a2">
+<rect x="420" y="62" width="240" height="36"/>
+<rect x="420" y="138" width="64" height="36"/>
+<rect x="420" y="210" width="52" height="36"/>
+</g>
+<text x="540" y="85" text-anchor="middle" fill="#ffffff" font-weight="650">Governs</text>
+<text x="270" y="161" text-anchor="middle" fill="#0b1b33" font-weight="650">Largest flow</text>
+<text x="150" y="286" font-size="12">Bars in each set are to scale with each other.</text>
+</svg>
+</div>
+<figcaption>The same three cases ranked two ways, from the worked example above. Ranked by flow, the liquid case looks worst. Ranked by area, the gas case sets the valve.</figcaption>
+</figure>
+
+### Case one: the inlet control valve fails open
+
+Fully open, the valve passes <span data-nofact>28,000 kg/h</span> of gas. The gas outlet is credited only with its minimum normal flow at turndown, corrected to relieving conditions: <span data-nofact>8,000 kg/h</span>. The relief valve must pass the other <span data-nofact>20,000 kg/h</span>. Some companies allow no credit at all. The area would then be <span data-nofact>3,329 mm²</span> and the orifice a P, so the basis for the credit belongs in the file. The gas is at <span data-nofact>320 K</span>, with a compressibility of <span data-nofact>0.90</span> and a specific heat ratio of <span data-nofact>1.25</span>.
+
+Critical flow means the gas has reached its top speed through the orifice, so a lower outlet pressure no longer adds flow. It holds while the outlet pressure stays below P<sub><span data-nofact>1</span></sub> × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>k ÷ (k − <span data-nofact>1</span>)</sup>. For this gas that is <span data-nofact>0.555 × 1,201.3 = 667 kPa</span> absolute, far above atmospheric pressure. The API <span data-nofact>520</span> equation for critical flow is:
+
+- A = W ÷ (C × K<sub>d</sub> × P<sub><span data-nofact>1</span></sub> × K<sub>b</sub> × K<sub>c</sub>) × √(T × Z ÷ M)
+
+A is the area in mm², W the flow in kg/h, P<sub><span data-nofact>1</span></sub> the relieving pressure in kPa absolute, T the temperature in kelvin, Z the compressibility and M the molecular weight. C comes from the specific heat ratio k:
+
+- C = <span data-nofact>0.03948</span> × √(k × (<span data-nofact>2</span> ÷ (k + <span data-nofact>1</span>))<sup>(k + <span data-nofact>1</span>) ÷ (k − <span data-nofact>1</span>)</sup>), which is <span data-nofact>0.02598</span> for k = <span data-nofact>1.25</span>
+
+The discharge coefficient K<sub>d</sub> is <span data-nofact>0.975</span> for gas, and the back pressure and rupture disc factors are both <span data-nofact>1.0</span>.
+
+- A = <span data-nofact>20,000 ÷ (0.02598 × 0.975 × 1,201.3) × √(320 × 0.90 ÷ 22) = 2,378 mm²</span>
+
+### Case two: the liquid outlet is blocked
+
+Liquid keeps arriving at <span data-nofact>60,000 kg/h</span>. At <span data-nofact>750 kg/m³</span> that is <span data-nofact>80 m³/h</span>, or <span data-nofact>1,333 L/min</span>. For a valve with certified liquid capacity, the equation uses the flow Q in L/min, the specific gravity G and the pressure drop across the valve in kPa:
+
+- A = <span data-nofact>11.78</span> × Q ÷ K<sub>d</sub> × √(G ÷ pressure drop), with the other correction factors at <span data-nofact>1.0</span>
+- A = <span data-nofact>11.78 × 1,333 ÷ 0.65 × √(0.75 ÷ 1,100) = 631 mm²</span>
+
+The pressure drop is the gauge relieving pressure, because back pressure is taken as zero. Viscosity is ignored for a first pass.
+
+Two assumptions carry this result: the vessel has already filled, so only liquid reaches the valve while the gas still finds its own way out, and the liquid does not flash. In a real separator the liquid is often close to boiling, and gas can reach the valve with it. The single-phase equation does not apply then. AIChE puts the area for two-phase flow at typically <span data-nofact>two to ten times</span> the single-phase area, which could make this the governing case.
+
+### Case three: a fire under the vessel
+
+Only the wall wetted by liquid counts. Half the shell is <span data-nofact>18.85 m²</span> and half of two elliptical heads is <span data-nofact>4.34 m²</span>, so the wetted area is <span data-nofact>23.19 m²</span>. With good drainage and prompt firefighting, API <span data-nofact>521</span> gives the heat absorbed in watts as <span data-nofact>43,200</span> × F × wetted area to the power <span data-nofact>0.82</span>. F is <span data-nofact>1.0</span> for a bare vessel.
+
+- Heat absorbed: <span data-nofact>43,200 × 1.0 × 23.19<sup>0.82</sup> = 568.9 kW</span>
+- Vapour made: <span data-nofact>568.9 × 3,600 ÷ 272.4 = 7,519 kg/h</span>
+- Area, from the gas equation with C = <span data-nofact>0.02464</span>: <span data-nofact>7,519 ÷ (0.02464 × 0.975 × 1,311.3) × √(365.5 × 0.755 ÷ 58.12) = 520 mm²</span>
+
+The liquid is treated as n-butane, whose boiling point at this pressure is <span data-nofact>365.5 K</span> and latent heat <span data-nofact>272.4 kJ/kg</span> in the NIST tables. The area uses a compressibility of <span data-nofact>0.755</span>, worked from the NIST vapour density, and an ideal gas specific heat ratio of <span data-nofact>1.08</span>. Butane is not a safe default: a heavier liquid often has a lower latent heat, which makes more vapour. A real separator holds a mixture, so a real study takes these values from a process simulation.
+
+Sizing the valve does not make the vessel safe in a fire. The wall above the liquid has nothing boiling against it, so it heats quickly and loses strength, and it can fail before the relief valve opens. Depressuring is the main protection, because it takes the stress off the hot wall. Fireproofing and water spray buy time for it to work. The relief file should say what covers this risk.
+
+### What if the fluid is steam, or the flow is not critical?
+
+Steam has its own equation, which holds for critical flow. K<sub>N</sub> corrects for very high pressure and K<sub>SH</sub> for superheat. Both are <span data-nofact>1.0</span> for saturated steam below <span data-nofact>10,339 kPa</span> absolute.
+
+- A = <span data-nofact>190.5</span> × W ÷ (P<sub><span data-nofact>1</span></sub> × K<sub>d</sub> × K<sub>b</sub> × K<sub>c</sub> × K<sub>N</sub> × K<sub>SH</sub>)
+
+In Kezar Engineering’s published example, <span data-nofact>8,000 kg/h</span> of saturated steam at <span data-nofact>1,861.3 kPa</span> absolute needs <span data-nofact>840 mm²</span>, just over a J orifice, so a K is chosen. If back pressure rises above the critical limit, the gas equation changes to a subcritical form that depends on the pressure drop. A thick liquid needs a viscosity factor, worked again once the orifice is known.
+
+## How much do site conditions change the fire case?
+
+They can change it a great deal. Without adequate drainage and firefighting, the constant rises from <span data-nofact>43,200</span> to <span data-nofact>70,900</span>. On the example separator the fire area grows from <span data-nofact>520</span> to about <span data-nofact>850 mm²</span>, which moves that case from a J orifice to a K. Fire-rated insulation works the other way and can cut the load sharply.
+
+| Condition of the example separator | F | Heat absorbed | Required area | Orifice |
+|---|---|---|---|---|
+| Bare, good drainage and firefighting | <span data-nofact>1.0</span> | <span data-nofact>568.9 kW</span> | <span data-nofact>520 mm²</span> | J |
+| Bare, drainage or firefighting not adequate | <span data-nofact>1.0</span> | <span data-nofact>933.7 kW</span> | About <span data-nofact>850 mm²</span> | K |
+| Fire-rated insulation, conductance <span data-nofact>22.7 W/m²K</span>, good drainage | <span data-nofact>0.3</span> | <span data-nofact>170.7 kW</span> | <span data-nofact>156 mm²</span> | F |
+
+The credit for insulation only holds if the insulation stays on during the fire. Ordinary cladding over heat insulation does not count. Water spray earns no credit in the sizing either: a bare vessel with water facilities still has a factor of <span data-nofact>1.0</span>. The drainage claim deserves a check on site, since one blocked channel can undo it.
+
+## What numbers does an engineer need for relief valve sizing?
+
+Most first-pass sizing needs only a short list of values: the allowed pressure rise, the discharge coefficients, the fire constants and the pipework limits. The table gathers them with the public source for each. The final calculation uses the current edition of the standard and the certified capacity of the valve that is bought.
+
+| Quantity | Value | Source |
+|---|---|---|
+| Maximum pressure, one valve | <span data-nofact>110%</span> of MAWP | AIChE CEP |
+| Maximum pressure, several valves | <span data-nofact>116%</span> of MAWP | AIChE CEP |
+| Maximum pressure, fire case | <span data-nofact>121%</span> of MAWP | AIChE CEP |
+| Discharge coefficient, gas and steam | <span data-nofact>0.975</span> | AIChE CEP; Kezar |
+| Discharge coefficient, liquid | <span data-nofact>0.65</span> | AIChE CEP; Kezar |
+| Fire heat input constant, good drainage and firefighting | <span data-nofact>43,200</span> (SI units) | Jeferson Costa |
+| Fire heat input constant, not adequate | <span data-nofact>70,900</span> (SI units) | Jeferson Costa; IChemE gives <span data-nofact>71.0</span> in kW |
+| Factor F, bare vessel, with or without water spray | <span data-nofact>1.0</span> | FEEC |
+| Factor F, fire-rated insulation, by conductance | <span data-nofact>0.3</span> at <span data-nofact>22.7 W/m²K</span>, <span data-nofact>0.15</span> at <span data-nofact>11.4</span>, <span data-nofact>0.075</span> at <span data-nofact>5.7</span> | FEEC |
+| Height limit for wetted area | <span data-nofact>7.6 m</span> above the source of flame | Jeferson Costa |
+| Inlet pressure loss | <span data-nofact>3%</span> of set pressure | ioMosaic; PetroWiki |
+| Back pressure, conventional valve | Under <span data-nofact>10%</span> of set pressure | PetroWiki; Kezar |
+| Back pressure, balanced valve | <span data-nofact>40%</span> (PetroWiki) to about <span data-nofact>50%</span> (Kezar) of set pressure | PetroWiki; Kezar |
+
+### Standard orifice letters and areas
+
+A calculated area is rounded up to the next letter. The letters and effective areas come from API <span data-nofact>526</span>, as listed by Kezar Engineering.
+
+| Orifice | Area, mm² | Area, in² | Orifice | Area, mm² | Area, in² |
+|---|---|---|---|---|---|
+| D | <span data-nofact>71.0</span> | <span data-nofact>0.110</span> | L | <span data-nofact>1,840.6</span> | <span data-nofact>2.853</span> |
+| E | <span data-nofact>126.5</span> | <span data-nofact>0.196</span> | M | <span data-nofact>2,322.6</span> | <span data-nofact>3.60</span> |
+| F | <span data-nofact>198.1</span> | <span data-nofact>0.307</span> | N | <span data-nofact>2,800.0</span> | <span data-nofact>4.34</span> |
+| G | <span data-nofact>324.5</span> | <span data-nofact>0.503</span> | P | <span data-nofact>4,116.1</span> | <span data-nofact>6.38</span> |
+| H | <span data-nofact>506.5</span> | <span data-nofact>0.785</span> | Q | <span data-nofact>7,129.0</span> | <span data-nofact>11.05</span> |
+| J | <span data-nofact>830.3</span> | <span data-nofact>1.287</span> | R | <span data-nofact>10,322.6</span> | <span data-nofact>16.0</span> |
+| K | <span data-nofact>1,185.8</span> | <span data-nofact>1.838</span> | T | <span data-nofact>16,774.2</span> | <span data-nofact>26.0</span> |
+
+These are effective areas for sizing, used with the effective discharge coefficients in the table above. The certified check uses the real flow area and the certified coefficient of the valve. Keep each area with its own coefficient, or the calculated capacity will be wrong.
+
+### Which standard covers which step?
+
+- **API <span data-nofact>521</span>:** the relief cases and the load from each.
+- **API <span data-nofact>520</span> Part I:** the equations that turn a load into an area.
+- **API <span data-nofact>526</span>:** the orifice letters, valve body sizes and flange ratings.
+- **API <span data-nofact>520</span> Part II:** the installation, including inlet loss, outlet piping and reaction force.
+- **ASME Section VIII, Division <span data-nofact>1</span>:** how far the vessel pressure may rise while the valve is open.
+
+Kezar Engineering works to the <span data-nofact>tenth edition (2020)</span> of API <span data-nofact>520</span> Part I and the <span data-nofact>eighth edition (2023)</span> of API <span data-nofact>526</span>. Use the editions named in the project specification.
+
+## What has to be checked after the orifice is chosen?
+
+Check the inlet loss, the back pressure and the valve type at the rated capacity of the chosen valve. A real valve passes what its orifice allows, not what the case asked for. In the example, the N orifice passes about <span data-nofact>23,550 kg/h</span> of gas, so its own pipes must suit that flow and not the <span data-nofact>20,000 kg/h</span> load.
+
+That capacity is a first estimate from the standard area. The final check uses the certified capacity of the valve that is bought.
+
+- **Inlet pipe.** At a set pressure of <span data-nofact>1,000 kPa</span>, the <span data-nofact>3%</span> limit is <span data-nofact>30 kPa</span>. A larger loss can make a valve chatter, which damages the valve and the pipe. Going above the limit needs an engineering analysis on file.
+- **Outlet pipe and header.** For a conventional valve, back pressure built up by its own flow should stay within <span data-nofact>10%</span> of set, here <span data-nofact>100 kPa</span>. Pressure already in the header counts too. If it varies, it shifts the pressure at which a conventional valve opens. If the header cannot meet these limits, a balanced or pilot-operated valve may suit it.
+- **Reaction force.** A valve that discharges to open air pushes back on its own nozzle and on the vessel wall. The support has to carry that force.
+- **Flare header.** Several valves can open together in one event. The header is then checked on the combined relief loads of that event, and the back pressure is found at each valve in the group.
+- **Small loads on a big valve.** The fire case needs only <span data-nofact>19%</span> of the N orifice. At that load the valve may not stay open steadily. Splitting the duty helps: a smaller valve set to open first handles the fire, and a second opens only for the gas case.
+- **Just over a standard size.** If the governing area is slightly larger than a standard orifice, take the next size up. Recheck the inputs too, but never trim a load to make the smaller valve fit.
+
+The nozzle that carries the valve belongs to the vessel design, so its size and loads should go into the [pressure vessel calculation package](/news/pressure-vessel-calculation-package-pv-elite/) early.
+
+## When should relief valve sizing be done again?
+
+Repeat it whenever something changes the load, the fluid or the pipework. Higher throughput, a new control valve trim, a changed set pressure or a new tie-in to the flare header can each move the governing case. The old calculation may still be correct arithmetic for a plant that no longer exists.
+
+A good relief file makes the repeat easy. It should hold:
+
+- the list of cases, including those ruled out and the reason for each;
+- the load, fluid properties and required area for every case kept;
+- the governing case, the chosen orifice and the rated capacity;
+- the inlet loss and back pressure at that rated capacity;
+- the control valve sizes and trims the loads were based on.
+
+Brillante Engineers lists <span data-src="S1">flare network analysis</span> in its [process engineering](/services/process-engineering/) scope. For a plant about to run harder, the wider checks are in [finding the real limit of an existing plant](/news/expert-industrial-engineering-for-manufacturing-industrial-optimization/).
+
+## Frequently asked questions
+
+### What is the governing case in relief valve sizing?
+
+It is the relief case that needs the largest orifice area. Each credible case is worked out separately with its own flow, fluid and relieving pressure. The largest flow does not always win, because a liquid needs far less area per kilogram than a gas.
+
+### What overpressure is allowed when a relief valve is open?
+
+For a pressure vessel, the pressure may rise to <span data-nofact>110%</span> of the maximum allowable working pressure with a single valve, <span data-nofact>116%</span> with more than one valve, and <span data-nofact>121%</span> in a fire case. The relieving pressure used in the area equation follows from that limit. Strictly, the rise above the vessel rating is called accumulation, and overpressure is the rise above set pressure. They are equal when the valve is set at the vessel rating.
+
+### What is the <span data-nofact>3%</span> rule for relief valves?
+
+For a spring-loaded valve, the non-recoverable pressure loss between the protected equipment and the valve should not exceed <span data-nofact>3%</span> of set pressure, calculated at the valve’s rated capacity. A higher loss needs a documented engineering analysis, because the valve may chatter.
+
+### Can a relief valve be too big?
+
+Yes. A valve much larger than its load can open and close rapidly, called chatter, which damages it. It also flows more than the case requires, so the inlet and outlet pipes must be checked for that larger flow. A jump to a much bigger orifice can fail those checks.
+
+***
+
+<span data-src="S1">Flare network analysis</span> is part of our [process engineering](/services/process-engineering/) service. To have a relief case checked, [write to us](/contact/?discipline=process-engineering#enquiry) with the vessel data sheet and the P&ID.
+
 ## Working with a Lahore design office from the Gulf: standards, time zones and deliverables
 URL: https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/
 Date: 2026-12-22
@@ -3610,7 +3906,7 @@ These figures cover the friction part only. Static lift and the pressure differe
 
 ## Which safety checks come with extra throughput?
 
-Extra throughput needs a check of relief valves, flare and vent systems, and a formal change review, before the new rate is run. Relief loads were calculated for the old rate. A plant can reach a higher rate without any alarm and no longer have the protection its documents describe.
+Extra throughput needs a check of relief valves, flare and vent systems, and a formal change review, before the new rate is run. Relief loads were calculated for the old rate. A plant can reach a higher rate without any alarm and no longer have the protection its documents describe. How the worst case sets the valve is worked through in [relief valve sizing](/news/relief-valve-sizing-governing-case/).
 
 Hydrocarbon Processing describes how small changes, such as a new control valve trim, are treated as minor and skip the relief review, then add up over the years. In the United States, OSHA’s process safety rule requires written procedures covering the technical basis, the effect on safety and health, and authorisation before a change is made. It also lists the relief system design basis among the information a site must hold. Elsewhere, local rules and company procedures apply, but the questions are the same.
 
