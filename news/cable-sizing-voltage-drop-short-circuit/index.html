@@ -1,0 +1,487 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Cable Sizing for Motors: Three Checks, Worked Example</title><meta name="description" content="Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next."><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/"><link rel="preload" href="/brillante-preview-v2/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/brillante-preview-v2/fonts/sofia-xcond.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/brillante-preview-v2/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/brillante-preview-v2/apple-touch-icon.png"><meta name="theme-color" content="#0054a2"><meta property="og:site_name" content="Brillante Engineers"><meta property="og:type" content="article"><meta property="og:title" content="Cable Sizing for Motors: Three Checks, Worked Example"><meta property="og:description" content="Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next."><meta property="og:url" content="https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/"><meta property="og:image" content="https://www.brillante-engineers.com/_astro/ai-cable-tray-motor-share.D06PY4U2_ZnNGJb.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Cable Sizing for Motors: Three Checks, Worked Example"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cable Sizing for Motors: Three Checks, Worked Example"><meta name="twitter:description" content="Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next."><meta name="twitter:image" content="https://www.brillante-engineers.com/_astro/ai-cable-tray-motor-share.D06PY4U2_ZnNGJb.jpg"><link rel="sitemap" href="/brillante-preview-v2/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Brillante Engineers news" href="/brillante-preview-v2/news/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.brillante-engineers.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.brillante-engineers.com/news/"},{"@type":"ListItem","position":3,"name":"Cable sizing for a motor: current, voltage drop or short circuit?","item":"https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Cable sizing for a motor: current, voltage drop or short circuit?","description":"Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next.","url":"https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/","mainEntityOfPage":"https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/","datePublished":"2026-12-28T00:00:00.000Z","dateModified":"2026-12-28T00:00:00.000Z","image":"https://www.brillante-engineers.com/_astro/ai-cable-tray-motor.DuxX01Fp_yRhOc.jpg","author":{"@type":"Organization","name":"Brillante Engineers","url":"https://www.brillante-engineers.com"},"publisher":{"@id":"https://www.brillante-engineers.com/#org"},"citation":[{"@type":"CreativeWork","name":"Electrical Installation Guide (Schneider Electric): General method for cable sizing, with correction factors","url":"https://www.electrical-installation.org/enwiki/General_method_for_cable_sizing"},{"@type":"CreativeWork","name":"Electrical Installation Guide: Calculation of voltage drop in steady load conditions","url":"https://www.electrical-installation.org/enwiki/Calculation_of_voltage_drop_in_steady_load_conditions"},{"@type":"CreativeWork","name":"Electrical Installation Guide: Maximum voltage drop","url":"https://www.electrical-installation.org/enwiki/Maximum_voltage_drop"},{"@type":"CreativeWork","name":"Electrical Installation Guide: Verification of the withstand capabilities of cables under short-circuit conditions","url":"https://www.electrical-installation.org/enwiki/Verification_of_the_withstand_capabilities_of_cables_under_short-circuit_conditions"},{"@type":"CreativeWork","name":"Electrical Installation Guide: TN system, earth-fault current calculation","url":"https://www.electrical-installation.org/enwiki/TN_system_-_Earth-fault_current_calculation"},{"@type":"CreativeWork","name":"Electrical Installation Guide: TN system, principle and disconnection times","url":"https://www.electrical-installation.org/enwiki/Automatic_disconnection_for_TN_systems"},{"@type":"CreativeWork","name":"Electrical Installation Guide: Sizing of protective earthing conductor","url":"https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor"},{"@type":"CreativeWork","name":"TiSoft: IEC 60364-5-52 Table B.52.12, current-carrying capacity, XLPE copper, methods E, F and G","url":"https://www.ti-soft.com/en/support/help/electricaldesign/standards/iec-60364-5-52/current-carrying-capacity/table_b_52_12"},{"@type":"CreativeWork","name":"ABB Technical Application Paper 7: Three-phase asynchronous motors, coordination of protective devices","url":"https://library.e.abb.com/public/451760e552194a239c7fec9ebde3fd4a/1SDC007106G0201.pdf"},{"@type":"CreativeWork","name":"Siemens: Industrial Plants, Applications for Electric Power Distribution (starting methods, voltage drop)","url":"https://assets.new.siemens.com/siemens/assets/api/uuid:7527313a-e9d7-43bd-9455-0c435fb61310/power-distribution-industrial-plants.pdf"},{"@type":"CreativeWork","name":"IEEE Houston Section: Distribution system development and preliminary studies, 2016","url":"https://r5.ieee.org/houston/wp-content/uploads/sites/32/2016/01/Preliminary-Electrical-Analysis-Day-2.pdf"},{"@type":"CreativeWork","name":"IEC 60364-4-43:2008 Protection against overcurrent (public preview, clause 434.5.2)","url":"https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf"},{"@type":"CreativeWork","name":"Open Electrical: Cable sizing calculation","url":"https://openelectrical.org/index.php?title=Cable_Sizing_Calculation"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What are the three checks in cable sizing?","acceptedAnswer":{"@type":"Answer","text":"Current, voltage drop and short circuit. The cable must carry the load at the real site temperature and grouping, keep enough voltage at the motor while it starts and runs, and survive a fault until the breaker clears it. The largest of the three answers is the size. A fourth check then confirms that the breaker trips for an earth fault at the far end."}},{"@type":"Question","name":"What voltage drop is allowed for a motor cable?","acceptedAnswer":{"@type":"Answer","text":"The Electrical Installation Guide gives 5% for power circuits on a public low voltage supply and 8% on a private one, measured from the origin of the installation to the load. Those limits apply to steady running, not to starting. The starting limit comes from the project and the motor supplier; the example here uses 10% in the cable."}},{"@type":"Question","name":"Is it safe to just choose one cable size up?","acceptedAnswer":{"@type":"Answer","text":"Not by itself. In the worked example the long run needs three sizes above the current rating, so one size up would still fail. A larger cable also needs larger glands, terminals and bending space, so the extra size should answer a named check."}},{"@type":"Question","name":"What is the k value for a copper cable?","acceptedAnswer":{"@type":"Answer","text":"For the short circuit check, k is 143 for copper with XLPE insulation and 115 for copper with PVC up to 300 mm². It turns the fault current and clearing time into a minimum conductor size: current multiplied by the square root of the time, divided by k."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.brillante-engineers.com/#org","name":"Brillante Engineers","url":"https://www.brillante-engineers.com","logo":"https://www.brillante-engineers.com/media/logo.png","email":"info@brillante-engineers.com"}</script><link rel="stylesheet" href="/brillante-preview-v2/_astro/Base.D8PnFe7j.css"><style>.reach[data-astro-cid-3drm2kog]{background:var(--blue);color:#e3eefa}.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1.7fr 1fr 1fr;width:min(100%,1536px);display:grid}.reach__main[data-astro-cid-3drm2kog]{padding:clamp(40px, 5vw, 80px) var(--s7) clamp(40px, 5vw, 80px) 48px}.reach[data-astro-cid-3drm2kog] h2[data-astro-cid-3drm2kog]{color:var(--white);margin-bottom:var(--s3);max-width:14ch}.reach__a[data-astro-cid-3drm2kog]{gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap;display:flex}.reach__o[data-astro-cid-3drm2kog]{justify-content:flex-start;gap:var(--s2);border-left:2px solid #ffffff59;flex-direction:column;padding:clamp(40px,5vw,80px) clamp(24px,3vw,44px) 40px;font-style:normal;display:flex}.reach__o[data-astro-cid-3drm2kog] strong[data-astro-cid-3drm2kog]{font:750 2.5rem/1 var(--display);color:var(--white)}.reach__o[data-astro-cid-3drm2kog] a[data-astro-cid-3drm2kog]{color:var(--white);align-items:center;min-height:44px;font-size:1.25rem;font-weight:700;display:inline-flex}@media (width<=1000px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr 1fr}.reach__main[data-astro-cid-3drm2kog]{grid-column:1/-1;padding:48px 24px 32px}.reach__o[data-astro-cid-3drm2kog]{border-top:2px solid #ffffff59;border-left:0;padding-top:28px}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:2px solid #ffffff59}}@media (width<=560px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:0}.reach__a[data-astro-cid-3drm2kog] .btn[data-astro-cid-3drm2kog]{width:100%}}
+.ac[data-astro-cid-ce4x22dx]{gap:var(--s5);grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none;display:grid}.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:repeat(2,minmax(0,1fr))}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]{background:var(--white);border:1px solid var(--line);height:100%;color:var(--ink-2);flex-direction:column;text-decoration:none;transition:border-color .2s;display:flex}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover{border-color:var(--blue)}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover .ac__t[data-astro-cid-ce4x22dx]{color:var(--blue)}.ac[data-astro-cid-ce4x22dx] img{aspect-ratio:16/9;object-fit:cover;width:100%}.ac__b[data-astro-cid-ce4x22dx]{gap:var(--s2);padding:var(--s5);flex-direction:column;flex:1;display:flex}.ac__t[data-astro-cid-ce4x22dx]{font:750 1.9rem/1 var(--display);color:var(--ink);text-wrap:balance}.ac__d[data-astro-cid-ce4x22dx]{font-size:1.0625rem;line-height:1.45}.ac__m[data-astro-cid-ce4x22dx]{padding-top:var(--s2);font-size:var(--fs-sm);color:var(--muted);margin-top:auto}@media (width<=1000px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr 1fr}}@media (width<=680px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/brillante-preview-v2/_astro/_slug_.CE8P4YO2.css"><meta name="robots" content="noindex, nofollow"></head> <body><style>#pv-note{display:block;margin:0;background:#111;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center}.pv-form-note{background:#fff4d6;border:1px solid #e0b84a;color:#3a2a00;padding:12px 14px;border-radius:8px;font:500 15px/1.5 system-ui,sans-serif;margin:0 0 16px;grid-column:1/-1}</style><div id="pv-note" role="note">Version 2 preview, not the live site</div> <a class="skip" href="#main">Skip to content</a> <header class="hdr" data-astro-cid-nen7h5rs> <div class="wrap hdr__in" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/" class="hdr__logo" aria-label="Brillante Engineers home" data-astro-cid-nen7h5rs>  <img src="/brillante-preview-v2/_astro/brillante-logo.DeZVROZO_2wsTKH.webp" alt="Brillante Engineers" loading="eager" fetchpriority="high" data-astro-cid-nen7h5rs="true" decoding="async" width="107" height="44"> </a> <a class="hdr__call" href="tel:+924235313338" aria-label="Call the Lahore office" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-astro-cid-nen7h5rs>Call</span></a> <nav class="hdr__nav" aria-label="Main" data-astro-cid-nen7h5rs> <button class="hdr__toggle" type="button" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-open" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-close" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Menu</span> </button> <ul id="menu" class="hdr__menu" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/about/" data-astro-cid-nen7h5rs>About</a></li><li class="has-sub" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/services/" data-astro-cid-nen7h5rs>Services</a> <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Show disciplines</span> </button> <ul id="sub-services" class="sub" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-nen7h5rs>Process Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-nen7h5rs>Piping Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-nen7h5rs>Mechanical and Static Equipment</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-nen7h5rs>Pipeline Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-nen7h5rs>Electrical Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-nen7h5rs>Instrumentation and Controls</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-nen7h5rs>Civil and Structure</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-nen7h5rs>3D Modelling</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-nen7h5rs>EPC Proposal Support</a></li> </ul> </li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/news/" aria-current="page" data-astro-cid-nen7h5rs>News</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/careers/" data-astro-cid-nen7h5rs>Careers</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/contact/" data-astro-cid-nen7h5rs>Contact</a></li> <li class="hdr__cta" data-astro-cid-nen7h5rs><a class="btn" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs>Request a proposal</a></li> </ul> </nav> </div> </header> <nav class="mbar" aria-label="Quick contact" data-astro-cid-nen7h5rs> <a href="tel:+924235313338" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a> <a href="mailto:info@brillante-engineers.com" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a> <a href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Proposal</a> </nav><script type="module">var e=document.querySelector(`.hdr__toggle`),t=document.getElementById(`menu`),n=()=>e?.getAttribute(`aria-expanded`)===`true`,r=r=>{e&&r!==n()&&(e.setAttribute(`aria-expanded`,String(r)),t?.classList.toggle(`open`,r),document.body.style.overflow=r?`hidden`:``,document.querySelectorAll(`body > :not(.hdr, [data-consent], script, style)`).forEach(e=>{e.inert=r}))};e?.addEventListener(`click`,()=>r(!n())),t?.addEventListener(`click`,e=>{e.target.closest(`a`)&&r(!1)});var i=matchMedia(`(min-width: 1081px)`);i.addEventListener(`change`,()=>{i.matches&&r(!1)});var a=()=>i.matches;document.querySelectorAll(`.sub-toggle`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.closest(`li`),n=!t?.classList.contains(`open`);t?.classList.toggle(`open`,n),e.setAttribute(`aria-expanded`,String(n||a()&&!!t?.matches(`:hover`)))});let t=e.closest(`li`);t?.addEventListener(`mouseenter`,()=>{a()&&e.setAttribute(`aria-expanded`,`true`)}),t?.addEventListener(`mouseleave`,()=>{t.classList.contains(`open`)||e.setAttribute(`aria-expanded`,`false`)});let n=()=>{t?.classList.remove(`open`),e.setAttribute(`aria-expanded`,`false`)};t?.addEventListener(`focusout`,e=>{a()&&!t.contains(e.relatedTarget)&&n()}),t?.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())})});var o=document.querySelector(`.mbar`);if(o){let e=()=>o.classList.toggle(`mbar--away`,scrollY<innerHeight*.4);e(),addEventListener(`scroll`,e,{passive:!0})}document.addEventListener(`keydown`,t=>{t.key===`Escape`&&(document.querySelectorAll(`.has-sub.open`).forEach(e=>{e.classList.remove(`open`),e.querySelector(`.sub-toggle`)?.setAttribute(`aria-expanded`,`false`)}),n()&&(r(!1),e?.focus()))});</script> <main id="main" tabindex="-1">  <article class="post" data-astro-cid-hqq7p32a> <header class="post__head" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-hqq7p32a><ol role="list" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/" data-astro-cid-hqq7p32a>Home</a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>News</a></li><li data-astro-cid-hqq7p32a><span aria-current="page" data-astro-cid-hqq7p32a>Article</span></li></ol></nav> <h1 data-astro-cid-hqq7p32a>Cable sizing for a motor: current, voltage drop or short circuit?</h1> <p class="post__meta" data-astro-cid-hqq7p32a> <span data-astro-cid-hqq7p32a>Brillante Engineers</span> <span data-astro-cid-hqq7p32a>Published <time datetime="2026-12-28T00:00:00.000Z" data-nofact data-astro-cid-hqq7p32a>28 December 2026</time></span>  <span data-nofact data-astro-cid-hqq7p32a>19 min read</span> </p> <p class="post__gap" data-astro-cid-hqq7p32a><span class="gap" data-gap="G17"><strong>Content to come:</strong> review by a Brillante engineer before this article is published.</span></p> </div> </header> <figure class="wrap post__cover" data-astro-cid-hqq7p32a> <span class="blur"> <img class="blur__ph" src="data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADwBACdASogABUAPu1qrlCppaQiqAqpMB2JZQDO7C1Pnp3+v41A7RhLwvE3y89EVoAAyS6p28bP85gpK0cJn1Zt1p0ahl1punJNvGrtfidm7SrU0d3jv+x7AcSOCnZ1ePJcGIGSFSEKyQtzwqMQ4IEuiZ1y7jfpGBAGsDpcB/k/PyO6XTEVzxzJjvn/DHNHLYzbxIX2F+8dDrUIHqXDUErD17E/ozvfiqNhIqK44l3AWdBb0AA=" alt="" aria-hidden="true" width="1536" height="1024" decoding="sync">  <img src="/brillante-preview-v2/_astro/ai-cable-tray-motor.DuxX01Fp_Z16TvT.webp" srcset="/brillante-preview-v2/_astro/ai-cable-tray-motor.DuxX01Fp_1v1B7K.webp 640w, /brillante-preview-v2/_astro/ai-cable-tray-motor.DuxX01Fp_Z1wXlFX.webp 960w, /brillante-preview-v2/_astro/ai-cable-tray-motor.DuxX01Fp_1tQ9At.webp 1320w" alt="Illustration: six black power cables laid side by side, touching, on a perforated steel tray in a process plant" sizes="(max-width: 1360px) 100vw, 1320px" loading="eager" decoding="async" fetchpriority="high" data-blur="true" width="1536" height="1024" class="blur__full"> </span> <figcaption class="post__ill" data-astro-cid-hqq7p32a>Illustration, not a photograph of a Brillante project.</figcaption> </figure> <div class="wrap post__grid" data-astro-cid-hqq7p32a> <aside class="post__side" aria-label="About this article" data-astro-cid-hqq7p32a> <nav class="side-block" aria-label="In this article" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>In this article</p> <ol role="list" class="toc" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="#how-does-cable-sizing-work-for-a-motor-feeder" data-astro-cid-hqq7p32a>How does cable sizing work for a motor feeder?</a></li><li data-astro-cid-hqq7p32a><a href="#how-much-current-can-the-cable-carry-on-a-hot-crowded-tray" data-astro-cid-hqq7p32a>How much current can the cable carry on a hot, crowded tray?</a></li><li data-astro-cid-hqq7p32a><a href="#worked-example-when-does-each-check-set-the-size" data-astro-cid-hqq7p32a>Worked example: when does each check set the size?</a></li><li data-astro-cid-hqq7p32a><a href="#how-far-can-each-cable-size-reach-before-starting-voltage-fails" data-astro-cid-hqq7p32a>How far can each cable size reach before starting voltage fails?</a></li><li data-astro-cid-hqq7p32a><a href="#how-does-breaker-speed-change-the-short-circuit-size" data-astro-cid-hqq7p32a>How does breaker speed change the short circuit size?</a></li><li data-astro-cid-hqq7p32a><a href="#will-the-breaker-trip-for-an-earth-fault-at-the-motor" data-astro-cid-hqq7p32a>Will the breaker trip for an earth fault at the motor?</a></li><li data-astro-cid-hqq7p32a><a href="#what-numbers-does-an-engineer-need-for-cable-sizing" data-astro-cid-hqq7p32a>What numbers does an engineer need for cable sizing?</a></li><li data-astro-cid-hqq7p32a><a href="#what-should-be-fixed-before-the-cables-are-ordered" data-astro-cid-hqq7p32a>What should be fixed before the cables are ordered?</a></li><li data-astro-cid-hqq7p32a><a href="#frequently-asked-questions" data-astro-cid-hqq7p32a>Frequently asked questions</a></li></ol> </nav> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Related services</p> <ul role="list" class="side-links" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-hqq7p32a>Electrical Engineering <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li></ul> </div> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Share</p> <ul role="list" class="share" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fcable-sizing-voltage-drop-short-circuit%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>LinkedIn<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://wa.me/?text=Cable%20sizing%20for%20a%20motor%3A%20current%2C%20voltage%20drop%20or%20short%20circuit%3F%20https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fcable-sizing-voltage-drop-short-circuit%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>WhatsApp<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="mailto:?subject=Cable%20sizing%20for%20a%20motor%3A%20current%2C%20voltage%20drop%20or%20short%20circuit%3F&amp;body=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fcable-sizing-voltage-drop-short-circuit%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>Email<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ul> </div> </aside> <div class="prose" data-astro-cid-hqq7p32a> <div class="ab__intro"><div><p>Cable sizing for a motor comes down to three questions. Can the cable carry the current where it is installed? Will enough voltage reach the motor when it starts? Will the cable survive a short circuit until the breaker opens? The hardest question sets the size, and it is not the same one every time. This article takes one <span data-nofact>90 kW</span> motor and changes the distance and the breaker to show the answer move.</p>
+</div><aside class="kp" aria-label="Key points"><p class="kp__t">Key points</p><ul>
+<li>The same motor needs <span data-nofact>95 mm²</span> on a short run, <span data-nofact>185 mm²</span> on a long one and <span data-nofact>120 mm²</span> behind a slow breaker.</li>
+<li>Heat and grouping come first. At <span data-nofact>45 °C</span> with six cables on a tray, a cable keeps only <span data-nofact>64%</span> of its table rating.</li>
+<li>On long runs with direct starting, the start decides, not running. A soft starter can extend the run far more than a bigger cable can.</li>
+<li>Passing all three checks is not the end: on a long run the breaker may not trip for an earth fault at the motor.</li>
+</ul></aside><div class="ab__after">
+</div></div> <section class="sheet ab"><h2 id="how-does-cable-sizing-work-for-a-motor-feeder">How does cable sizing work for a motor feeder?</h2>
+<p>Cable sizing for a motor feeder takes three separate checks: current at site conditions, voltage drop while starting and running, and short circuit withstand. Each check gives its own minimum size. The largest one is chosen, then tested once more to confirm that the breaker clears an earth fault at the far end.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable sizing workflow diagram">
+<svg viewBox="0 0 680 320" width="100%" role="img" aria-labelledby="cs-flow-t cs-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-flow-t">Cable sizing workflow for a motor feeder</title>
+<desc id="cs-flow-d">Motor and route data feed three checks that are done side by side: current at site conditions, voltage drop at start and run, and short circuit until the breaker clears. Each gives a minimum size. The three sizes meet in one box: the largest size governs. The path then goes to the last check, whether the breaker trips for an earth fault at the motor. If it does not, a dashed arrow returns to the motor and route data to change the protection, the starter or the cable.</desc>
+<defs>
+<marker id="cs-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="108" width="140" height="76" rx="6"/>
+<rect x="190" y="14" width="190" height="72" rx="6"/>
+<rect x="190" y="110" width="190" height="72" rx="6"/>
+<rect x="190" y="206" width="190" height="72" rx="6"/>
+<rect x="540" y="108" width="130" height="76" rx="6"/>
+</g>
+<rect x="420" y="108" width="90" height="76" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M150 146H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V50H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V242H188" marker-end="url(#cs-ar)"/>
+<path d="M380 146H418" marker-end="url(#cs-ar)"/>
+<path d="M380 50H465V106" marker-end="url(#cs-ar)"/>
+<path d="M380 242H465V186" marker-end="url(#cs-ar)"/>
+<path d="M510 146H538" marker-end="url(#cs-ar)"/>
+<path d="M605 184V300H80V186" stroke-dasharray="5 4" marker-end="url(#cs-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="80" y="134" font-weight="650">Motor and route</text>
+<text x="80" y="152">current, distance,</text>
+<text x="80" y="169">heat, fault level</text>
+<text x="285" y="45" font-weight="650">Current</text>
+<text x="285" y="64">after heat and grouping</text>
+<text x="285" y="141" font-weight="650">Voltage drop</text>
+<text x="285" y="160">at start, then running</text>
+<text x="285" y="237" font-weight="650">Short circuit</text>
+<text x="285" y="256">until the breaker clears</text>
+<text x="465" y="142" font-weight="650" fill="#ffffff">Largest</text>
+<text x="465" y="160" font-weight="650" fill="#ffffff">size wins</text>
+<text x="605" y="134" font-weight="650">Earth fault</text>
+<text x="605" y="152">does it trip at</text>
+<text x="605" y="169">the far end?</text>
+<text x="490" y="315" font-size="12">No: change protection, starter or cable</text>
+</g>
+</svg>
+</div>
+<figcaption>Three checks run side by side and the largest size wins. The earth fault check comes last because it needs a chosen cable and a chosen breaker.</figcaption>
+</figure>
+<p>The examples below use one motor and one cable type, with figures an engineer can replace:</p>
+<ul>
+<li><strong>Motor:</strong> <span data-nofact>90 kW</span>, <span data-nofact>400 V</span>, three phase. ABB lists <span data-nofact>158 A</span> and a starting current of <span data-nofact>7.1</span> times that. The examples use <span data-nofact>160 A</span> running and <span data-nofact>7</span> times, <span data-nofact>1,120 A</span>, at start.</li>
+<li><strong>Cable:</strong> one multicore copper cable per motor, XLPE insulation, on a perforated tray, with five other loaded cables touching it.</li>
+<li><strong>Site:</strong> <span data-nofact>45 °C</span> air. That is an assumption for the example, not a figure for any site.</li>
+</ul>
+<p>These are teaching examples, not a project.</p>
+</section><section class="sheet ab"><h2 id="how-much-current-can-the-cable-carry-on-a-hot-crowded-tray">How much current can the cable carry on a hot, crowded tray?</h2>
+<p>Much less than its catalogue figure. Tables assume a single cable in <span data-nofact>30 °C</span> air. At <span data-nofact>45 °C</span> the factor for XLPE is <span data-nofact>0.87</span>, and for six touching cables on a perforated tray it is <span data-nofact>0.73</span>. Multiplied together, they leave <span data-nofact>0.635</span>. A <span data-nofact>160 A</span> motor then needs a cable with a table rating of <span data-nofact>252 A</span>.</p>
+<ul>
+<li>Table rating needed = motor current ÷ (temperature factor × grouping factor)</li>
+<li><span data-nofact>160 ÷ (0.87 × 0.73) = 252 A</span></li>
+</ul>
+<p>The <span data-nofact>70 mm²</span> cable is rated <span data-nofact>246 A</span> in the IEC table and just fails. The next size, <span data-nofact>95 mm²</span>, is rated <span data-nofact>298 A</span> and carries <span data-nofact>189 A</span> on this tray. The same motor would need far less on an empty tray in a cool building:</p>
+<table>
+<thead>
+<tr>
+<th>Where the cable runs</th>
+<th>Combined factor</th>
+<th>Table rating needed</th>
+<th>Smallest size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alone, <span data-nofact>30 °C</span></td>
+<td><span data-nofact>1.00</span></td>
+<td><span data-nofact>160 A</span></td>
+<td><span data-nofact>50 mm²</span></td>
+</tr>
+<tr>
+<td>Alone, <span data-nofact>45 °C</span></td>
+<td><span data-nofact>0.87</span></td>
+<td><span data-nofact>184 A</span></td>
+<td><span data-nofact>50 mm²</span></td>
+</tr>
+<tr>
+<td>Six touching, <span data-nofact>30 °C</span></td>
+<td><span data-nofact>0.73</span></td>
+<td><span data-nofact>219 A</span></td>
+<td><span data-nofact>70 mm²</span></td>
+</tr>
+<tr>
+<td>Six touching, <span data-nofact>45 °C</span></td>
+<td><span data-nofact>0.635</span></td>
+<td><span data-nofact>252 A</span></td>
+<td><span data-nofact>95 mm²</span></td>
+</tr>
+<tr>
+<td>Six touching, <span data-nofact>50 °C</span></td>
+<td><span data-nofact>0.599</span></td>
+<td><span data-nofact>267 A</span></td>
+<td><span data-nofact>95 mm²</span></td>
+</tr>
+</tbody>
+</table>
+<p>In this case grouping costs more than the heat. Spacing the cables or using a second tray can be cheaper than more copper. Buried cables use a different set of factors, based on ground temperature and soil.</p>
+<p>One rule is easy to get wrong. The breaker of a motor circuit often protects against short circuit only, and a separate overload relay protects the cable and motor from overload. Open Electrical notes that such a cable is sized on the motor’s full load current, not on the breaker rating. Where the breaker itself gives the overload protection, its setting must also be no higher than the cable’s corrected rating.</p>
+</section><section class="sheet ab"><h2 id="worked-example-when-does-each-check-set-the-size">Worked example: when does each check set the size?</h2>
+<p>Current sets the size on a short run behind a fast breaker, voltage drop sets it on a long run, and short circuit sets it when the breaker is slow. The motor and the tray never change. Only the distance and the fault clearing time do, yet the cable goes from <span data-nofact>95 mm²</span> to <span data-nofact>185 mm²</span> or <span data-nofact>120 mm²</span>.</p>
+<p>The limits are <span data-nofact>10%</span> voltage drop in the cable at start and <span data-nofact>5%</span> while running. The fault level at the switchboard is <span data-nofact>30 kA</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Short run</th>
+<th>Long run</th>
+<th>Slow breaker</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cable length</td>
+<td><span data-nofact>60 m</span></td>
+<td><span data-nofact>170 m</span></td>
+<td><span data-nofact>60 m</span></td>
+</tr>
+<tr>
+<td>Fault cleared in</td>
+<td><span data-nofact>0.1 s</span></td>
+<td><span data-nofact>0.1 s</span></td>
+<td><span data-nofact>0.3 s</span></td>
+</tr>
+<tr>
+<td>Size for current</td>
+<td><strong><span data-nofact>95 mm²</span></strong></td>
+<td><span data-nofact>95 mm²</span></td>
+<td><span data-nofact>95 mm²</span></td>
+</tr>
+<tr>
+<td>Size for running voltage</td>
+<td><span data-nofact>25 mm²</span></td>
+<td><span data-nofact>70 mm²</span></td>
+<td><span data-nofact>25 mm²</span></td>
+</tr>
+<tr>
+<td>Size for starting voltage</td>
+<td><span data-nofact>35 mm²</span></td>
+<td><strong><span data-nofact>185 mm²</span></strong></td>
+<td><span data-nofact>35 mm²</span></td>
+</tr>
+<tr>
+<td>Size for short circuit</td>
+<td><span data-nofact>70 mm²</span></td>
+<td><span data-nofact>70 mm²</span></td>
+<td><strong><span data-nofact>120 mm²</span></strong></td>
+</tr>
+<tr>
+<td><strong>Cable chosen</strong></td>
+<td><strong><span data-nofact>95 mm²</span></strong></td>
+<td><strong><span data-nofact>185 mm²</span></strong></td>
+<td><strong><span data-nofact>120 mm²</span></strong></td>
+</tr>
+<tr>
+<td>Voltage drop at start</td>
+<td><span data-nofact>4.7%</span></td>
+<td><span data-nofact>9.9%</span></td>
+<td><span data-nofact>4.2%</span></td>
+</tr>
+<tr>
+<td>Voltage drop running</td>
+<td><span data-nofact>1.0%</span></td>
+<td><span data-nofact>1.8%</span></td>
+<td><span data-nofact>0.9%</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable size asked for by each check in three situations">
+<svg viewBox="0 0 680 370" width="100%" role="img" aria-labelledby="cs-bar-t cs-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-bar-t">Cable size asked for by each check, same motor in three situations</title>
+<desc id="cs-bar-d">Three groups of three bars, drawn to one scale. On the short run, current asks for the largest cable, short circuit for less and starting voltage for the least. On the long run, current and short circuit ask for the same as before, but starting voltage asks for nearly twice the size that current does. With the slow breaker, short circuit asks for the largest cable, about a quarter above current, and starting voltage for the least.</desc>
+<g font-weight="650">
+<text x="10" y="66">Short run</text>
+<text x="10" y="180">Long run</text>
+<text x="10" y="294">Slow breaker</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M240 14V350"/><path d="M10 118H670M10 232H670" stroke-dasharray="3 4"/></g>
+<g text-anchor="end">
+<text x="230" y="34">Current</text><text x="230" y="64">Starting voltage</text><text x="230" y="94">Short circuit</text>
+<text x="230" y="148">Current</text><text x="230" y="178">Starting voltage</text><text x="230" y="208">Short circuit</text>
+<text x="230" y="262">Current</text><text x="230" y="292">Starting voltage</text><text x="230" y="322">Short circuit</text>
+</g>
+<g fill="#0054a2">
+<rect x="240" y="18" width="190" height="24"/>
+<rect x="240" y="162" width="370" height="24"/>
+<rect x="240" y="306" width="240" height="24"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="1.5">
+<rect x="240" y="48" width="70" height="24"/>
+<rect x="240" y="78" width="140" height="24"/>
+<rect x="240" y="132" width="190" height="24"/>
+<rect x="240" y="192" width="140" height="24"/>
+<rect x="240" y="246" width="190" height="24"/>
+<rect x="240" y="276" width="70" height="24"/>
+</g>
+<g fill="#ffffff" font-weight="650">
+<text x="252" y="35">Sets the size</text>
+<text x="252" y="179">Sets the size</text>
+<text x="252" y="323">Sets the size</text>
+</g>
+<text x="240" y="364" font-size="12">Bar length = conductor size, all to one scale</text>
+</svg>
+</div>
+<figcaption>One motor, one tray, three answers. The bar for current never moves; the other two depend on distance and on the breaker.</figcaption>
+</figure>
+<h3 id="short-run-current-sets-the-size">Short run: current sets the size</h3>
+<p>At <span data-nofact>60 m</span> the <span data-nofact>95 mm²</span> cable chosen for current passes the other checks with room to spare. This is the common case near a motor control centre, and it is why many people treat the current table as the whole job.</p>
+<h3 id="long-run-starting-voltage-sets-the-size">Long run: starting voltage sets the size</h3>
+<p>Voltage drop comes from both the resistance R and the reactance X of the cable:</p>
+<ul>
+<li>Drop in volts = √<span data-nofact>3</span> × current × (R × cos φ + X × sin φ) × length in km</li>
+<li>R is <span data-nofact>23.7</span> ÷ size in mm², and X is <span data-nofact>0.08</span>, both in ohms per km</li>
+<li>The power factor cos φ is <span data-nofact>0.8</span> running and <span data-nofact>0.35</span> at start</li>
+</ul>
+<p>For the <span data-nofact>95 mm²</span> cable at start, over <span data-nofact>170 m</span>:</p>
+<ul>
+<li><span data-nofact>√3 × 1,120 × (0.2495 × 0.35 + 0.08 × 0.937) × 0.170 = 53.5 V</span>, which is <span data-nofact>13.4%</span> of <span data-nofact>400 V</span></li>
+</ul>
+<p>The same formula with the running figures, <span data-nofact>√3 × 160 × (0.2495 × 0.8 + 0.08 × 0.6) × 0.170 = 11.7 V</span>, gives only <span data-nofact>2.9%</span>, so a check on running current alone would have passed it. At start, <span data-nofact>120 mm²</span> still loses <span data-nofact>11.9%</span> and <span data-nofact>150 mm²</span> loses <span data-nofact>10.7%</span>. It takes <span data-nofact>185 mm²</span> to reach <span data-nofact>9.9%</span>, which leaves almost no margin.</p>
+<h3 id="slow-breaker-short-circuit-sets-the-size">Slow breaker: short circuit sets the size</h3>
+<p>A fault heats the copper so fast that almost no heat escapes. The smallest conductor that survives is:</p>
+<ul>
+<li>Size in mm² = fault current in amperes × √(clearing time in seconds) ÷ k</li>
+<li><span data-nofact>30,000 × √0.3 ÷ 143 = 115 mm²</span>, so <span data-nofact>120 mm²</span></li>
+</ul>
+<p>The value of k is <span data-nofact>143</span> for copper with XLPE. A motor breaker normally trips at once on a fault. The delay appears when the breaker is set to wait for one further down, or when a backup breaker has to clear the fault. If this breaker could trip without the delay, <span data-nofact>95 mm²</span> would do again.</p>
+</section><section class="sheet ab"><h2 id="how-far-can-each-cable-size-reach-before-starting-voltage-fails">How far can each cable size reach before starting voltage fails?</h2>
+<p>Not as far as the extra copper suggests. With a <span data-nofact>10%</span> limit, <span data-nofact>95 mm²</span> reaches <span data-nofact>127 m</span> and <span data-nofact>240 mm²</span> reaches <span data-nofact>188 m</span>: two and a half times the copper for <span data-nofact>48%</span> more distance. The reason is reactance, which hardly changes with size and carries much of the drop at start. A soft starter changes far more.</p>
+<p>All figures are for the example motor and tray.</p>
+<table>
+<thead>
+<tr>
+<th>Size</th>
+<th>Carries, on this tray</th>
+<th>Start drop per <span data-nofact>100 m</span></th>
+<th>Longest run, direct start</th>
+<th>Longest run, soft starter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-nofact>70 mm²</span></td>
+<td><span data-nofact>156 A</span>, too low</td>
+<td><span data-nofact>37.5 V</span></td>
+<td>Fails on current</td>
+<td>Fails on current</td>
+</tr>
+<tr>
+<td><span data-nofact>95 mm²</span></td>
+<td><span data-nofact>189 A</span></td>
+<td><span data-nofact>31.5 V</span></td>
+<td><span data-nofact>127 m</span></td>
+<td><span data-nofact>291 m</span>, running limit</td>
+</tr>
+<tr>
+<td><span data-nofact>120 mm²</span></td>
+<td><span data-nofact>220 A</span></td>
+<td><span data-nofact>27.9 V</span></td>
+<td><span data-nofact>143 m</span></td>
+<td><span data-nofact>334 m</span></td>
+</tr>
+<tr>
+<td><span data-nofact>150 mm²</span></td>
+<td><span data-nofact>253 A</span></td>
+<td><span data-nofact>25.3 V</span></td>
+<td><span data-nofact>158 m</span></td>
+<td><span data-nofact>369 m</span></td>
+</tr>
+<tr>
+<td><span data-nofact>185 mm²</span></td>
+<td><span data-nofact>290 A</span></td>
+<td><span data-nofact>23.2 V</span></td>
+<td><span data-nofact>172 m</span></td>
+<td><span data-nofact>401 m</span></td>
+</tr>
+<tr>
+<td><span data-nofact>240 mm²</span></td>
+<td><span data-nofact>342 A</span></td>
+<td><span data-nofact>21.2 V</span></td>
+<td><span data-nofact>188 m</span></td>
+<td><span data-nofact>439 m</span></td>
+</tr>
+</tbody>
+</table>
+<p>The soft starter column uses <span data-nofact>3</span> times rated current, the upper end of the range Siemens gives. At <span data-nofact>95 mm²</span> the <span data-nofact>5%</span> running limit is reached first, at <span data-nofact>291 m</span>. On the long run, a soft starter brings the starting drop of the <span data-nofact>95 mm²</span> cable down from <span data-nofact>13.4%</span> to <span data-nofact>5.7%</span>. It also cuts the starting torque, so the supplier of the driven machine has to confirm that it will still speed up.</p>
+<p>Three warnings before using these lengths:</p>
+<ul>
+<li><strong>They spend the whole <span data-nofact>10%</span> in the cable.</strong> The transformer and the supply behind it drop voltage at the same moment. If they already take half the limit, every length in the table halves. The <span data-nofact>5%</span> running limit also has to cover the cables upstream of the motor feeder.</li>
+<li><strong>The limit is a project decision.</strong> The <span data-nofact>10%</span> used here is a cautious example value. Siemens uses <span data-nofact>10%</span> as a check on dips in the supply network, and in one process plant example allows about <span data-nofact>25%</span> at the motor terminals. The IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals. Agree the figure with the motor supplier before the cables are ordered.</li>
+<li><strong>The starting power factor matters.</strong> At <span data-nofact>0.40</span> instead of <span data-nofact>0.35</span>, the <span data-nofact>185 mm²</span> cable on the long run goes from <span data-nofact>9.9%</span> to <span data-nofact>10.3%</span> and fails.</li>
+</ul>
+<p>A variable speed drive starts the motor at about rated current, so the starting drop largely disappears. The cable type and earth fault protection then follow the drive maker’s instructions, and the effect of harmonics on the supply has to be checked.</p>
+<p>How the transformer side of this sum works is covered in <a href="/brillante-preview-v2/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/">electrical engineering for a process plant</a>.</p>
+</section><section class="sheet ab"><h2 id="how-does-breaker-speed-change-the-short-circuit-size">How does breaker speed change the short circuit size?</h2>
+<p>The size grows with the square root of the clearing time, so a slow breaker is expensive. At <span data-nofact>30 kA</span>, an XLPE copper cable needs <span data-nofact>70 mm²</span> if the fault clears in <span data-nofact>0.1 s</span> and <span data-nofact>240 mm²</span> if it takes a full second. The breaker setting should be fixed before the cable is ordered.</p>
+<table>
+<thead>
+<tr>
+<th>Fault cleared in</th>
+<th>Calculated minimum at <span data-nofact>30 kA</span></th>
+<th>Standard size</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-nofact>0.1 s</span></td>
+<td><span data-nofact>66 mm²</span></td>
+<td><span data-nofact>70 mm²</span></td>
+</tr>
+<tr>
+<td><span data-nofact>0.3 s</span></td>
+<td><span data-nofact>115 mm²</span></td>
+<td><span data-nofact>120 mm²</span></td>
+</tr>
+<tr>
+<td><span data-nofact>0.5 s</span></td>
+<td><span data-nofact>148 mm²</span></td>
+<td><span data-nofact>150 mm²</span></td>
+</tr>
+<tr>
+<td><span data-nofact>1.0 s</span></td>
+<td><span data-nofact>210 mm²</span></td>
+<td><span data-nofact>240 mm²</span></td>
+</tr>
+</tbody>
+</table>
+<p>The formula holds up to <span data-nofact>5 s</span>. Below <span data-nofact>0.1 s</span>, and for any device that limits the current, IEC <span data-nofact>60364-4-43</span> asks for a different comparison: the let-through energy quoted by the maker of the breaker or fuse must be less than k² × S², where S is the conductor size in mm². Fuses and current-limiting breakers often pass far less energy than the full fault current would suggest, and a smaller cable may then be enough.</p>
+<p>Use the fault level at the switchboard end, where it is highest.</p>
+</section><section class="sheet ab"><h2 id="will-the-breaker-trip-for-an-earth-fault-at-the-motor">Will the breaker trip for an earth fault at the motor?</h2>
+<p>Not always, and this is the check most often left out. A long cable limits its own fault current. If the current falls below the breaker’s magnetic trip, the fault stays on until something slower reacts. On the <span data-nofact>170 m</span> run in the example, even the <span data-nofact>185 mm²</span> cable falls well short.</p>
+<p>The Electrical Installation Guide gives a quick method for TN systems, where the motor frame is tied back to the supply earth by a protective conductor:</p>
+<ul>
+<li>Longest protected run = <span data-nofact>0.8</span> × U × S ÷ (ρ × (<span data-nofact>1</span> + m) × trip current)</li>
+<li>U is <span data-nofact>230 V</span> to earth, ρ is <span data-nofact>0.0237</span> and m is the phase conductor size divided by the protective conductor size</li>
+</ul>
+<p>For direct starting, ABB pairs this motor with a breaker set to trip at <span data-nofact>2,400 A</span>. The guide adds <span data-nofact>20%</span> for tolerance, which makes <span data-nofact>2,880 A</span>. It also adds <span data-nofact>20%</span> to the resistance of a <span data-nofact>185 mm²</span> cable. The protective conductor is taken as half the phase size, rounded up, which is the guide’s simplified rule. With a high fault level or a slow breaker, check the protective conductor with the short circuit formula too, using the earth fault current. In the slow breaker case, <span data-nofact>70 mm²</span> withstands about <span data-nofact>18 kA</span> for <span data-nofact>0.3 s</span>. If the earth fault current near the switchboard is higher, choose a larger protective conductor or clear the fault faster.</p>
+<table>
+<thead>
+<tr>
+<th>Cable, phase and protective</th>
+<th>Longest protected run</th>
+<th>At <span data-nofact>60 m</span></th>
+<th>At <span data-nofact>170 m</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-nofact>95 mm²</span> with <span data-nofact>50 mm²</span></td>
+<td><span data-nofact>88 m</span></td>
+<td>Trips</td>
+<td>Not assured</td>
+</tr>
+<tr>
+<td><span data-nofact>120 mm²</span> with <span data-nofact>70 mm²</span></td>
+<td><span data-nofact>119 m</span></td>
+<td>Trips</td>
+<td>Not assured</td>
+</tr>
+<tr>
+<td><span data-nofact>185 mm²</span> with <span data-nofact>95 mm²</span></td>
+<td><span data-nofact>141 m</span></td>
+<td>Trips</td>
+<td>Not assured</td>
+</tr>
+</tbody>
+</table>
+<p>Lowering the trip setting is not an easy way out. ABB allows for about <span data-nofact>12</span> times rated current in the first instants of a start, <span data-nofact>1,920 A</span> here. A <span data-nofact>2,400 A</span> setting that trips <span data-nofact>20%</span> low is already at that figure, so a lower one could trip on a start. The usual answer is earth fault protection: a residual current device or relay that sees the leakage directly, at a far lower current. The relay should trip the breaker, unless the contactor is rated to break the earth fault current. Earth fault protection is also what makes the soft starter option work on the long run, because the <span data-nofact>95 mm²</span> cable fails this check by a wide margin.</p>
+<p>For a circuit of this size the guide allows up to <span data-nofact>5 s</span> to disconnect. The motor’s overload relay is built to ride through a start, so it should not be counted on for that.</p>
+</section><section class="sheet ab"><h2 id="what-numbers-does-an-engineer-need-for-cable-sizing">What numbers does an engineer need for cable sizing?</h2>
+<p>Most first-pass cable sizing for low voltage motors needs only the values below: correction factors, cable resistance and reactance, voltage limits, the k factor and the disconnection time. Each has a public source. The final calculation should use the cable maker’s data and the edition of the standard named in the project.</p>
+<table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Air temperature factor, XLPE</td>
+<td><span data-nofact>0.91</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.87</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.82</span> at <span data-nofact>50 °C</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Air temperature factor, PVC</td>
+<td><span data-nofact>0.87</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.79</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.71</span> at <span data-nofact>50 °C</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Grouping, touching on one perforated tray</td>
+<td><span data-nofact>0.88</span> for two, <span data-nofact>0.82</span> for three, <span data-nofact>0.77</span> for four, <span data-nofact>0.73</span> for six, <span data-nofact>0.72</span> for nine</td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Table rating, XLPE copper, multicore on tray</td>
+<td><span data-nofact>50 mm²: 192 A</span>, <span data-nofact>70 mm²: 246 A</span>, <span data-nofact>95 mm²: 298 A</span>, <span data-nofact>120 mm²: 346 A</span>, <span data-nofact>150 mm²: 399 A</span>, <span data-nofact>185 mm²: 456 A</span>, <span data-nofact>240 mm²: 538 A</span></td>
+<td>TiSoft, IEC <span data-nofact>60364-5-52</span> Table B.<span data-nofact>52.12</span></td>
+</tr>
+<tr>
+<td>Resistance, copper at working temperature</td>
+<td><span data-nofact>23.7</span> ÷ size, ohms per km</td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Resistance, aluminium at working temperature</td>
+<td><span data-nofact>37.6</span> ÷ size, ohms per km</td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Reactance</td>
+<td><span data-nofact>0.08</span> ohms per km</td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Voltage drop, power circuits, steady running</td>
+<td><span data-nofact>5%</span> on a public supply, <span data-nofact>8%</span> on a private one</td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Starting current</td>
+<td><span data-nofact>5</span> to <span data-nofact>7</span> times rated direct, <span data-nofact>1</span> to <span data-nofact>3</span> times with a soft starter</td>
+<td>Siemens</td>
+</tr>
+<tr>
+<td>k, copper</td>
+<td><span data-nofact>143</span> for XLPE, <span data-nofact>115</span> for PVC up to <span data-nofact>300 mm²</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>k, aluminium</td>
+<td><span data-nofact>94</span> for XLPE, <span data-nofact>76</span> for PVC up to <span data-nofact>300 mm²</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Protective conductor, copper</td>
+<td>Half the phase size, above <span data-nofact>35 mm²</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+<tr>
+<td>Disconnection time, larger TN circuits</td>
+<td><span data-nofact>5 s</span></td>
+<td>Electrical Installation Guide</td>
+</tr>
+</tbody>
+</table>
+</section><section class="sheet ab"><h2 id="what-should-be-fixed-before-the-cables-are-ordered">What should be fixed before the cables are ordered?</h2>
+<p>Fix the five inputs that move the answer: the motor’s real current, the route length, the tray loading, the fault level and the breaker settings. Each belongs to a different person and each tends to change late. A cable schedule that records them can be rechecked in minutes when one does.</p>
+<ol>
+<li><strong>Motor data.</strong> Replace catalogue current and starting ratio with the supplier’s figures.</li>
+<li><strong>Route length.</strong> Measure the tray route in the model, with the rises and the tails at both ends. A run close to its limit in the table should not rely on a plan view.</li>
+<li><strong>Tray loading.</strong> Count the cables that will share the tray at the end of the project, not today.</li>
+<li><strong>Fault level and clearing time.</strong> Take both from the short circuit and coordination studies, and ask for the backup clearing time as well.</li>
+<li><strong>Terminals and glands.</strong> Confirm that the motor terminal box accepts the chosen size. A cable upsized for voltage drop may not fit a box made for the motor’s current. The table ratings assume a conductor at <span data-nofact>90 °C</span>, so confirm that the breaker and motor terminals accept the temperature the cable will reach. In areas where gas may be present, the gland must also suit the <a href="/brillante-preview-v2/news/hazardous-area-classification-zones-explained/">hazardous area classification</a>.</li>
+</ol>
+<p>Very large sizes are hard to bend and terminate. Two smaller cables in parallel are a common alternative, but they share a tray, so the grouping factor has to be worked again.</p>
+</section><section class="sheet ab"><h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-are-the-three-checks-in-cable-sizing">What are the three checks in cable sizing?</h3>
+<p>Current, voltage drop and short circuit. The cable must carry the load at the real site temperature and grouping, keep enough voltage at the motor while it starts and runs, and survive a fault until the breaker clears it. The largest of the three answers is the size. A fourth check then confirms that the breaker trips for an earth fault at the far end.</p>
+<h3 id="what-voltage-drop-is-allowed-for-a-motor-cable">What voltage drop is allowed for a motor cable?</h3>
+<p>The Electrical Installation Guide gives <span data-nofact>5%</span> for power circuits on a public low voltage supply and <span data-nofact>8%</span> on a private one, measured from the origin of the installation to the load. Those limits apply to steady running, not to starting. The starting limit comes from the project and the motor supplier; the example here uses <span data-nofact>10%</span> in the cable.</p>
+<h3 id="is-it-safe-to-just-choose-one-cable-size-up">Is it safe to just choose one cable size up?</h3>
+<p>Not by itself. In the worked example the long run needs three sizes above the current rating, so one size up would still fail. A larger cable also needs larger glands, terminals and bending space, so the extra size should answer a named check.</p>
+<h3 id="what-is-the-k-value-for-a-copper-cable">What is the k value for a copper cable?</h3>
+<p>For the short circuit check, k is <span data-nofact>143</span> for copper with XLPE insulation and <span data-nofact>115</span> for copper with PVC up to <span data-nofact>300 mm²</span>. It turns the fault current and clearing time into a minimum conductor size: current multiplied by the square root of the time, divided by k.</p>
+<hr>
+<p>Cable sizing starts with a motor list. <span data-src="S1">Cable system design and equipment sizing</span> are part of our <a href="/brillante-preview-v2/services/electrical-engineering/">electrical engineering</a> service. To have a feeder checked, <a href="/brillante-preview-v2/contact/?discipline=electrical-engineering#enquiry">send us the motor data</a> with the route length and the fault level.</p>
+</section>  <section class="sources sheet" aria-labelledby="src-title" data-astro-cid-hqq7p32a> <h2 id="src-title" data-astro-cid-hqq7p32a>Sources</h2> <ol data-nofact data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/General_method_for_cable_sizing" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide (Schneider Electric): General method for cable sizing, with correction factors<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/Calculation_of_voltage_drop_in_steady_load_conditions" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: Calculation of voltage drop in steady load conditions<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/Maximum_voltage_drop" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: Maximum voltage drop<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/Verification_of_the_withstand_capabilities_of_cables_under_short-circuit_conditions" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: Verification of the withstand capabilities of cables under short-circuit conditions<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/TN_system_-_Earth-fault_current_calculation" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: TN system, earth-fault current calculation<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/Automatic_disconnection_for_TN_systems" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: TN system, principle and disconnection times<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.electrical-installation.org/enwiki/Sizing_of_protective_earthing_conductor" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Electrical Installation Guide: Sizing of protective earthing conductor<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.ti-soft.com/en/support/help/electricaldesign/standards/iec-60364-5-52/current-carrying-capacity/table_b_52_12" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>TiSoft: IEC 60364-5-52 Table B.52.12, current-carrying capacity, XLPE copper, methods E, F and G<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://library.e.abb.com/public/451760e552194a239c7fec9ebde3fd4a/1SDC007106G0201.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>ABB Technical Application Paper 7: Three-phase asynchronous motors, coordination of protective devices<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://assets.new.siemens.com/siemens/assets/api/uuid:7527313a-e9d7-43bd-9455-0c435fb61310/power-distribution-industrial-plants.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Siemens: Industrial Plants, Applications for Electric Power Distribution (starting methods, voltage drop)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://r5.ieee.org/houston/wp-content/uploads/sites/32/2016/01/Preliminary-Electrical-Analysis-Day-2.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>IEEE Houston Section: Distribution system development and preliminary studies, 2016<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://cdn.standards.iteh.ai/samples/12974/f60aed57106343c38c677919978afb15/IEC-60364-4-43-2008.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>IEC 60364-4-43:2008 Protection against overcurrent (public preview, clause 434.5.2)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://openelectrical.org/index.php?title=Cable_Sizing_Calculation" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Open Electrical: Cable sizing calculation<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ol> </section> </div> </div> </article> <section class="section section--panel" aria-labelledby="rel-title" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <div class="section-head" data-astro-cid-hqq7p32a><div data-astro-cid-hqq7p32a><h2 id="rel-title" data-astro-cid-hqq7p32a>Related articles</h2></div><a class="btn btn--ghost" href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>All news <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div> <ul class="ac ac--3" role="list" data-astro-cid-ce4x22dx> <li data-s="process-engineering piping-engineering mechanical-engineering pipeline-engineering electrical-engineering instrumentation-control-engineering civil-structural-engineering 3d-modelling epc-proposal-support" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/working-with-lahore-design-office-from-gulf/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z1ptjk2.webp" srcset="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_23H802.webp 360w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z16kp5F.webp 560w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z29n8UF.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="2400" height="1602"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Working with a Lahore design office from the Gulf: standards, time zones and deliverables</span> <span class="ac__d" data-astro-cid-ce4x22dx>What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-22T00:00:00.000Z" data-astro-cid-ce4x22dx>22 December 2026</time>, 13 min read</span> </span> </a> </li><li data-s="electrical-engineering instrumentation-control-engineering process-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/hazardous-area-classification-zones-explained/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-ex-junction-box.CqA_Qn9k_Z22fe5d.webp" srcset="/brillante-preview-v2/_astro/ai-ex-junction-box.CqA_Qn9k_1JNq9V.webp 360w, /brillante-preview-v2/_astro/ai-ex-junction-box.CqA_Qn9k_1Ss1FS.webp 560w, /brillante-preview-v2/_astro/ai-ex-junction-box.CqA_Qn9k_Z2t2INY.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1250" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Hazardous area classification: how zones are set and what they decide</span> <span class="ac__d" data-astro-cid-ce4x22dx>How release grades, ventilation and gas properties set the three gas zones under IEC and API practice, and how the zones drive electrical equipment selection.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-17T00:00:00.000Z" data-astro-cid-ce4x22dx>17 December 2026</time>, 17 min read</span> </span> </a> </li><li data-s="electrical-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-mcc-room.DPmYgITy_Zdc0B4.webp" srcset="/brillante-preview-v2/_astro/ai-mcc-room.DPmYgITy_1HJnyN.webp 360w, /brillante-preview-v2/_astro/ai-mcc-room.DPmYgITy_1z9Of2.webp 560w, /brillante-preview-v2/_astro/ai-mcc-room.DPmYgITy_Z19LtRy.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1536" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Electrical engineering for a process plant: from load list to energisation</span> <span class="ac__d" data-astro-cid-ce4x22dx>How a plant’s electrical load list becomes transformer sizes, which system studies test them, why motor starting can decide, and what to check before power on.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-01-19T00:00:00.000Z" data-astro-cid-ce4x22dx>19 January 2026</time>, 9 min read</span> </span> </a> </li> </ul> <p class="ill-note" data-nofact data-astro-cid-ce4x22dx>Some pictures here are illustrations, not photographs of Brillante projects.</p> </div> </section><section class="reach" aria-labelledby="reach-t" data-astro-cid-3drm2kog> <div class="wrap reach__g" data-astro-cid-3drm2kog> <div class="reach__main" data-astro-cid-3drm2kog> <h2 id="reach-t" data-astro-cid-3drm2kog>Ask us about this</h2> <p data-astro-cid-3drm2kog>We reply with how we can help. For a tender, name the package and the bid date.</p> <div class="reach__a" data-astro-cid-3drm2kog> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-3drm2kog>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> <a class="btn btn--on-dark" href="mailto:inquiry@brillante-engineers.com" data-astro-cid-3drm2kog><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> inquiry@brillante-engineers.com</a> </div> </div> <address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Lahore</strong> <a href="tel:+924235313338" data-src="S1" data-astro-cid-3drm2kog>+92 42 35313338</a> <span data-src="S2" data-astro-cid-3drm2kog>318, Block H-3, Johar Town, Lahore</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address><address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Karachi</strong> <a href="tel:+922134832916" data-src="S1" data-astro-cid-3drm2kog>+92 21 34832916</a> <span data-src="S1" data-astro-cid-3drm2kog>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address> </div> </section>  </main> <footer class="ftr" data-astro-cid-jo6i4kqk> <div class="wrap ftr__grid" data-astro-cid-jo6i4kqk> <div class="ftr__brand" data-astro-cid-jo6i4kqk> <p class="ftr__name" data-astro-cid-jo6i4kqk>Brillante Engineers</p> <p class="ftr__slogan" data-src="S1" data-astro-cid-jo6i4kqk>From concept to reality</p> <p data-astro-cid-jo6i4kqk>Engineering and Project Management Services for oil and gas, petrochemical and power projects, from offices in Lahore and Karachi.</p> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-jo6i4kqk>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Disciplines</p> <ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-jo6i4kqk>Process Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-jo6i4kqk>Piping Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-jo6i4kqk>Mechanical and Static Equipment</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-jo6i4kqk>Pipeline Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-jo6i4kqk>Electrical Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-jo6i4kqk>Instrumentation and Controls</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-jo6i4kqk>Civil and Structure</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-jo6i4kqk>3D Modelling</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-jo6i4kqk>EPC Proposal Support</a></li></ul> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Company</p> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/about/" data-astro-cid-jo6i4kqk>About</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/projects/" data-astro-cid-jo6i4kqk>Projects</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/project-list/" data-astro-cid-jo6i4kqk>Full project list</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/news/" data-astro-cid-jo6i4kqk>News</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/careers/" data-astro-cid-jo6i4kqk>Careers</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/contact/" data-astro-cid-jo6i4kqk>Contact</a></li> </ul> </div> <div class="ftr__offices" data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Offices</p> <address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Lahore Office</strong> <span data-src="S2" data-astro-cid-jo6i4kqk>318, Block H-3, Johar Town, Lahore</span> <a href="tel:+924235313338" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 42 35313338</a> </address><address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Karachi Office</strong> <span data-src="S1" data-astro-cid-jo6i4kqk>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <a href="tel:+922134832916" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 21 34832916</a> </address> <p class="ftr__line" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:info@brillante-engineers.com" data-astro-cid-jo6i4kqk>info@brillante-engineers.com</a></p>  <p class="ftr__line" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Monday to Friday, 9:00 to 18:30</p> </div> </div> <div class="wrap ftr__base" data-astro-cid-jo6i4kqk> <p data-nofact data-astro-cid-jo6i4kqk>&copy; 2026 Brillante Engineers. All rights reserved.</p> <p data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/privacy/" data-astro-cid-jo6i4kqk>Privacy</a> <span aria-hidden="true" data-astro-cid-jo6i4kqk>&middot;</span> <a href="/brillante-preview-v2/accessibility/" data-astro-cid-jo6i4kqk>Accessibility</a></p> </div> </footer> <div class="gc" role="complementary" aria-label="Enquiry helper" data-gc data-email="info@brillante-engineers.com" data-project-email="inquiry@brillante-engineers.com" data-phone="+92 42 35313338" data-tel="+924235313338" data-sms data-disciplines="[&quot;Process Engineering&quot;,&quot;Piping Engineering&quot;,&quot;Mechanical and Static Equipment&quot;,&quot;Pipeline Engineering&quot;,&quot;Electrical Engineering&quot;,&quot;Instrumentation and Controls&quot;,&quot;Civil and Structure&quot;,&quot;3D Modelling&quot;,&quot;EPC Proposal Support&quot;]" data-astro-cid-arnkexwd> <a class="gc__fab" href="/brillante-preview-v2/contact/#enquiry" data-gc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="gc-panel" data-astro-cid-arnkexwd> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> <span data-astro-cid-arnkexwd>Ask us</span> </a> <section class="gc__panel" id="gc-panel" role="dialog" aria-modal="false" aria-labelledby="gc-title" hidden data-astro-cid-arnkexwd> <header class="gc__head" data-astro-cid-arnkexwd> <h2 id="gc-title" tabindex="-1" data-astro-cid-arnkexwd>How can we help?</h2> <button type="button" class="gc__x" data-gc-close aria-label="Close the chat" data-astro-cid-arnkexwd><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button> </header> <div class="gc__prog" data-gc-prog hidden data-astro-cid-arnkexwd> <p data-gc-step data-astro-cid-arnkexwd></p> <div class="gc__bar" aria-hidden="true" data-astro-cid-arnkexwd><i data-gc-bar data-astro-cid-arnkexwd></i></div> </div> <div class="gc__body" data-gc-body aria-live="polite" data-astro-cid-arnkexwd></div> <div class="gc__foot" data-gc-foot data-astro-cid-arnkexwd></div> <template data-gc-form data-astro-cid-arnkexwd> <form class="gc__form" data-form="chat" data-enhance="manual" action="https://brillante-forms.brillante-engineers.workers.dev/api/contact" method="post" enctype="multipart/form-data" novalidate data-astro-cid-arnkexwd><p role="note" class="pv-form-note">Preview copy: this form really sends. It goes to the Brillante inboxes as it will on the live site, so please use test details, not real CVs or personal data.</p> <input type="hidden" name="enquiry" data-astro-cid-arnkexwd> <input type="hidden" name="discipline" data-astro-cid-arnkexwd> <input type="hidden" name="deadline" data-astro-cid-arnkexwd> <input type="hidden" name="name" data-astro-cid-arnkexwd> <input type="hidden" name="company" data-astro-cid-arnkexwd> <input type="hidden" name="email" data-astro-cid-arnkexwd> <input type="hidden" name="phone" data-astro-cid-arnkexwd> <input type="hidden" name="message" data-astro-cid-arnkexwd> <div class="hp" data-hp aria-hidden="true" data-astro-cid-arnkexwd><label for="gc-website" data-astro-cid-arnkexwd>Leave this field empty</label><input id="gc-website" name="website" type="text" tabindex="-1" autocomplete="off" data-astro-cid-arnkexwd></div> <div class="field field--turnstile" data-field data-astro-cid-arnkexwd> <p class="field__hint" data-turnstile-note hidden data-astro-cid-arnkexwd>Please complete the spam check below; the message sends as soon as it passes.</p> <div class="turnstile" id="gc-turnstile" data-turnstile data-sitekey="0x4AAAAAAG_XHwHWQjXNZljd" hidden data-astro-cid-arnkexwd></div> <p class="field__error" id="gc-turnstile-error" hidden data-astro-cid-arnkexwd></p> </div> <button class="btn gc__send" type="submit" data-astro-cid-arnkexwd>Send message <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button> </form> </template> </section> </div>  </body> </html><script type="module" src="/brillante-preview-v2/_astro/Base.astro_astro_type_script_index_0_lang.DL7LeIDd.js"></script><script type="module">var e=`IntersectionObserver`in window?new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-in`),e.unobserve(t.target))}),{rootMargin:`0px 0px -10% 0px`}):null;document.querySelectorAll(`.reveal-img`).forEach(t=>e?e.observe(t):t.classList.add(`is-in`)),document.querySelectorAll(`img[data-blur]`).forEach(e=>{if(e.complete)return;e.classList.add(`is-loading`);let t=()=>e.classList.remove(`is-loading`);e.addEventListener(`load`,t,{once:!0}),e.addEventListener(`error`,t,{once:!0})});var t=!1,n=()=>{t||(t=!0,document.querySelectorAll(`img[data-blur][loading="lazy"]`).forEach(e=>e.loading=`eager`))};try{new PerformanceObserver((e,t)=>{e.getEntries().length&&(t.disconnect(),setTimeout(n,200))}).observe({type:`largest-contentful-paint`,buffered:!0})}catch{}var r=()=>setTimeout(n,2500);document.readyState===`complete`?r():addEventListener(`load`,r,{once:!0});var i=matchMedia(`(prefers-reduced-motion: reduce)`).matches,a=e=>{let t=e.firstChild,n=t?.nodeType===3?/^(\d+)(.*)$/s.exec(t.textContent):null;if(!n)return;let r=+n[1],i=performance.now(),a=e=>{let o=Math.min(1,(e-i)/900);t.textContent=Math.round(r*(1-(1-o)**3))+n[2],o<1&&requestAnimationFrame(a)};requestAnimationFrame(a)};if(!i&&`IntersectionObserver`in window){let e=new IntersectionObserver(t=>t.forEach(t=>{let n=t.target;if(n.dataset.seen)t.isIntersecting&&(e.unobserve(n),n.classList.add(`is-in`),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a));else{if(n.dataset.seen=`1`,t.isIntersecting){e.unobserve(n),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a);return}n.classList.add(`anim`)}}),{rootMargin:`0px 0px -15% 0px`});document.querySelectorAll(`.draw, .figures, .steps`).forEach(t=>e.observe(t))}document.querySelectorAll(`.pm__table`).forEach(e=>{let t=t=>{e.querySelectorAll(`.is-col`).forEach(e=>e.classList.remove(`is-col`));let n=t?.closest(`td, th`);!n||n.cellIndex<1||e.querySelectorAll(`tr`).forEach(e=>e.cells[n.cellIndex]?.classList.add(`is-col`))};e.addEventListener(`pointerover`,e=>t(e.target)),e.addEventListener(`pointerleave`,()=>t(null)),e.addEventListener(`focusin`,e=>t(e.target)),e.addEventListener(`focusout`,()=>t(null))});</script><script type="module">var e=new Map;document.querySelectorAll(`.prose table`).forEach((t,n)=>{let r=document.createElement(`div`);r.className=`tscroll`,r.setAttribute(`role`,`region`),r.tabIndex=0;let i=t.previousElementSibling;for(;i&&!/^H[23]$/.test(i.tagName);)i=i.previousElementSibling;let a=i?`Table: ${i.textContent?.trim()}`:`Table ${n+1}`,o=(e.get(a)??0)+1;e.set(a,o),r.setAttribute(`aria-label`,o>1?`${a} (${o})`:a),t.before(r),r.append(t);let s=document.createElement(`p`);s.className=`tscroll__hint`,s.textContent=`Swipe the table sideways to see every column.`,r.after(s);let c=()=>r.classList.toggle(`tscroll--wide`,r.scrollWidth>r.clientWidth+1);c(),addEventListener(`resize`,c,{passive:!0})}),document.querySelectorAll(`.prose .flow__scroll`).forEach((e,t)=>{let n=document.createElement(`p`);n.className=`flow__hint`,n.id=`flow-hint-${t+1}`,e.setAttribute(`aria-describedby`,n.id),n.textContent=`Swipe or scroll the diagram sideways to see all of it.`,e.after(n);let r=()=>{let t=e.scrollWidth>e.clientWidth+1;e.classList.toggle(`flow__scroll--wide`,t),t?e.tabIndex=0:e.removeAttribute(`tabindex`)};r(),addEventListener(`resize`,r,{passive:!0})});</script>

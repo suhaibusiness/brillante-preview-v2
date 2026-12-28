@@ -32,6 +32,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [Cable sizing for a motor: current, voltage drop or short circuit?](https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/): Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next.
 - [Relief valve sizing: which relief case sets the size?](https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/): How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve.
 - [Working with a Lahore design office from the Gulf: standards, time zones and deliverables](https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/): What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.
 - [From point cloud to 3D model: laser scanning for brownfield revamps](https://www.brillante-engineers.com/news/point-cloud-to-3d-model-brownfield-revamps/): How laser scan data supports brownfield tie-ins and clash checks in E3D and Smart 3D, what accuracy to specify, and where scan-based models still mislead.

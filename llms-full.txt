@@ -553,6 +553,302 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Cable sizing for a motor: current, voltage drop or short circuit?
+URL: https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/
+Date: 2026-12-28
+
+Cable sizing for a motor comes down to three questions. Can the cable carry the current where it is installed? Will enough voltage reach the motor when it starts? Will the cable survive a short circuit until the breaker opens? The hardest question sets the size, and it is not the same one every time. This article takes one <span data-nofact>90 kW</span> motor and changes the distance and the breaker to show the answer move.
+
+**Key points**
+
+- The same motor needs <span data-nofact>95 mm²</span> on a short run, <span data-nofact>185 mm²</span> on a long one and <span data-nofact>120 mm²</span> behind a slow breaker.
+- Heat and grouping come first. At <span data-nofact>45 °C</span> with six cables on a tray, a cable keeps only <span data-nofact>64%</span> of its table rating.
+- On long runs with direct starting, the start decides, not running. A soft starter can extend the run far more than a bigger cable can.
+- Passing all three checks is not the end: on a long run the breaker may not trip for an earth fault at the motor.
+
+## How does cable sizing work for a motor feeder?
+
+Cable sizing for a motor feeder takes three separate checks: current at site conditions, voltage drop while starting and running, and short circuit withstand. Each check gives its own minimum size. The largest one is chosen, then tested once more to confirm that the breaker clears an earth fault at the far end.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable sizing workflow diagram">
+<svg viewBox="0 0 680 320" width="100%" role="img" aria-labelledby="cs-flow-t cs-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-flow-t">Cable sizing workflow for a motor feeder</title>
+<desc id="cs-flow-d">Motor and route data feed three checks that are done side by side: current at site conditions, voltage drop at start and run, and short circuit until the breaker clears. Each gives a minimum size. The three sizes meet in one box: the largest size governs. The path then goes to the last check, whether the breaker trips for an earth fault at the motor. If it does not, a dashed arrow returns to the motor and route data to change the protection, the starter or the cable.</desc>
+<defs>
+<marker id="cs-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="10" y="108" width="140" height="76" rx="6"/>
+<rect x="190" y="14" width="190" height="72" rx="6"/>
+<rect x="190" y="110" width="190" height="72" rx="6"/>
+<rect x="190" y="206" width="190" height="72" rx="6"/>
+<rect x="540" y="108" width="130" height="76" rx="6"/>
+</g>
+<rect x="420" y="108" width="90" height="76" rx="6" fill="#0054a2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M150 146H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V50H188" marker-end="url(#cs-ar)"/>
+<path d="M170 146V242H188" marker-end="url(#cs-ar)"/>
+<path d="M380 146H418" marker-end="url(#cs-ar)"/>
+<path d="M380 50H465V106" marker-end="url(#cs-ar)"/>
+<path d="M380 242H465V186" marker-end="url(#cs-ar)"/>
+<path d="M510 146H538" marker-end="url(#cs-ar)"/>
+<path d="M605 184V300H80V186" stroke-dasharray="5 4" marker-end="url(#cs-ar)"/>
+</g>
+<g text-anchor="middle">
+<text x="80" y="134" font-weight="650">Motor and route</text>
+<text x="80" y="152">current, distance,</text>
+<text x="80" y="169">heat, fault level</text>
+<text x="285" y="45" font-weight="650">Current</text>
+<text x="285" y="64">after heat and grouping</text>
+<text x="285" y="141" font-weight="650">Voltage drop</text>
+<text x="285" y="160">at start, then running</text>
+<text x="285" y="237" font-weight="650">Short circuit</text>
+<text x="285" y="256">until the breaker clears</text>
+<text x="465" y="142" font-weight="650" fill="#ffffff">Largest</text>
+<text x="465" y="160" font-weight="650" fill="#ffffff">size wins</text>
+<text x="605" y="134" font-weight="650">Earth fault</text>
+<text x="605" y="152">does it trip at</text>
+<text x="605" y="169">the far end?</text>
+<text x="490" y="315" font-size="12">No: change protection, starter or cable</text>
+</g>
+</svg>
+</div>
+<figcaption>Three checks run side by side and the largest size wins. The earth fault check comes last because it needs a chosen cable and a chosen breaker.</figcaption>
+</figure>
+
+The examples below use one motor and one cable type, with figures an engineer can replace:
+
+- **Motor:** <span data-nofact>90 kW</span>, <span data-nofact>400 V</span>, three phase. ABB lists <span data-nofact>158 A</span> and a starting current of <span data-nofact>7.1</span> times that. The examples use <span data-nofact>160 A</span> running and <span data-nofact>7</span> times, <span data-nofact>1,120 A</span>, at start.
+- **Cable:** one multicore copper cable per motor, XLPE insulation, on a perforated tray, with five other loaded cables touching it.
+- **Site:** <span data-nofact>45 °C</span> air. That is an assumption for the example, not a figure for any site.
+
+These are teaching examples, not a project.
+
+## How much current can the cable carry on a hot, crowded tray?
+
+Much less than its catalogue figure. Tables assume a single cable in <span data-nofact>30 °C</span> air. At <span data-nofact>45 °C</span> the factor for XLPE is <span data-nofact>0.87</span>, and for six touching cables on a perforated tray it is <span data-nofact>0.73</span>. Multiplied together, they leave <span data-nofact>0.635</span>. A <span data-nofact>160 A</span> motor then needs a cable with a table rating of <span data-nofact>252 A</span>.
+
+- Table rating needed = motor current ÷ (temperature factor × grouping factor)
+- <span data-nofact>160 ÷ (0.87 × 0.73) = 252 A</span>
+
+The <span data-nofact>70 mm²</span> cable is rated <span data-nofact>246 A</span> in the IEC table and just fails. The next size, <span data-nofact>95 mm²</span>, is rated <span data-nofact>298 A</span> and carries <span data-nofact>189 A</span> on this tray. The same motor would need far less on an empty tray in a cool building:
+
+| Where the cable runs | Combined factor | Table rating needed | Smallest size |
+|---|---|---|---|
+| Alone, <span data-nofact>30 °C</span> | <span data-nofact>1.00</span> | <span data-nofact>160 A</span> | <span data-nofact>50 mm²</span> |
+| Alone, <span data-nofact>45 °C</span> | <span data-nofact>0.87</span> | <span data-nofact>184 A</span> | <span data-nofact>50 mm²</span> |
+| Six touching, <span data-nofact>30 °C</span> | <span data-nofact>0.73</span> | <span data-nofact>219 A</span> | <span data-nofact>70 mm²</span> |
+| Six touching, <span data-nofact>45 °C</span> | <span data-nofact>0.635</span> | <span data-nofact>252 A</span> | <span data-nofact>95 mm²</span> |
+| Six touching, <span data-nofact>50 °C</span> | <span data-nofact>0.599</span> | <span data-nofact>267 A</span> | <span data-nofact>95 mm²</span> |
+
+In this case grouping costs more than the heat. Spacing the cables or using a second tray can be cheaper than more copper. Buried cables use a different set of factors, based on ground temperature and soil.
+
+One rule is easy to get wrong. The breaker of a motor circuit often protects against short circuit only, and a separate overload relay protects the cable and motor from overload. Open Electrical notes that such a cable is sized on the motor’s full load current, not on the breaker rating. Where the breaker itself gives the overload protection, its setting must also be no higher than the cable’s corrected rating.
+
+## Worked example: when does each check set the size?
+
+Current sets the size on a short run behind a fast breaker, voltage drop sets it on a long run, and short circuit sets it when the breaker is slow. The motor and the tray never change. Only the distance and the fault clearing time do, yet the cable goes from <span data-nofact>95 mm²</span> to <span data-nofact>185 mm²</span> or <span data-nofact>120 mm²</span>.
+
+The limits are <span data-nofact>10%</span> voltage drop in the cable at start and <span data-nofact>5%</span> while running. The fault level at the switchboard is <span data-nofact>30 kA</span>.
+
+| Item | Short run | Long run | Slow breaker |
+|---|---|---|---|
+| Cable length | <span data-nofact>60 m</span> | <span data-nofact>170 m</span> | <span data-nofact>60 m</span> |
+| Fault cleared in | <span data-nofact>0.1 s</span> | <span data-nofact>0.1 s</span> | <span data-nofact>0.3 s</span> |
+| Size for current | **<span data-nofact>95 mm²</span>** | <span data-nofact>95 mm²</span> | <span data-nofact>95 mm²</span> |
+| Size for running voltage | <span data-nofact>25 mm²</span> | <span data-nofact>70 mm²</span> | <span data-nofact>25 mm²</span> |
+| Size for starting voltage | <span data-nofact>35 mm²</span> | **<span data-nofact>185 mm²</span>** | <span data-nofact>35 mm²</span> |
+| Size for short circuit | <span data-nofact>70 mm²</span> | <span data-nofact>70 mm²</span> | **<span data-nofact>120 mm²</span>** |
+| **Cable chosen** | **<span data-nofact>95 mm²</span>** | **<span data-nofact>185 mm²</span>** | **<span data-nofact>120 mm²</span>** |
+| Voltage drop at start | <span data-nofact>4.7%</span> | <span data-nofact>9.9%</span> | <span data-nofact>4.2%</span> |
+| Voltage drop running | <span data-nofact>1.0%</span> | <span data-nofact>1.8%</span> | <span data-nofact>0.9%</span> |
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Cable size asked for by each check in three situations">
+<svg viewBox="0 0 680 370" width="100%" role="img" aria-labelledby="cs-bar-t cs-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cs-bar-t">Cable size asked for by each check, same motor in three situations</title>
+<desc id="cs-bar-d">Three groups of three bars, drawn to one scale. On the short run, current asks for the largest cable, short circuit for less and starting voltage for the least. On the long run, current and short circuit ask for the same as before, but starting voltage asks for nearly twice the size that current does. With the slow breaker, short circuit asks for the largest cable, about a quarter above current, and starting voltage for the least.</desc>
+<g font-weight="650">
+<text x="10" y="66">Short run</text>
+<text x="10" y="180">Long run</text>
+<text x="10" y="294">Slow breaker</text>
+</g>
+<g stroke="#33415c" stroke-width="1"><path d="M240 14V350"/><path d="M10 118H670M10 232H670" stroke-dasharray="3 4"/></g>
+<g text-anchor="end">
+<text x="230" y="34">Current</text><text x="230" y="64">Starting voltage</text><text x="230" y="94">Short circuit</text>
+<text x="230" y="148">Current</text><text x="230" y="178">Starting voltage</text><text x="230" y="208">Short circuit</text>
+<text x="230" y="262">Current</text><text x="230" y="292">Starting voltage</text><text x="230" y="322">Short circuit</text>
+</g>
+<g fill="#0054a2">
+<rect x="240" y="18" width="190" height="24"/>
+<rect x="240" y="162" width="370" height="24"/>
+<rect x="240" y="306" width="240" height="24"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="1.5">
+<rect x="240" y="48" width="70" height="24"/>
+<rect x="240" y="78" width="140" height="24"/>
+<rect x="240" y="132" width="190" height="24"/>
+<rect x="240" y="192" width="140" height="24"/>
+<rect x="240" y="246" width="190" height="24"/>
+<rect x="240" y="276" width="70" height="24"/>
+</g>
+<g fill="#ffffff" font-weight="650">
+<text x="252" y="35">Sets the size</text>
+<text x="252" y="179">Sets the size</text>
+<text x="252" y="323">Sets the size</text>
+</g>
+<text x="240" y="364" font-size="12">Bar length = conductor size, all to one scale</text>
+</svg>
+</div>
+<figcaption>One motor, one tray, three answers. The bar for current never moves; the other two depend on distance and on the breaker.</figcaption>
+</figure>
+
+### Short run: current sets the size
+
+At <span data-nofact>60 m</span> the <span data-nofact>95 mm²</span> cable chosen for current passes the other checks with room to spare. This is the common case near a motor control centre, and it is why many people treat the current table as the whole job.
+
+### Long run: starting voltage sets the size
+
+Voltage drop comes from both the resistance R and the reactance X of the cable:
+
+- Drop in volts = √<span data-nofact>3</span> × current × (R × cos φ + X × sin φ) × length in km
+- R is <span data-nofact>23.7</span> ÷ size in mm², and X is <span data-nofact>0.08</span>, both in ohms per km
+- The power factor cos φ is <span data-nofact>0.8</span> running and <span data-nofact>0.35</span> at start
+
+For the <span data-nofact>95 mm²</span> cable at start, over <span data-nofact>170 m</span>:
+
+- <span data-nofact>√3 × 1,120 × (0.2495 × 0.35 + 0.08 × 0.937) × 0.170 = 53.5 V</span>, which is <span data-nofact>13.4%</span> of <span data-nofact>400 V</span>
+
+The same formula with the running figures, <span data-nofact>√3 × 160 × (0.2495 × 0.8 + 0.08 × 0.6) × 0.170 = 11.7 V</span>, gives only <span data-nofact>2.9%</span>, so a check on running current alone would have passed it. At start, <span data-nofact>120 mm²</span> still loses <span data-nofact>11.9%</span> and <span data-nofact>150 mm²</span> loses <span data-nofact>10.7%</span>. It takes <span data-nofact>185 mm²</span> to reach <span data-nofact>9.9%</span>, which leaves almost no margin.
+
+### Slow breaker: short circuit sets the size
+
+A fault heats the copper so fast that almost no heat escapes. The smallest conductor that survives is:
+
+- Size in mm² = fault current in amperes × √(clearing time in seconds) ÷ k
+- <span data-nofact>30,000 × √0.3 ÷ 143 = 115 mm²</span>, so <span data-nofact>120 mm²</span>
+
+The value of k is <span data-nofact>143</span> for copper with XLPE. A motor breaker normally trips at once on a fault. The delay appears when the breaker is set to wait for one further down, or when a backup breaker has to clear the fault. If this breaker could trip without the delay, <span data-nofact>95 mm²</span> would do again.
+
+## How far can each cable size reach before starting voltage fails?
+
+Not as far as the extra copper suggests. With a <span data-nofact>10%</span> limit, <span data-nofact>95 mm²</span> reaches <span data-nofact>127 m</span> and <span data-nofact>240 mm²</span> reaches <span data-nofact>188 m</span>: two and a half times the copper for <span data-nofact>48%</span> more distance. The reason is reactance, which hardly changes with size and carries much of the drop at start. A soft starter changes far more.
+
+All figures are for the example motor and tray.
+
+| Size | Carries, on this tray | Start drop per <span data-nofact>100 m</span> | Longest run, direct start | Longest run, soft starter |
+|---|---|---|---|---|
+| <span data-nofact>70 mm²</span> | <span data-nofact>156 A</span>, too low | <span data-nofact>37.5 V</span> | Fails on current | Fails on current |
+| <span data-nofact>95 mm²</span> | <span data-nofact>189 A</span> | <span data-nofact>31.5 V</span> | <span data-nofact>127 m</span> | <span data-nofact>291 m</span>, running limit |
+| <span data-nofact>120 mm²</span> | <span data-nofact>220 A</span> | <span data-nofact>27.9 V</span> | <span data-nofact>143 m</span> | <span data-nofact>334 m</span> |
+| <span data-nofact>150 mm²</span> | <span data-nofact>253 A</span> | <span data-nofact>25.3 V</span> | <span data-nofact>158 m</span> | <span data-nofact>369 m</span> |
+| <span data-nofact>185 mm²</span> | <span data-nofact>290 A</span> | <span data-nofact>23.2 V</span> | <span data-nofact>172 m</span> | <span data-nofact>401 m</span> |
+| <span data-nofact>240 mm²</span> | <span data-nofact>342 A</span> | <span data-nofact>21.2 V</span> | <span data-nofact>188 m</span> | <span data-nofact>439 m</span> |
+
+The soft starter column uses <span data-nofact>3</span> times rated current, the upper end of the range Siemens gives. At <span data-nofact>95 mm²</span> the <span data-nofact>5%</span> running limit is reached first, at <span data-nofact>291 m</span>. On the long run, a soft starter brings the starting drop of the <span data-nofact>95 mm²</span> cable down from <span data-nofact>13.4%</span> to <span data-nofact>5.7%</span>. It also cuts the starting torque, so the supplier of the driven machine has to confirm that it will still speed up.
+
+Three warnings before using these lengths:
+
+- **They spend the whole <span data-nofact>10%</span> in the cable.** The transformer and the supply behind it drop voltage at the same moment. If they already take half the limit, every length in the table halves. The <span data-nofact>5%</span> running limit also has to cover the cables upstream of the motor feeder.
+- **The limit is a project decision.** The <span data-nofact>10%</span> used here is a cautious example value. Siemens uses <span data-nofact>10%</span> as a check on dips in the supply network, and in one process plant example allows about <span data-nofact>25%</span> at the motor terminals. The IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals. Agree the figure with the motor supplier before the cables are ordered.
+- **The starting power factor matters.** At <span data-nofact>0.40</span> instead of <span data-nofact>0.35</span>, the <span data-nofact>185 mm²</span> cable on the long run goes from <span data-nofact>9.9%</span> to <span data-nofact>10.3%</span> and fails.
+
+A variable speed drive starts the motor at about rated current, so the starting drop largely disappears. The cable type and earth fault protection then follow the drive maker’s instructions, and the effect of harmonics on the supply has to be checked.
+
+How the transformer side of this sum works is covered in [electrical engineering for a process plant](/news/from-design-to-execution-electrical-engineering-excellence-by-brillante-engineers/).
+
+## How does breaker speed change the short circuit size?
+
+The size grows with the square root of the clearing time, so a slow breaker is expensive. At <span data-nofact>30 kA</span>, an XLPE copper cable needs <span data-nofact>70 mm²</span> if the fault clears in <span data-nofact>0.1 s</span> and <span data-nofact>240 mm²</span> if it takes a full second. The breaker setting should be fixed before the cable is ordered.
+
+| Fault cleared in | Calculated minimum at <span data-nofact>30 kA</span> | Standard size |
+|---|---|---|
+| <span data-nofact>0.1 s</span> | <span data-nofact>66 mm²</span> | <span data-nofact>70 mm²</span> |
+| <span data-nofact>0.3 s</span> | <span data-nofact>115 mm²</span> | <span data-nofact>120 mm²</span> |
+| <span data-nofact>0.5 s</span> | <span data-nofact>148 mm²</span> | <span data-nofact>150 mm²</span> |
+| <span data-nofact>1.0 s</span> | <span data-nofact>210 mm²</span> | <span data-nofact>240 mm²</span> |
+
+The formula holds up to <span data-nofact>5 s</span>. Below <span data-nofact>0.1 s</span>, and for any device that limits the current, IEC <span data-nofact>60364-4-43</span> asks for a different comparison: the let-through energy quoted by the maker of the breaker or fuse must be less than k² × S², where S is the conductor size in mm². Fuses and current-limiting breakers often pass far less energy than the full fault current would suggest, and a smaller cable may then be enough.
+
+Use the fault level at the switchboard end, where it is highest.
+
+## Will the breaker trip for an earth fault at the motor?
+
+Not always, and this is the check most often left out. A long cable limits its own fault current. If the current falls below the breaker’s magnetic trip, the fault stays on until something slower reacts. On the <span data-nofact>170 m</span> run in the example, even the <span data-nofact>185 mm²</span> cable falls well short.
+
+The Electrical Installation Guide gives a quick method for TN systems, where the motor frame is tied back to the supply earth by a protective conductor:
+
+- Longest protected run = <span data-nofact>0.8</span> × U × S ÷ (ρ × (<span data-nofact>1</span> + m) × trip current)
+- U is <span data-nofact>230 V</span> to earth, ρ is <span data-nofact>0.0237</span> and m is the phase conductor size divided by the protective conductor size
+
+For direct starting, ABB pairs this motor with a breaker set to trip at <span data-nofact>2,400 A</span>. The guide adds <span data-nofact>20%</span> for tolerance, which makes <span data-nofact>2,880 A</span>. It also adds <span data-nofact>20%</span> to the resistance of a <span data-nofact>185 mm²</span> cable. The protective conductor is taken as half the phase size, rounded up, which is the guide’s simplified rule. With a high fault level or a slow breaker, check the protective conductor with the short circuit formula too, using the earth fault current. In the slow breaker case, <span data-nofact>70 mm²</span> withstands about <span data-nofact>18 kA</span> for <span data-nofact>0.3 s</span>. If the earth fault current near the switchboard is higher, choose a larger protective conductor or clear the fault faster.
+
+| Cable, phase and protective | Longest protected run | At <span data-nofact>60 m</span> | At <span data-nofact>170 m</span> |
+|---|---|---|---|
+| <span data-nofact>95 mm²</span> with <span data-nofact>50 mm²</span> | <span data-nofact>88 m</span> | Trips | Not assured |
+| <span data-nofact>120 mm²</span> with <span data-nofact>70 mm²</span> | <span data-nofact>119 m</span> | Trips | Not assured |
+| <span data-nofact>185 mm²</span> with <span data-nofact>95 mm²</span> | <span data-nofact>141 m</span> | Trips | Not assured |
+
+Lowering the trip setting is not an easy way out. ABB allows for about <span data-nofact>12</span> times rated current in the first instants of a start, <span data-nofact>1,920 A</span> here. A <span data-nofact>2,400 A</span> setting that trips <span data-nofact>20%</span> low is already at that figure, so a lower one could trip on a start. The usual answer is earth fault protection: a residual current device or relay that sees the leakage directly, at a far lower current. The relay should trip the breaker, unless the contactor is rated to break the earth fault current. Earth fault protection is also what makes the soft starter option work on the long run, because the <span data-nofact>95 mm²</span> cable fails this check by a wide margin.
+
+For a circuit of this size the guide allows up to <span data-nofact>5 s</span> to disconnect. The motor’s overload relay is built to ride through a start, so it should not be counted on for that.
+
+## What numbers does an engineer need for cable sizing?
+
+Most first-pass cable sizing for low voltage motors needs only the values below: correction factors, cable resistance and reactance, voltage limits, the k factor and the disconnection time. Each has a public source. The final calculation should use the cable maker’s data and the edition of the standard named in the project.
+
+| Quantity | Value | Source |
+|---|---|---|
+| Air temperature factor, XLPE | <span data-nofact>0.91</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.87</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.82</span> at <span data-nofact>50 °C</span> | Electrical Installation Guide |
+| Air temperature factor, PVC | <span data-nofact>0.87</span> at <span data-nofact>40 °C</span>, <span data-nofact>0.79</span> at <span data-nofact>45 °C</span>, <span data-nofact>0.71</span> at <span data-nofact>50 °C</span> | Electrical Installation Guide |
+| Grouping, touching on one perforated tray | <span data-nofact>0.88</span> for two, <span data-nofact>0.82</span> for three, <span data-nofact>0.77</span> for four, <span data-nofact>0.73</span> for six, <span data-nofact>0.72</span> for nine | Electrical Installation Guide |
+| Table rating, XLPE copper, multicore on tray | <span data-nofact>50 mm²: 192 A</span>, <span data-nofact>70 mm²: 246 A</span>, <span data-nofact>95 mm²: 298 A</span>, <span data-nofact>120 mm²: 346 A</span>, <span data-nofact>150 mm²: 399 A</span>, <span data-nofact>185 mm²: 456 A</span>, <span data-nofact>240 mm²: 538 A</span> | TiSoft, IEC <span data-nofact>60364-5-52</span> Table B.<span data-nofact>52.12</span> |
+| Resistance, copper at working temperature | <span data-nofact>23.7</span> ÷ size, ohms per km | Electrical Installation Guide |
+| Resistance, aluminium at working temperature | <span data-nofact>37.6</span> ÷ size, ohms per km | Electrical Installation Guide |
+| Reactance | <span data-nofact>0.08</span> ohms per km | Electrical Installation Guide |
+| Voltage drop, power circuits, steady running | <span data-nofact>5%</span> on a public supply, <span data-nofact>8%</span> on a private one | Electrical Installation Guide |
+| Starting current | <span data-nofact>5</span> to <span data-nofact>7</span> times rated direct, <span data-nofact>1</span> to <span data-nofact>3</span> times with a soft starter | Siemens |
+| k, copper | <span data-nofact>143</span> for XLPE, <span data-nofact>115</span> for PVC up to <span data-nofact>300 mm²</span> | Electrical Installation Guide |
+| k, aluminium | <span data-nofact>94</span> for XLPE, <span data-nofact>76</span> for PVC up to <span data-nofact>300 mm²</span> | Electrical Installation Guide |
+| Protective conductor, copper | Half the phase size, above <span data-nofact>35 mm²</span> | Electrical Installation Guide |
+| Disconnection time, larger TN circuits | <span data-nofact>5 s</span> | Electrical Installation Guide |
+
+## What should be fixed before the cables are ordered?
+
+Fix the five inputs that move the answer: the motor’s real current, the route length, the tray loading, the fault level and the breaker settings. Each belongs to a different person and each tends to change late. A cable schedule that records them can be rechecked in minutes when one does.
+
+1. **Motor data.** Replace catalogue current and starting ratio with the supplier’s figures.
+2. **Route length.** Measure the tray route in the model, with the rises and the tails at both ends. A run close to its limit in the table should not rely on a plan view.
+3. **Tray loading.** Count the cables that will share the tray at the end of the project, not today.
+4. **Fault level and clearing time.** Take both from the short circuit and coordination studies, and ask for the backup clearing time as well.
+5. **Terminals and glands.** Confirm that the motor terminal box accepts the chosen size. A cable upsized for voltage drop may not fit a box made for the motor’s current. The table ratings assume a conductor at <span data-nofact>90 °C</span>, so confirm that the breaker and motor terminals accept the temperature the cable will reach. In areas where gas may be present, the gland must also suit the [hazardous area classification](/news/hazardous-area-classification-zones-explained/).
+
+Very large sizes are hard to bend and terminate. Two smaller cables in parallel are a common alternative, but they share a tray, so the grouping factor has to be worked again.
+
+## Frequently asked questions
+
+### What are the three checks in cable sizing?
+
+Current, voltage drop and short circuit. The cable must carry the load at the real site temperature and grouping, keep enough voltage at the motor while it starts and runs, and survive a fault until the breaker clears it. The largest of the three answers is the size. A fourth check then confirms that the breaker trips for an earth fault at the far end.
+
+### What voltage drop is allowed for a motor cable?
+
+The Electrical Installation Guide gives <span data-nofact>5%</span> for power circuits on a public low voltage supply and <span data-nofact>8%</span> on a private one, measured from the origin of the installation to the load. Those limits apply to steady running, not to starting. The starting limit comes from the project and the motor supplier; the example here uses <span data-nofact>10%</span> in the cable.
+
+### Is it safe to just choose one cable size up?
+
+Not by itself. In the worked example the long run needs three sizes above the current rating, so one size up would still fail. A larger cable also needs larger glands, terminals and bending space, so the extra size should answer a named check.
+
+### What is the k value for a copper cable?
+
+For the short circuit check, k is <span data-nofact>143</span> for copper with XLPE insulation and <span data-nofact>115</span> for copper with PVC up to <span data-nofact>300 mm²</span>. It turns the fault current and clearing time into a minimum conductor size: current multiplied by the square root of the time, divided by k.
+
+***
+
+Cable sizing starts with a motor list. <span data-src="S1">Cable system design and equipment sizing</span> are part of our [electrical engineering](/services/electrical-engineering/) service. To have a feeder checked, [send us the motor data](/contact/?discipline=electrical-engineering#enquiry) with the route length and the fault level.
+
 ## Relief valve sizing: which relief case sets the size?
 URL: https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/
 Date: 2026-12-25
@@ -3736,7 +4032,7 @@ Siemens gives a quick check: divide the motor’s starting power by the transfor
 
 Siemens asks whether starting can cause a drop of more than <span data-nofact>10%</span>. The direct start fails that test on a transformer with spare capacity. At six times rated current, passing would take nearly <span data-nofact>3,500 kVA</span> at the same impedance. The choice is then a larger transformer, a different starter or a separate supply for the motor. A soft starter also cuts the starting torque, because torque follows the square of the voltage, so the compressor supplier has to confirm that the machine will still accelerate.
 
-The quick check ignores the grid, the cables and the load already running. The full study includes them, and often sets a tighter limit at the busbar: Siemens quotes <span data-nofact>5%</span> as a typical maximum. For preliminary work, the IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals during starting, and advises confirming that the motors are specified that way.
+The quick check ignores the grid, the cables and the load already running. The full study includes them, and often sets a tighter limit at the busbar: Siemens quotes <span data-nofact>5%</span> as a typical maximum. For preliminary work, the IEEE Houston course assumes at least <span data-nofact>80%</span> voltage at the motor terminals during starting, and advises confirming that the motors are specified that way. How the same start decides the cable to the motor is worked through in [cable sizing for a motor](/news/cable-sizing-voltage-drop-short-circuit/).
 
 ## What do the system studies check?
 
