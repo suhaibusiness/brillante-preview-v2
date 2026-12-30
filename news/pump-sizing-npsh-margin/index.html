@@ -1,0 +1,431 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pump Sizing: Head, Power and NPSH Margin, Worked</title><meta name="description" content="Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum."><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/"><link rel="preload" href="/brillante-preview-v2/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/brillante-preview-v2/fonts/sofia-xcond.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/brillante-preview-v2/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/brillante-preview-v2/apple-touch-icon.png"><meta name="theme-color" content="#0054a2"><meta property="og:site_name" content="Brillante Engineers"><meta property="og:type" content="article"><meta property="og:title" content="Pump Sizing: Head, Power and NPSH Margin, Worked"><meta property="og:description" content="Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum."><meta property="og:url" content="https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/"><meta property="og:image" content="https://www.brillante-engineers.com/_astro/ai-process-pump-share.PsFgmEuG_1nUeQ0.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Pump Sizing: Head, Power and NPSH Margin, Worked"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Pump Sizing: Head, Power and NPSH Margin, Worked"><meta name="twitter:description" content="Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum."><meta name="twitter:image" content="https://www.brillante-engineers.com/_astro/ai-process-pump-share.PsFgmEuG_1nUeQ0.jpg"><link rel="sitemap" href="/brillante-preview-v2/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Brillante Engineers news" href="/brillante-preview-v2/news/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.brillante-engineers.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.brillante-engineers.com/news/"},{"@type":"ListItem","position":3,"name":"Pump sizing: head, power and the NPSH margin that decides it","item":"https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Pump sizing: head, power and the NPSH margin that decides it","description":"Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum.","url":"https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/","mainEntityOfPage":"https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/","datePublished":"2026-12-29T00:00:00.000Z","dateModified":"2026-12-29T00:00:00.000Z","image":"https://www.brillante-engineers.com/_astro/ai-process-pump.9H5skZlo_ZgVqjP.jpg","author":{"@type":"Organization","name":"Brillante Engineers","url":"https://www.brillante-engineers.com"},"publisher":{"@id":"https://www.brillante-engineers.com/#org"},"citation":[{"@type":"CreativeWork","name":"ANSI/HI 9.6.1-2017, Rotodynamic Pumps: Guideline for NPSH Margin (public copy)","url":"https://law.resource.org/pub/us/cfr/ibr/inc/ansi/ansi.hi.9.6.1.2017.pdf"},{"@type":"CreativeWork","name":"Hydraulic Institute: ANSI/HI 9.6.1-2024, what changed in the new edition","url":"https://www.pumps.org/product/ansi-hi-9-6-1-rotodynamic-pumps-guideline-for-npsh-margin"},{"@type":"CreativeWork","name":"Amarinth: API 610, pump selection and curve evaluation guide","url":"https://www.amarinth.com/public_library/Amarinth-white-paper-API-610-pump-selection-and-curve-evaluation-RevA.pdf"},{"@type":"CreativeWork","name":"Forte Services: Electric motors, sizing a motor for a pump (API 610 percentages)","url":"https://forteservicesinc.com/about-us/library/electric-motors"},{"@type":"CreativeWork","name":"IOGP S-615: Supplementary Specification to API Standard 610 Centrifugal Pumps, January 2022","url":"http://jip33.iogp.org/wp-content/uploads/2022/01/Supplementary-Spec-to-API-Standard-610-Centrifugal-Pumps-S-615v2022-01.pdf"},{"@type":"CreativeWork","name":"Texas A&M Turbomachinery Laboratory: Influence of impeller suction specific speed on vibration performance","url":"https://turbolab.tamu.edu/wp-content/uploads/2018/08/Lecture_11.pdf"},{"@type":"CreativeWork","name":"US Department of Energy: Improving Pumping System Performance, a sourcebook for industry, second edition","url":"https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf"},{"@type":"CreativeWork","name":"NIST Chemistry WebBook: thermophysical properties of fluid systems (water and propane at saturation)","url":"https://webbook.nist.gov/chemistry/fluid/"},{"@type":"CreativeWork","name":"Baker Hughes Masoneilan: Valve Sizing Handbook (pressure drop across a control valve)","url":"https://dam.bakerhughes.com/asset/7904dd2c-4254-49ae-abef-8fa37962f919/Masoneilan-Valve-Sizing-Rules-Tech-Spec-English.pdf"},{"@type":"CreativeWork","name":"IEC 60072-1:2022, preferred rated outputs for motors (public preview)","url":"https://standards.iteh.ai/catalog/standards/iec/fe06b5a7-f641-4032-bcda-5270b15ea88b/iec-60072-1-2022"},{"@type":"CreativeWork","name":"Pentair Berkeley: centrifugal pump care manual (suction piping)","url":"https://www.pentair.com/content/dam/extranet/web/nam/berkeley/manuals/b1521-berkeley-care-iom.pdf"},{"@type":"CreativeWork","name":"ChemProcessEng: Pumps, head, NPSH, pump curves and API 610","url":"https://chemprocesseng.com/lessons/pumps"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is NPSH margin?","acceptedAnswer":{"@type":"Answer","text":"NPSH margin is the suction head the system offers (NPSHa) minus the suction head the pump needs (NPSHr), in metres of liquid. The pump maker normally states NPSHr at the point where the pump has already lost 3% of its head to cavitation, so a pump with no margin is already cavitating."}},{"@type":"Question","name":"How much NPSH margin does a pump need?","acceptedAnswer":{"@type":"Answer","text":"For hydrocarbon process pumps, the 2017 Hydraulic Institute guideline gives a ratio of 1.1 with at least 1.0 m. Other services differ, and the 2024 edition should be checked before a figure goes into a specification. The margin must hold at the lowest level, the hottest liquid and the highest flow."}},{"@type":"Question","name":"Does raising the vessel pressure increase NPSH?","acceptedAnswer":{"@type":"Answer","text":"Not when the liquid is boiling at that pressure, as it is in a reflux drum or an LPG vessel. The vapour pressure rises with the vessel pressure and the two cancel. Only liquid height above the pump, less suction losses, is left. Pressure does help when the liquid is well below its boiling point."}},{"@type":"Question","name":"How much margin should be added to the pump head?","acceptedAnswer":{"@type":"Answer","text":"Add margin once, usually on flow, and record it in the design basis. In the worked example, another 10% on head alone moves the motor from 37 kW to 45 kW and wastes about 21.6 MWh a year at the shaft (8,000 running hours), because the control valve has to burn the surplus."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.brillante-engineers.com/#org","name":"Brillante Engineers","url":"https://www.brillante-engineers.com","logo":"https://www.brillante-engineers.com/media/logo.png","email":"info@brillante-engineers.com"}</script><link rel="stylesheet" href="/brillante-preview-v2/_astro/Base.D8PnFe7j.css"><style>.reach[data-astro-cid-3drm2kog]{background:var(--blue);color:#e3eefa}.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1.7fr 1fr 1fr;width:min(100%,1536px);display:grid}.reach__main[data-astro-cid-3drm2kog]{padding:clamp(40px, 5vw, 80px) var(--s7) clamp(40px, 5vw, 80px) 48px}.reach[data-astro-cid-3drm2kog] h2[data-astro-cid-3drm2kog]{color:var(--white);margin-bottom:var(--s3);max-width:14ch}.reach__a[data-astro-cid-3drm2kog]{gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap;display:flex}.reach__o[data-astro-cid-3drm2kog]{justify-content:flex-start;gap:var(--s2);border-left:2px solid #ffffff59;flex-direction:column;padding:clamp(40px,5vw,80px) clamp(24px,3vw,44px) 40px;font-style:normal;display:flex}.reach__o[data-astro-cid-3drm2kog] strong[data-astro-cid-3drm2kog]{font:750 2.5rem/1 var(--display);color:var(--white)}.reach__o[data-astro-cid-3drm2kog] a[data-astro-cid-3drm2kog]{color:var(--white);align-items:center;min-height:44px;font-size:1.25rem;font-weight:700;display:inline-flex}@media (width<=1000px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr 1fr}.reach__main[data-astro-cid-3drm2kog]{grid-column:1/-1;padding:48px 24px 32px}.reach__o[data-astro-cid-3drm2kog]{border-top:2px solid #ffffff59;border-left:0;padding-top:28px}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:2px solid #ffffff59}}@media (width<=560px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:0}.reach__a[data-astro-cid-3drm2kog] .btn[data-astro-cid-3drm2kog]{width:100%}}
+.ac[data-astro-cid-ce4x22dx]{gap:var(--s5);grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none;display:grid}.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:repeat(2,minmax(0,1fr))}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]{background:var(--white);border:1px solid var(--line);height:100%;color:var(--ink-2);flex-direction:column;text-decoration:none;transition:border-color .2s;display:flex}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover{border-color:var(--blue)}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover .ac__t[data-astro-cid-ce4x22dx]{color:var(--blue)}.ac[data-astro-cid-ce4x22dx] img{aspect-ratio:16/9;object-fit:cover;width:100%}.ac__b[data-astro-cid-ce4x22dx]{gap:var(--s2);padding:var(--s5);flex-direction:column;flex:1;display:flex}.ac__t[data-astro-cid-ce4x22dx]{font:750 1.9rem/1 var(--display);color:var(--ink);text-wrap:balance}.ac__d[data-astro-cid-ce4x22dx]{font-size:1.0625rem;line-height:1.45}.ac__m[data-astro-cid-ce4x22dx]{padding-top:var(--s2);font-size:var(--fs-sm);color:var(--muted);margin-top:auto}@media (width<=1000px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr 1fr}}@media (width<=680px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/brillante-preview-v2/_astro/_slug_.CE8P4YO2.css"><meta name="robots" content="noindex, nofollow"></head> <body><style>#pv-note{display:block;margin:0;background:#111;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center}.pv-form-note{background:#fff4d6;border:1px solid #e0b84a;color:#3a2a00;padding:12px 14px;border-radius:8px;font:500 15px/1.5 system-ui,sans-serif;margin:0 0 16px;grid-column:1/-1}</style><div id="pv-note" role="note">Version 2 preview, not the live site</div> <a class="skip" href="#main">Skip to content</a> <header class="hdr" data-astro-cid-nen7h5rs> <div class="wrap hdr__in" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/" class="hdr__logo" aria-label="Brillante Engineers home" data-astro-cid-nen7h5rs>  <img src="/brillante-preview-v2/_astro/brillante-logo.DeZVROZO_2wsTKH.webp" alt="Brillante Engineers" loading="eager" fetchpriority="high" data-astro-cid-nen7h5rs="true" decoding="async" width="107" height="44"> </a> <a class="hdr__call" href="tel:+924235313338" aria-label="Call the Lahore office" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-astro-cid-nen7h5rs>Call</span></a> <nav class="hdr__nav" aria-label="Main" data-astro-cid-nen7h5rs> <button class="hdr__toggle" type="button" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-open" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-close" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Menu</span> </button> <ul id="menu" class="hdr__menu" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/about/" data-astro-cid-nen7h5rs>About</a></li><li class="has-sub" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/services/" data-astro-cid-nen7h5rs>Services</a> <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Show disciplines</span> </button> <ul id="sub-services" class="sub" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-nen7h5rs>Process Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-nen7h5rs>Piping Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-nen7h5rs>Mechanical and Static Equipment</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-nen7h5rs>Pipeline Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-nen7h5rs>Electrical Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-nen7h5rs>Instrumentation and Controls</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-nen7h5rs>Civil and Structure</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-nen7h5rs>3D Modelling</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-nen7h5rs>EPC Proposal Support</a></li> </ul> </li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/news/" aria-current="page" data-astro-cid-nen7h5rs>News</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/careers/" data-astro-cid-nen7h5rs>Careers</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/contact/" data-astro-cid-nen7h5rs>Contact</a></li> <li class="hdr__cta" data-astro-cid-nen7h5rs><a class="btn" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs>Request a proposal</a></li> </ul> </nav> </div> </header> <nav class="mbar" aria-label="Quick contact" data-astro-cid-nen7h5rs> <a href="tel:+924235313338" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a> <a href="mailto:info@brillante-engineers.com" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a> <a href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Proposal</a> </nav><script type="module">var e=document.querySelector(`.hdr__toggle`),t=document.getElementById(`menu`),n=()=>e?.getAttribute(`aria-expanded`)===`true`,r=r=>{e&&r!==n()&&(e.setAttribute(`aria-expanded`,String(r)),t?.classList.toggle(`open`,r),document.body.style.overflow=r?`hidden`:``,document.querySelectorAll(`body > :not(.hdr, [data-consent], script, style)`).forEach(e=>{e.inert=r}))};e?.addEventListener(`click`,()=>r(!n())),t?.addEventListener(`click`,e=>{e.target.closest(`a`)&&r(!1)});var i=matchMedia(`(min-width: 1081px)`);i.addEventListener(`change`,()=>{i.matches&&r(!1)});var a=()=>i.matches;document.querySelectorAll(`.sub-toggle`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.closest(`li`),n=!t?.classList.contains(`open`);t?.classList.toggle(`open`,n),e.setAttribute(`aria-expanded`,String(n||a()&&!!t?.matches(`:hover`)))});let t=e.closest(`li`);t?.addEventListener(`mouseenter`,()=>{a()&&e.setAttribute(`aria-expanded`,`true`)}),t?.addEventListener(`mouseleave`,()=>{t.classList.contains(`open`)||e.setAttribute(`aria-expanded`,`false`)});let n=()=>{t?.classList.remove(`open`),e.setAttribute(`aria-expanded`,`false`)};t?.addEventListener(`focusout`,e=>{a()&&!t.contains(e.relatedTarget)&&n()}),t?.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())})});var o=document.querySelector(`.mbar`);if(o){let e=()=>o.classList.toggle(`mbar--away`,scrollY<innerHeight*.4);e(),addEventListener(`scroll`,e,{passive:!0})}document.addEventListener(`keydown`,t=>{t.key===`Escape`&&(document.querySelectorAll(`.has-sub.open`).forEach(e=>{e.classList.remove(`open`),e.querySelector(`.sub-toggle`)?.setAttribute(`aria-expanded`,`false`)}),n()&&(r(!1),e?.focus()))});</script> <main id="main" tabindex="-1">  <article class="post" data-astro-cid-hqq7p32a> <header class="post__head" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-hqq7p32a><ol role="list" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/" data-astro-cid-hqq7p32a>Home</a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>News</a></li><li data-astro-cid-hqq7p32a><span aria-current="page" data-astro-cid-hqq7p32a>Article</span></li></ol></nav> <h1 data-astro-cid-hqq7p32a>Pump sizing: head, power and the NPSH margin that decides it</h1> <p class="post__meta" data-astro-cid-hqq7p32a> <span data-astro-cid-hqq7p32a>Brillante Engineers</span> <span data-astro-cid-hqq7p32a>Published <time datetime="2026-12-29T00:00:00.000Z" data-nofact data-astro-cid-hqq7p32a>29 December 2026</time></span>  <span data-nofact data-astro-cid-hqq7p32a>18 min read</span> </p> <p class="post__gap" data-astro-cid-hqq7p32a><span class="gap" data-gap="G17"><strong>Content to come:</strong> review by a Brillante engineer before this article is published.</span></p> </div> </header> <figure class="wrap post__cover" data-astro-cid-hqq7p32a> <span class="blur"> <img class="blur__ph" src="data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAABQBQCdASogABUAPu1irVAppSQisBgIATAdiWIAwoGNST0kM0+BjHQm4h6nBnKLV9wq8AAA/FskMnEyRBAPBDcPMYPXvoJ2JgMEH6mf5P8rBxSybRSUYn5YUmJdsnC38T9Y0s9zm2K+36Ze1icIzIXyI1vwD5A8176IrIidgvwyd5iJnUhTUYavyFOrz7/UeilPONfI5zmf19KdVEwpzF6F/Iw0vyQEIFzR6DRZZqkgMaUrg3Lvx9wUU2LL8U/EDhDfv5PwHSx1aN8JC9DnG8YHv+GGbHUJjCuZvhuPHGIX2olFXQ/mAAAA" alt="" aria-hidden="true" width="1536" height="1024" decoding="sync">  <img src="/brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_1gPjBB.webp" srcset="/brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_Z1lsjIF.webp 640w, /brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_2hSws5.webp 960w, /brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_Z1YoIlt.webp 1320w" alt="Illustration: a horizontal centrifugal pump driven by an electric motor through a yellow coupling guard, on a steel base in a process plant" sizes="(max-width: 1360px) 100vw, 1320px" loading="eager" decoding="async" fetchpriority="high" data-blur="true" width="1536" height="1024" class="blur__full"> </span> <figcaption class="post__ill" data-astro-cid-hqq7p32a>Illustration, not a photograph of a Brillante project.</figcaption> </figure> <div class="wrap post__grid" data-astro-cid-hqq7p32a> <aside class="post__side" aria-label="About this article" data-astro-cid-hqq7p32a> <nav class="side-block" aria-label="In this article" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>In this article</p> <ol role="list" class="toc" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="#what-are-the-steps-in-pump-sizing" data-astro-cid-hqq7p32a>What are the steps in pump sizing?</a></li><li data-astro-cid-hqq7p32a><a href="#how-is-the-pump-head-worked-out" data-astro-cid-hqq7p32a>How is the pump head worked out?</a></li><li data-astro-cid-hqq7p32a><a href="#how-much-power-and-what-motor-does-the-pump-need" data-astro-cid-hqq7p32a>How much power and what motor does the pump need?</a></li><li data-astro-cid-hqq7p32a><a href="#how-much-npsh-margin-does-the-pump-need" data-astro-cid-hqq7p32a>How much NPSH margin does the pump need?</a></li><li data-astro-cid-hqq7p32a><a href="#why-does-the-same-pump-pass-on-one-tank-and-fail-on-another" data-astro-cid-hqq7p32a>Why does the same pump pass on one tank and fail on another?</a></li><li data-astro-cid-hqq7p32a><a href="#which-fix-buys-the-most-npsh" data-astro-cid-hqq7p32a>Which fix buys the most NPSH?</a></li><li data-astro-cid-hqq7p32a><a href="#which-limits-should-the-pump-data-sheet-carry" data-astro-cid-hqq7p32a>Which limits should the pump data sheet carry?</a></li><li data-astro-cid-hqq7p32a><a href="#frequently-asked-questions" data-astro-cid-hqq7p32a>Frequently asked questions</a></li></ol> </nav> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Related services</p> <ul role="list" class="side-links" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-hqq7p32a>Process Engineering <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-hqq7p32a>Mechanical and Static Equipment <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li></ul> </div> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Share</p> <ul role="list" class="share" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fpump-sizing-npsh-margin%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>LinkedIn<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://wa.me/?text=Pump%20sizing%3A%20head%2C%20power%20and%20the%20NPSH%20margin%20that%20decides%20it%20https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fpump-sizing-npsh-margin%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>WhatsApp<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="mailto:?subject=Pump%20sizing%3A%20head%2C%20power%20and%20the%20NPSH%20margin%20that%20decides%20it&amp;body=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fpump-sizing-npsh-margin%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>Email<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ul> </div> </aside> <div class="prose" data-astro-cid-hqq7p32a> <div class="ab__intro"><div><p>Pump sizing answers three questions: how much head must the pump add, how much power does that take, and does the liquid reach the pump with enough pressure to stay liquid? The first two pick the pump and the motor. The third, the NPSH margin, can send you back to move a vessel. This article sizes one <span data-nofact>110 m³/h</span> pump, then puts it on four different suctions. With <span data-nofact>1.0 m</span> of margin it passes on two and fails on two.</p>
+</div><aside class="kp" aria-label="Key points"><p class="kp__t">Key points</p><ul>
+<li>The worked pump needs <span data-nofact>72 m</span> of head and about <span data-nofact>29.7 kW</span> at the shaft, which leads to a <span data-nofact>37 kW</span> motor.</li>
+<li>More than half of that head is the pressure in the vessel it feeds. Pipe friction is only about <span data-nofact>7%</span>.</li>
+<li>All four suctions offer more than the pump’s own NPSH figure. Two still fail once <span data-nofact>1.0 m</span> of margin is added.</li>
+<li>For a boiling liquid, vessel pressure adds nothing. Height does: one metre up buys one metre.</li>
+<li>Warming propane by a tenth of a degree on its way to the pump costs about <span data-nofact>0.7 m</span>, more than the example has to spare.</li>
+</ul></aside><div class="ab__after">
+</div></div> <section class="sheet ab"><h2 id="what-are-the-steps-in-pump-sizing">What are the steps in pump sizing?</h2>
+<p>Pump sizing runs in this order: fix the rated flow, add up the head from the liquid surface at one end to the liquid surface or nozzle at the other, turn head and flow into shaft power, then check the NPSH margin at the worst suction conditions. If the margin fails, the layout or the pump speed changes and the sums start again.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Diagram of a pump, its suction side and its discharge side">
+<svg viewBox="0 0 680 330" width="100%" role="img" aria-labelledby="ps-lay-t ps-lay-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-lay-t">What decides the NPSH and what decides the head of a pump</title>
+<desc id="ps-lay-d">A supply vessel stands higher than the pump on the left. Its suction line drops to the pump. From the pump the discharge line runs through a flow meter, a heat exchanger and a control valve, then climbs to a pressure vessel on the right. A bracket under the left part says that this side decides the NPSH: surface pressure, liquid height, losses and vapour pressure. A bracket under the right part says that both sides together decide the head: lift, vessel pressure, friction, exchanger and control valve.</desc>
+<defs>
+<marker id="ps-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<rect x="14" y="30" width="120" height="72" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<path d="M15 62H133" stroke="#0054a2" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="546" y="14" width="120" height="72" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M74 102V204H184" marker-end="url(#ps-ar)"/>
+<path d="M208 182V152H252" marker-end="url(#ps-ar)"/>
+<path d="M322 152H348" marker-end="url(#ps-ar)"/>
+<path d="M438 152H464" marker-end="url(#ps-ar)"/>
+<path d="M554 152H606V88" marker-end="url(#ps-ar)"/>
+</g>
+<path d="M156 66V200" stroke="#6f8f1c" stroke-width="2" marker-start="url(#ps-ar)" marker-end="url(#ps-ar)"/>
+<path d="M134 62H164" stroke="#6f8f1c" stroke-width="1.5"/>
+<circle cx="208" cy="204" r="22" fill="#0054a2"/>
+<g fill="#ffffff" stroke="#0054a2" stroke-width="2">
+<rect x="254" y="132" width="68" height="40" rx="4"/>
+<rect x="350" y="132" width="88" height="40" rx="4"/>
+<rect x="466" y="132" width="88" height="40" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="74" y="52" font-weight="650">Supply vessel</text>
+<text x="74" y="84">low level</text>
+<text x="606" y="46" font-weight="650">Fed vessel</text>
+<text x="606" y="65">at pressure</text>
+<text x="288" y="157">Meter</text>
+<text x="394" y="157">Exchanger</text>
+<text x="510" y="157">Valve</text>
+<text x="208" y="209" fill="#ffffff" font-weight="650">Pump</text>
+</g>
+<text x="166" y="112">Liquid</text>
+<text x="166" y="129">height</text>
+<path d="M14 240V250H200V240M216 240V250H666V240" fill="none" stroke="#6f8f1c" stroke-width="2"/>
+<g text-anchor="middle">
+<text x="107" y="272" font-weight="650">Suction side: NPSH</text>
+<text x="107" y="291">surface pressure, height,</text>
+<text x="107" y="308">losses, vapour pressure</text>
+<text x="441" y="272" font-weight="650">Whole path: head</text>
+<text x="441" y="291">lift, vessel pressure, friction both sides,</text>
+<text x="441" y="308">meter, exchanger, control valve</text>
+</g>
+</svg>
+</div>
+<figcaption>The suction side decides whether the pump can run. The whole path decides how much head it must add.</figcaption>
+</figure>
+<ol>
+<li><strong>Fix the flow.</strong> Take the normal flow from the heat and material balance, then add one margin to get the rated flow.</li>
+<li><strong>Add up the head</strong> at rated flow: lift, pressure difference, pipe friction, equipment and control valve.</li>
+<li><strong>Work out the power</strong> and pick the motor.</li>
+<li><strong>Check the NPSH margin</strong> at the lowest level, hottest liquid and highest flow.</li>
+<li><strong>Check the top of the curve.</strong> The pressure at a closed valve must stay within what the discharge pipe can hold.</li>
+</ol>
+</section><section class="sheet ab"><h2 id="how-is-the-pump-head-worked-out">How is the pump head worked out?</h2>
+<p>Pump head is the sum of everything the liquid must overcome between the two ends, written in metres of that liquid. Some parts are fixed, such as lift and vessel pressure. Others grow with roughly the square of the flow, such as pipe friction and exchanger loss. Each part is worked at the rated flow, not the normal one.</p>
+<p>The example moves water at <span data-nofact>40 °C</span> from an open tank to a vessel at <span data-nofact>4 bar</span> gauge. The normal flow is <span data-nofact>100 m³/h</span>; one <span data-nofact>10%</span> margin makes it <span data-nofact>110 m³/h</span>. The discharge pipe is <span data-nofact>6 inch</span>, the suction <span data-nofact>8 inch</span>, both schedule <span data-nofact>40</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Part of the head</th>
+<th>Basis</th>
+<th>Metres</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lift</td>
+<td>Nozzle <span data-nofact>10 m</span> above the pump, low tank level <span data-nofact>1 m</span> above it</td>
+<td><span data-nofact>9.0</span></td>
+</tr>
+<tr>
+<td>Vessel pressure</td>
+<td><span data-nofact>4 bar</span> ÷ (density × g)</td>
+<td><span data-nofact>41.1</span></td>
+</tr>
+<tr>
+<td>Discharge pipe friction</td>
+<td><span data-nofact>330 m</span> equivalent length at <span data-nofact>1.64 m/s</span></td>
+<td><span data-nofact>4.9</span></td>
+</tr>
+<tr>
+<td>Suction pipe and strainer</td>
+<td><span data-nofact>30 m</span> equivalent length plus <span data-nofact>0.2 m</span> for the strainer</td>
+<td><span data-nofact>0.3</span></td>
+</tr>
+<tr>
+<td>Heat exchanger</td>
+<td><span data-nofact>50 kPa</span> allowance</td>
+<td><span data-nofact>5.1</span></td>
+</tr>
+<tr>
+<td>Flow meter</td>
+<td><span data-nofact>10 kPa</span> allowance</td>
+<td><span data-nofact>1.0</span></td>
+</tr>
+<tr>
+<td>Control valve</td>
+<td><span data-nofact>100 kPa</span> allowance</td>
+<td><span data-nofact>10.3</span></td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>Rounded to <span data-nofact>72 m</span></td>
+<td><strong><span data-nofact>71.7</span></strong></td>
+</tr>
+</tbody>
+</table>
+<p>Two lines deserve a question. The vessel pressure is more than half of the total, so an error there outweighs any friction calculation. The valve allowance looks generous, but Masoneilan’s handbook suggests <span data-nofact>0.7 to 1.7 bar</span> for a valve on a pump discharge of about <span data-nofact>7 bar</span>. It says this holds where line and exchanger losses are not large, and prefers the higher figure. A valve with no pressure drop to work with cannot control the flow.</p>
+<p>To run the friction line with your own numbers:</p>
+<ul>
+<li>Friction head = Darcy friction factor × (length ÷ inside diameter) × velocity² ÷ (<span data-nofact>2</span> × g)</li>
+<li><span data-nofact>0.0166 × (330 ÷ 0.1541) × 1.64² ÷ (2 × 9.81) = 4.9 m</span>, for clean steel pipe with <span data-nofact>0.046 mm</span> roughness</li>
+</ul>
+<h3 id="what-does-the-pump-curve-show">What does the pump curve show?</h3>
+<p>A pump does not deliver one head. It follows its curve, and the control valve takes whatever the rest of the system does not use. Here the valve takes about <span data-nofact>10.6 m</span> at rated flow (the <span data-nofact>10.3 m</span> in the table plus the rounding up to <span data-nofact>72 m</span>) and about <span data-nofact>15 m</span> at normal flow. On an offered curve, look for the rated point close to the best efficiency flow, a head that keeps rising towards zero flow, and the power at the far right end.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Chart of the pump curve and the system curve">
+<svg viewBox="0 0 680 300" width="100%" role="img" aria-labelledby="ps-cur-t ps-cur-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-cur-t">Pump curve against the system without its control valve</title>
+<desc id="ps-cur-d">Head in metres against flow in cubic metres an hour. The pump curve starts high at zero flow and falls to the right. The system curve starts at the fixed head of lift and vessel pressure and rises to the right. Two vertical lines between the curves show the head the control valve takes: a longer dashed line at normal flow, a shorter solid line at rated flow.</desc>
+<path d="M70 24V250H640" fill="none" stroke="#33415c" stroke-width="1.5"/>
+<path d="M70 59.9L110 60.2L150 61.0L190 62.3L230 64.1L270 66.5L310 69.3L350 72.7L390 76.7L430 81.1L470 86.1L510 91.6L550 97.6L590 104.2L630 111.2" fill="none" stroke="#0054a2" stroke-width="3"/>
+<path d="M70 139.8L110 139.6L150 139.0L190 137.9L230 136.5L270 134.6L310 132.4L350 129.7L390 126.6L430 123.1L470 119.2L510 114.8L550 110.1L590 104.9L630 99.4" fill="none" stroke="#6f8f1c" stroke-width="3"/>
+<g stroke="#0b1b33" stroke-width="2">
+<path d="M470 86.1V119.2" stroke-dasharray="4 3"/>
+<path d="M510 91.6V114.8"/>
+</g>
+<circle cx="510" cy="91.6" r="5" fill="#0b1b33"/>
+<g text-anchor="middle"><text x="70" y="270">0</text><text x="270" y="270">50</text><text x="470" y="270">100</text><text x="630" y="270">140</text><text x="355" y="291">Flow, m³/h</text></g>
+<g text-anchor="end"><text x="60" y="254">0</text><text x="60" y="144">50</text><text x="60" y="34">100</text></g>
+<text x="80" y="20">Head, m</text>
+<text x="150" y="52" font-weight="650">Pump curve</text>
+<text x="150" y="162" font-weight="650">System without the valve</text>
+<text x="524" y="76" font-weight="650">Rated point</text>
+<text x="456" y="150" text-anchor="middle">Valve takes the gap</text>
+</svg>
+</div>
+<figcaption>Illustrative curve with a closed-valve head of <span data-nofact>1.2</span> times rated. Use the maker’s own curve for a real pump.</figcaption>
+</figure>
+</section><section class="sheet ab"><h2 id="how-much-power-and-what-motor-does-the-pump-need">How much power and what motor does the pump need?</h2>
+<p>Shaft power is density × g × flow × head, divided by the pump efficiency. The motor is then chosen above the shaft power, because the pump may run further along its curve than planned. The API pump standard for refineries sets that allowance by size: the smaller the pump, the larger the percentage.</p>
+<p>With <span data-nofact>72%</span> efficiency, assumed until a maker’s curve is in hand:</p>
+<ul>
+<li><span data-nofact>992 × 9.81 × (110 ÷ 3,600) × 72 ÷ 0.72 = 29.7 kW</span> at the shaft</li>
+<li><span data-nofact>29.7 × 1.15 = 34.2 kW</span>, so the next standard motor is <span data-nofact>37 kW</span></li>
+</ul>
+<p>The motor must also cover the end of the curve, where a pump that runs out takes more power. Read the power there on the offered curve before the motor size is final. The motor rating then goes to the electrical team for <a href="/brillante-preview-v2/news/cable-sizing-voltage-drop-short-circuit/">cable sizing</a>.</p>
+<h3 id="what-happens-when-everyone-adds-a-margin">What happens when everyone adds a margin?</h3>
+<p>The rated flow already holds <span data-nofact>10%</span>. Suppose someone adds <span data-nofact>10%</span> to the head “to be safe”:</p>
+<table>
+<thead>
+<tr>
+<th>Case</th>
+<th>Flow</th>
+<th>Head</th>
+<th>Shaft power</th>
+<th>With the <span data-nofact>15%</span> allowance</th>
+<th>Motor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One margin, on flow</td>
+<td><span data-nofact>110 m³/h</span></td>
+<td><span data-nofact>72.0 m</span></td>
+<td><span data-nofact>29.7 kW</span></td>
+<td><span data-nofact>34.2 kW</span></td>
+<td><span data-nofact>37 kW</span></td>
+</tr>
+<tr>
+<td>Plus <span data-nofact>10%</span> head</td>
+<td><span data-nofact>110 m³/h</span></td>
+<td><span data-nofact>79.2 m</span></td>
+<td><span data-nofact>32.7 kW</span></td>
+<td><span data-nofact>37.6 kW</span></td>
+<td><span data-nofact>45 kW</span></td>
+</tr>
+<tr>
+<td>Plus <span data-nofact>10%</span> head and <span data-nofact>10%</span> more flow</td>
+<td><span data-nofact>121 m³/h</span></td>
+<td><span data-nofact>79.2 m</span></td>
+<td><span data-nofact>36.0 kW</span></td>
+<td><span data-nofact>41.4 kW</span></td>
+<td><span data-nofact>45 kW</span></td>
+</tr>
+</tbody>
+</table>
+<p>The extra <span data-nofact>7.2 m</span> does nothing useful. At normal flow the control valve burns it, at a cost of about <span data-nofact>2.7 kW</span> at the shaft, or <span data-nofact>21.6 MWh</span> over <span data-nofact>8,000</span> running hours. The US Department of Energy’s pump sourcebook lists the signs of a pump sized this way: valves throttled hard, noise, and bearings and seals that need changing often.</p>
+</section><section class="sheet ab"><h2 id="how-much-npsh-margin-does-the-pump-need">How much NPSH margin does the pump need?</h2>
+<p>A hydrocarbon process pump needs an NPSHa at least <span data-nofact>1.1</span> times its NPSHr and at least <span data-nofact>1.0 m</span> above it, under the <span data-nofact>2017</span> Hydraulic Institute guideline. NPSHa is the suction head the system offers; NPSHr is what the pump needs. Makers usually quote NPSHr where cavitation has already cut the head by <span data-nofact>3%</span>, so it is not a safe limit.</p>
+<p>The <span data-nofact>2017</span> margin is counted from that <span data-nofact>3%</span> point. The <span data-nofact>2024</span> edition counts it from the NPSHr the maker states, which can be higher, so check it before writing a figure into a specification.</p>
+<p><strong>Before a curve exists</strong>, NPSHr can be estimated from suction specific speed, an index that ties speed, flow and NPSHr together. The oil and gas producers’ specification caps it at <span data-nofact>213</span> in metric units. A pump right at that cap has the lowest NPSHr the specification allows:</p>
+<ul>
+<li>NPSHr = (speed × √flow in m³/s ÷ <span data-nofact>213</span>) to the power <span data-nofact>4/3</span></li>
+<li>At <span data-nofact>2,950 rpm</span> and <span data-nofact>110 m³/h</span>: <span data-nofact>(2,950 × 0.1748 ÷ 213)^(4/3) = 3.25 m</span></li>
+<li>With <span data-nofact>1.0 m</span> of margin, the system must offer <span data-nofact>4.25 m</span></li>
+</ul>
+<p><strong>This is the best case.</strong> A real pump may need more: at a suction specific speed of <span data-nofact>174</span> the system must offer <span data-nofact>5.26 m</span>. Do not fix a vessel height on this estimate. Leave room, then check the offered curve.</p>
+<p>The same <span data-nofact>1.0 m</span> is used for all four suctions below so they can be compared. With the <span data-nofact>0.6 m</span> minimum for chemical process pumps, the need is <span data-nofact>3.85 m</span> and the hot tank would just pass. The propane drum fails either way.</p>
+<p>The estimate assumes the best efficiency flow is close to the rated flow. The cap has a history: a refinery study of <span data-nofact>480</span> pumps found that those above it failed about twice as often. A very low quoted NPSHr is therefore a reason to ask questions, not a bonus.</p>
+</section><section class="sheet ab"><h2 id="why-does-the-same-pump-pass-on-one-tank-and-fail-on-another">Why does the same pump pass on one tank and fail on another?</h2>
+<p>NPSHa is the pressure on the liquid surface minus the vapour pressure, turned into metres, plus the liquid height above the pump, minus suction losses. Change the temperature or the vessel and that sum changes, while the pump’s need stays the same. In the example, a cool tank passes easily and a boiling drum fails.</p>
+<ul>
+<li>NPSHa = (surface pressure − vapour pressure) ÷ (density × g) + height − suction losses, with both pressures absolute</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Suction</th>
+<th>Pressure less vapour pressure</th>
+<th>Height</th>
+<th>Losses</th>
+<th>NPSHa</th>
+<th>Against <span data-nofact>4.25 m</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open tank, water at <span data-nofact>40 °C</span></td>
+<td><span data-nofact>9.65 m</span></td>
+<td><span data-nofact>+1.0 m</span></td>
+<td><span data-nofact>0.31 m</span></td>
+<td><span data-nofact>10.34 m</span></td>
+<td>Passes</td>
+</tr>
+<tr>
+<td>Pump <span data-nofact>3 m</span> above the water, <span data-nofact>40 °C</span></td>
+<td><span data-nofact>9.65 m</span></td>
+<td><span data-nofact>−3.0 m</span></td>
+<td><span data-nofact>0.31 m</span></td>
+<td><span data-nofact>6.34 m</span></td>
+<td>Passes</td>
+</tr>
+<tr>
+<td>Open tank, water at <span data-nofact>90 °C</span></td>
+<td><span data-nofact>3.29 m</span></td>
+<td><span data-nofact>+1.0 m</span></td>
+<td><span data-nofact>0.30 m</span></td>
+<td><span data-nofact>3.98 m</span></td>
+<td>Fails</td>
+</tr>
+<tr>
+<td>Propane drum at <span data-nofact>40 °C</span>, <span data-nofact>13.7 bar</span> absolute</td>
+<td><span data-nofact>0 m</span></td>
+<td><span data-nofact>+4.0 m</span></td>
+<td><span data-nofact>0.30 m</span></td>
+<td><span data-nofact>3.70 m</span></td>
+<td>Fails</td>
+</tr>
+</tbody>
+</table>
+<p>A pump above the liquid must also be primed before it starts, and its head rises with the extra lift.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of suction head offered by four suctions against what the pump needs">
+<svg viewBox="0 0 680 250" width="100%" role="img" aria-labelledby="ps-bar-t ps-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-bar-t">Suction head offered by four suctions, against the head the pump needs with margin</title>
+<desc id="ps-bar-d">Four bars drawn to one scale, with one vertical line for the head the pump needs including margin. The cool tank reaches well over twice the line. The pump above the water reaches about half as far again as the line. The hot tank stops just short of the line. The boiling propane drum stops a little shorter still.</desc>
+<g text-anchor="end">
+<text x="178" y="51">Cool open tank</text>
+<text x="178" y="95">Pump above the water</text>
+<text x="178" y="139">Hot open tank</text>
+<text x="178" y="183">Boiling propane drum</text>
+</g>
+<path d="M190 22V206" stroke="#33415c" stroke-width="1"/>
+<g fill="#0054a2">
+<rect x="190" y="32" width="414" height="28"/>
+<rect x="190" y="76" width="254" height="28"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="1.5">
+<rect x="190" y="120" width="159" height="28"/>
+<rect x="190" y="164" width="148" height="28"/>
+</g>
+<path d="M360 22V206" stroke="#0b1b33" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#ffffff" font-weight="650"><text x="202" y="51">Passes</text><text x="202" y="95">Passes</text></g>
+<g font-weight="650"><text x="202" y="139">Fails</text><text x="202" y="183">Fails</text></g>
+<text x="360" y="225" text-anchor="middle" font-weight="650">Needed, with margin</text>
+<text x="190" y="245" font-size="12">Bar length = suction head offered, all to one scale</text>
+</svg>
+</div>
+<figcaption>One pump, one flow, four suctions. The two failing bars still pass the pump’s own figure, so a check without a margin would have missed them.</figcaption>
+</figure>
+<h3 id="hot-water-temperature-takes-the-head-away">Hot water: temperature takes the head away</h3>
+<p>At <span data-nofact>40 °C</span> water has a vapour pressure of <span data-nofact>7.4 kPa</span>. At <span data-nofact>90 °C</span> it is <span data-nofact>70.2 kPa</span>, so most of the push from the atmosphere is gone. The tank level and the pipe have not changed.</p>
+<h3 id="boiling-liquid-pressure-does-not-help">Boiling liquid: pressure does not help</h3>
+<p>The propane drum sits at <span data-nofact>13.7 bar</span>, which looks like plenty. But the liquid is boiling at that pressure, so the vapour pressure is the same number and the two cancel. NPSHa is the <span data-nofact>4 m</span> of height less <span data-nofact>0.30 m</span> of losses, and nothing else. Reflux drums, column bottoms and LPG vessels all behave this way.</p>
+<p>It is also why heat matters so much. Warm the propane by <span data-nofact>0.1 °C</span> between drum and pump and its vapour pressure rises by about <span data-nofact>3 kPa</span>. That is <span data-nofact>0.7 m</span> of NPSH, more than the <span data-nofact>0.45 m</span> between this drum and the pump’s bare NPSHr. A suction line in the sun needs that check. So does a fast drop in drum pressure: liquid already in the line keeps its old temperature and can flash. The steady sums here do not cover that case.</p>
+</section><section class="sheet ab"><h2 id="which-fix-buys-the-most-npsh">Which fix buys the most NPSH?</h2>
+<p>For a boiling liquid, height, speed and slight cooling are the fixes that work. A larger suction pipe rarely saves a layout, because a well-sized line loses little to begin with. The table applies each fix to the propane drum, which is <span data-nofact>0.55 m</span> short.</p>
+<table>
+<thead>
+<tr>
+<th>Fix</th>
+<th>NPSHa becomes</th>
+<th>Needed</th>
+<th>Result</th>
+<th>What it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Raise the drum, or lower the pump, by <span data-nofact>1 m</span></td>
+<td><span data-nofact>4.70 m</span></td>
+<td><span data-nofact>4.25 m</span></td>
+<td>Passes</td>
+<td>Taller steel, or a pit</td>
+</tr>
+<tr>
+<td>Suction line one size up, to <span data-nofact>10 inch</span></td>
+<td><span data-nofact>3.77 m</span></td>
+<td><span data-nofact>4.25 m</span></td>
+<td>Fails</td>
+<td>Larger pipe and valves for <span data-nofact>0.07 m</span></td>
+</tr>
+<tr>
+<td>Run the drum at a higher pressure, still boiling</td>
+<td><span data-nofact>3.70 m</span></td>
+<td><span data-nofact>4.25 m</span></td>
+<td>Fails</td>
+<td>Nothing gained</td>
+</tr>
+<tr>
+<td>Cool the liquid by <span data-nofact>1 °C</span> after the drum</td>
+<td>About <span data-nofact>10.5 m</span></td>
+<td><span data-nofact>4.25 m</span></td>
+<td>Passes</td>
+<td>A cooler, and its own pressure loss comes off this figure</td>
+</tr>
+<tr>
+<td>Choose a pump that runs at <span data-nofact>1,475 rpm</span> for the same flow</td>
+<td><span data-nofact>3.70 m</span></td>
+<td><span data-nofact>2.29 m</span></td>
+<td>Passes</td>
+<td>A larger pump: about twice the impeller diameter, or more stages, and often lower efficiency</td>
+</tr>
+</tbody>
+</table>
+<p>The Hydraulic Institute guideline agrees on speed: if the margin is out of reach, it advises a slower pump for the same flow. The cheapest time to use any of these is before the vessel heights are fixed on the plot plan and the steel is designed.</p>
+</section><section class="sheet ab"><h2 id="which-limits-should-the-pump-data-sheet-carry">Which limits should the pump data sheet carry?</h2>
+<p>These are the figures a reviewer looks for on a pump data sheet and an offered curve. API <span data-nofact>610</span> is a paid standard, so those rows name the public guide that quotes it. Confirm them against the edition named in your contract. The margins come from the <span data-nofact>2017</span> Hydraulic Institute guideline.</p>
+<table>
+<thead>
+<tr>
+<th>Limit</th>
+<th>Value</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>NPSH margin, hydrocarbon process pumps</td>
+<td>Ratio <span data-nofact>1.1</span>, at least <span data-nofact>1.0 m</span></td>
+<td>HI <span data-nofact>9.6.1-2017</span></td>
+</tr>
+<tr>
+<td>NPSH margin, chemical process pumps near best efficiency</td>
+<td>Ratio <span data-nofact>1.1</span>, at least <span data-nofact>0.6 m</span></td>
+<td>HI <span data-nofact>9.6.1-2017</span></td>
+</tr>
+<tr>
+<td>NPSHr basis</td>
+<td><span data-nofact>3%</span> head loss, unless the maker says otherwise</td>
+<td>HI <span data-nofact>9.6.1-2017</span></td>
+</tr>
+<tr>
+<td>Suction specific speed</td>
+<td><span data-nofact>213</span> at most</td>
+<td>IOGP <span data-nofact>S-615</span></td>
+</tr>
+<tr>
+<td>Rated flow</td>
+<td><span data-nofact>80 to 110%</span> of best efficiency flow (guidance, agreed with the supplier)</td>
+<td>API <span data-nofact>610</span>, quoted by Amarinth</td>
+</tr>
+<tr>
+<td>Preferred operating range</td>
+<td><span data-nofact>70 to 120%</span> of best efficiency flow (guidance, agreed with the supplier)</td>
+<td>API <span data-nofact>610</span>, quoted by Amarinth</td>
+</tr>
+<tr>
+<td>Motor rating over rated shaft power</td>
+<td><span data-nofact>125%</span> below <span data-nofact>22 kW</span>, <span data-nofact>115%</span> to <span data-nofact>55 kW</span>, <span data-nofact>110%</span> above</td>
+<td>API <span data-nofact>610</span>, quoted by Forte</td>
+</tr>
+<tr>
+<td>Spare head</td>
+<td><span data-nofact>5%</span> more at rated flow, for example with a larger impeller</td>
+<td>API <span data-nofact>610</span>, quoted by ChemProcessEng</td>
+</tr>
+<tr>
+<td>Pumps in parallel</td>
+<td>Head rises <span data-nofact>10%</span> from rated point to closed valve</td>
+<td>API <span data-nofact>610</span>, quoted by ChemProcessEng</td>
+</tr>
+<tr>
+<td>Suction pipe</td>
+<td>At most <span data-nofact>8 ft/s</span> (<span data-nofact>2.4 m/s</span>); <span data-nofact>6</span> diameters straight after an elbow</td>
+<td>Pentair manual</td>
+</tr>
+</tbody>
+</table>
+<p>The sheet also needs the maker’s <strong>minimum flow</strong>. Below it, liquid churns inside the impeller and causes damage much like cavitation. If the plant can turn down past that flow, add a recycle line back to the supply vessel, not straight to the pump inlet, where the liquid would heat up.</p>
+<p>One more check protects the pipe. Against a closed valve a pump makes its highest head. If this one reached <span data-nofact>1.2</span> times its rated head, that is <span data-nofact>86.4 m</span>, or <span data-nofact>8.4 bar</span>. A full tank <span data-nofact>8 m</span> above the pump adds <span data-nofact>0.8 bar</span>, for <span data-nofact>9.2 bar</span> gauge in all. On a real pump, work this out with the largest impeller the casing takes, not only the one fitted. If the discharge system is designed for less than that pressure, it needs protection, and a blocked outlet becomes one of the cases in <a href="/brillante-preview-v2/news/relief-valve-sizing-governing-case/">relief valve sizing</a>.</p>
+</section><section class="sheet ab"><h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-npsh-margin">What is NPSH margin?</h3>
+<p>NPSH margin is the suction head the system offers (NPSHa) minus the suction head the pump needs (NPSHr), in metres of liquid. The pump maker normally states NPSHr at the point where the pump has already lost <span data-nofact>3%</span> of its head to cavitation, so a pump with no margin is already cavitating.</p>
+<h3 id="how-much-npsh-margin-does-a-pump-need">How much NPSH margin does a pump need?</h3>
+<p>For hydrocarbon process pumps, the <span data-nofact>2017</span> Hydraulic Institute guideline gives a ratio of <span data-nofact>1.1</span> with at least <span data-nofact>1.0</span> m. Other services differ, and the <span data-nofact>2024</span> edition should be checked before a figure goes into a specification. The margin must hold at the lowest level, the hottest liquid and the highest flow.</p>
+<h3 id="does-raising-the-vessel-pressure-increase-npsh">Does raising the vessel pressure increase NPSH?</h3>
+<p>Not when the liquid is boiling at that pressure, as it is in a reflux drum or an LPG vessel. The vapour pressure rises with the vessel pressure and the two cancel. Only liquid height above the pump, less suction losses, is left. Pressure does help when the liquid is well below its boiling point.</p>
+<h3 id="how-much-margin-should-be-added-to-the-pump-head">How much margin should be added to the pump head?</h3>
+<p>Add margin once, usually on flow, and record it in the design basis. In the worked example, another <span data-nofact>10%</span> on head alone moves the motor from <span data-nofact>37</span> kW to <span data-nofact>45</span> kW and wastes about <span data-nofact>21.6</span> MWh a year at the shaft (<span data-nofact>8,000</span> running hours), because the control valve has to burn the surplus.</p>
+<hr>
+<p>Pump duties start with the process data. <span data-src="S1">Hydraulic calculations and process data sheets</span> are part of our <a href="/brillante-preview-v2/services/process-engineering/">process engineering</a> service. To have a pump checked, <a href="/brillante-preview-v2/contact/?discipline=process-engineering#enquiry">write to us</a> with the liquid, the flow and the lowest vessel level.</p>
+</section>  <section class="sources sheet" aria-labelledby="src-title" data-astro-cid-hqq7p32a> <h2 id="src-title" data-astro-cid-hqq7p32a>Sources</h2> <ol data-nofact data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://law.resource.org/pub/us/cfr/ibr/inc/ansi/ansi.hi.9.6.1.2017.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>ANSI/HI 9.6.1-2017, Rotodynamic Pumps: Guideline for NPSH Margin (public copy)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.pumps.org/product/ansi-hi-9-6-1-rotodynamic-pumps-guideline-for-npsh-margin" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Hydraulic Institute: ANSI/HI 9.6.1-2024, what changed in the new edition<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.amarinth.com/public_library/Amarinth-white-paper-API-610-pump-selection-and-curve-evaluation-RevA.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Amarinth: API 610, pump selection and curve evaluation guide<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://forteservicesinc.com/about-us/library/electric-motors" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Forte Services: Electric motors, sizing a motor for a pump (API 610 percentages)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="http://jip33.iogp.org/wp-content/uploads/2022/01/Supplementary-Spec-to-API-Standard-610-Centrifugal-Pumps-S-615v2022-01.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>IOGP S-615: Supplementary Specification to API Standard 610 Centrifugal Pumps, January 2022<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://turbolab.tamu.edu/wp-content/uploads/2018/08/Lecture_11.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Texas A&amp;M Turbomachinery Laboratory: Influence of impeller suction specific speed on vibration performance<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.energy.gov/sites/prod/files/2014/05/f16/pump.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>US Department of Energy: Improving Pumping System Performance, a sourcebook for industry, second edition<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://webbook.nist.gov/chemistry/fluid/" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>NIST Chemistry WebBook: thermophysical properties of fluid systems (water and propane at saturation)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://dam.bakerhughes.com/asset/7904dd2c-4254-49ae-abef-8fa37962f919/Masoneilan-Valve-Sizing-Rules-Tech-Spec-English.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Baker Hughes Masoneilan: Valve Sizing Handbook (pressure drop across a control valve)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://standards.iteh.ai/catalog/standards/iec/fe06b5a7-f641-4032-bcda-5270b15ea88b/iec-60072-1-2022" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>IEC 60072-1:2022, preferred rated outputs for motors (public preview)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.pentair.com/content/dam/extranet/web/nam/berkeley/manuals/b1521-berkeley-care-iom.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Pentair Berkeley: centrifugal pump care manual (suction piping)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://chemprocesseng.com/lessons/pumps" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>ChemProcessEng: Pumps, head, NPSH, pump curves and API 610<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ol> </section> </div> </div> </article> <section class="section section--panel" aria-labelledby="rel-title" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <div class="section-head" data-astro-cid-hqq7p32a><div data-astro-cid-hqq7p32a><h2 id="rel-title" data-astro-cid-hqq7p32a>Related articles</h2></div><a class="btn btn--ghost" href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>All news <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div> <ul class="ac ac--3" role="list" data-astro-cid-ce4x22dx> <li data-s="process-engineering piping-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/line-sizing-velocity-pressure-drop/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_1sMTAd.webp" srcset="/brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_1apSNB.webp 360w, /brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_1tja33.webp 560w, /brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_1WLo3f.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1536" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Line sizing: which limit decides the pipe, velocity or pressure drop?</span> <span class="ac__d" data-astro-cid-ce4x22dx>Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-30T00:00:00.000Z" data-astro-cid-ce4x22dx>30 December 2026</time>, 19 min read</span> </span> </a> </li><li data-s="process-engineering mechanical-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/relief-valve-sizing-governing-case/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Z23INRz.webp" srcset="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Zqun4o.webp 360w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Z1pAqRj.webp 560w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_ZnUtIp.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1536" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Relief valve sizing: which relief case sets the size?</span> <span class="ac__d" data-astro-cid-ce4x22dx>How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-25T00:00:00.000Z" data-astro-cid-ce4x22dx>25 December 2026</time>, 19 min read</span> </span> </a> </li><li data-s="process-engineering piping-engineering mechanical-engineering pipeline-engineering electrical-engineering instrumentation-control-engineering civil-structural-engineering 3d-modelling epc-proposal-support" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/working-with-lahore-design-office-from-gulf/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z1ptjk2.webp" srcset="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_23H802.webp 360w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z16kp5F.webp 560w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z29n8UF.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="2400" height="1602"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Working with a Lahore design office from the Gulf: standards, time zones and deliverables</span> <span class="ac__d" data-astro-cid-ce4x22dx>What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-22T00:00:00.000Z" data-astro-cid-ce4x22dx>22 December 2026</time>, 13 min read</span> </span> </a> </li> </ul> <p class="ill-note" data-nofact data-astro-cid-ce4x22dx>Some pictures here are illustrations, not photographs of Brillante projects.</p> </div> </section><section class="reach" aria-labelledby="reach-t" data-astro-cid-3drm2kog> <div class="wrap reach__g" data-astro-cid-3drm2kog> <div class="reach__main" data-astro-cid-3drm2kog> <h2 id="reach-t" data-astro-cid-3drm2kog>Ask us about this</h2> <p data-astro-cid-3drm2kog>We reply with how we can help. For a tender, name the package and the bid date.</p> <div class="reach__a" data-astro-cid-3drm2kog> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-3drm2kog>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> <a class="btn btn--on-dark" href="mailto:inquiry@brillante-engineers.com" data-astro-cid-3drm2kog><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> inquiry@brillante-engineers.com</a> </div> </div> <address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Lahore</strong> <a href="tel:+924235313338" data-src="S1" data-astro-cid-3drm2kog>+92 42 35313338</a> <span data-src="S2" data-astro-cid-3drm2kog>318, Block H-3, Johar Town, Lahore</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address><address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Karachi</strong> <a href="tel:+922134832916" data-src="S1" data-astro-cid-3drm2kog>+92 21 34832916</a> <span data-src="S1" data-astro-cid-3drm2kog>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address> </div> </section>  </main> <footer class="ftr" data-astro-cid-jo6i4kqk> <div class="wrap ftr__grid" data-astro-cid-jo6i4kqk> <div class="ftr__brand" data-astro-cid-jo6i4kqk> <p class="ftr__name" data-astro-cid-jo6i4kqk>Brillante Engineers</p> <p class="ftr__slogan" data-src="S1" data-astro-cid-jo6i4kqk>From concept to reality</p> <p data-astro-cid-jo6i4kqk>Engineering and Project Management Services for oil and gas, petrochemical and power projects, from offices in Lahore and Karachi.</p> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-jo6i4kqk>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Disciplines</p> <ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-jo6i4kqk>Process Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-jo6i4kqk>Piping Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-jo6i4kqk>Mechanical and Static Equipment</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-jo6i4kqk>Pipeline Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-jo6i4kqk>Electrical Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-jo6i4kqk>Instrumentation and Controls</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-jo6i4kqk>Civil and Structure</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-jo6i4kqk>3D Modelling</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-jo6i4kqk>EPC Proposal Support</a></li></ul> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Company</p> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/about/" data-astro-cid-jo6i4kqk>About</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/projects/" data-astro-cid-jo6i4kqk>Projects</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/project-list/" data-astro-cid-jo6i4kqk>Full project list</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/news/" data-astro-cid-jo6i4kqk>News</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/careers/" data-astro-cid-jo6i4kqk>Careers</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/contact/" data-astro-cid-jo6i4kqk>Contact</a></li> </ul> </div> <div class="ftr__offices" data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Offices</p> <address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Lahore Office</strong> <span data-src="S2" data-astro-cid-jo6i4kqk>318, Block H-3, Johar Town, Lahore</span> <a href="tel:+924235313338" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 42 35313338</a> </address><address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Karachi Office</strong> <span data-src="S1" data-astro-cid-jo6i4kqk>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <a href="tel:+922134832916" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 21 34832916</a> </address> <p class="ftr__line" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:info@brillante-engineers.com" data-astro-cid-jo6i4kqk>info@brillante-engineers.com</a></p>  <p class="ftr__line" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Monday to Friday, 9:00 to 18:30</p> </div> </div> <div class="wrap ftr__base" data-astro-cid-jo6i4kqk> <p data-nofact data-astro-cid-jo6i4kqk>&copy; 2026 Brillante Engineers. All rights reserved.</p> <p data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/privacy/" data-astro-cid-jo6i4kqk>Privacy</a> <span aria-hidden="true" data-astro-cid-jo6i4kqk>&middot;</span> <a href="/brillante-preview-v2/accessibility/" data-astro-cid-jo6i4kqk>Accessibility</a></p> </div> </footer> <div class="gc" role="complementary" aria-label="Enquiry helper" data-gc data-email="info@brillante-engineers.com" data-project-email="inquiry@brillante-engineers.com" data-phone="+92 42 35313338" data-tel="+924235313338" data-sms data-disciplines="[&quot;Process Engineering&quot;,&quot;Piping Engineering&quot;,&quot;Mechanical and Static Equipment&quot;,&quot;Pipeline Engineering&quot;,&quot;Electrical Engineering&quot;,&quot;Instrumentation and Controls&quot;,&quot;Civil and Structure&quot;,&quot;3D Modelling&quot;,&quot;EPC Proposal Support&quot;]" data-astro-cid-arnkexwd> <a class="gc__fab" href="/brillante-preview-v2/contact/#enquiry" data-gc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="gc-panel" data-astro-cid-arnkexwd> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> <span data-astro-cid-arnkexwd>Ask us</span> </a> <section class="gc__panel" id="gc-panel" role="dialog" aria-modal="false" aria-labelledby="gc-title" hidden data-astro-cid-arnkexwd> <header class="gc__head" data-astro-cid-arnkexwd> <h2 id="gc-title" tabindex="-1" data-astro-cid-arnkexwd>How can we help?</h2> <button type="button" class="gc__x" data-gc-close aria-label="Close the chat" data-astro-cid-arnkexwd><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button> </header> <div class="gc__prog" data-gc-prog hidden data-astro-cid-arnkexwd> <p data-gc-step data-astro-cid-arnkexwd></p> <div class="gc__bar" aria-hidden="true" data-astro-cid-arnkexwd><i data-gc-bar data-astro-cid-arnkexwd></i></div> </div> <div class="gc__body" data-gc-body aria-live="polite" data-astro-cid-arnkexwd></div> <div class="gc__foot" data-gc-foot data-astro-cid-arnkexwd></div> <template data-gc-form data-astro-cid-arnkexwd> <form class="gc__form" data-form="chat" data-enhance="manual" action="https://brillante-forms.brillante-engineers.workers.dev/api/contact" method="post" enctype="multipart/form-data" novalidate data-astro-cid-arnkexwd><p role="note" class="pv-form-note">Preview copy: this form really sends. It goes to the Brillante inboxes as it will on the live site, so please use test details, not real CVs or personal data.</p> <input type="hidden" name="enquiry" data-astro-cid-arnkexwd> <input type="hidden" name="discipline" data-astro-cid-arnkexwd> <input type="hidden" name="deadline" data-astro-cid-arnkexwd> <input type="hidden" name="name" data-astro-cid-arnkexwd> <input type="hidden" name="company" data-astro-cid-arnkexwd> <input type="hidden" name="email" data-astro-cid-arnkexwd> <input type="hidden" name="phone" data-astro-cid-arnkexwd> <input type="hidden" name="message" data-astro-cid-arnkexwd> <div class="hp" data-hp aria-hidden="true" data-astro-cid-arnkexwd><label for="gc-website" data-astro-cid-arnkexwd>Leave this field empty</label><input id="gc-website" name="website" type="text" tabindex="-1" autocomplete="off" data-astro-cid-arnkexwd></div> <div class="field field--turnstile" data-field data-astro-cid-arnkexwd> <p class="field__hint" data-turnstile-note hidden data-astro-cid-arnkexwd>Please complete the spam check below; the message sends as soon as it passes.</p> <div class="turnstile" id="gc-turnstile" data-turnstile data-sitekey="0x4AAAAAAG_XHwHWQjXNZljd" hidden data-astro-cid-arnkexwd></div> <p class="field__error" id="gc-turnstile-error" hidden data-astro-cid-arnkexwd></p> </div> <button class="btn gc__send" type="submit" data-astro-cid-arnkexwd>Send message <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button> </form> </template> </section> </div>  </body> </html><script type="module" src="/brillante-preview-v2/_astro/Base.astro_astro_type_script_index_0_lang.DL7LeIDd.js"></script><script type="module">var e=`IntersectionObserver`in window?new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-in`),e.unobserve(t.target))}),{rootMargin:`0px 0px -10% 0px`}):null;document.querySelectorAll(`.reveal-img`).forEach(t=>e?e.observe(t):t.classList.add(`is-in`)),document.querySelectorAll(`img[data-blur]`).forEach(e=>{if(e.complete)return;e.classList.add(`is-loading`);let t=()=>e.classList.remove(`is-loading`);e.addEventListener(`load`,t,{once:!0}),e.addEventListener(`error`,t,{once:!0})});var t=!1,n=()=>{t||(t=!0,document.querySelectorAll(`img[data-blur][loading="lazy"]`).forEach(e=>e.loading=`eager`))};try{new PerformanceObserver((e,t)=>{e.getEntries().length&&(t.disconnect(),setTimeout(n,200))}).observe({type:`largest-contentful-paint`,buffered:!0})}catch{}var r=()=>setTimeout(n,2500);document.readyState===`complete`?r():addEventListener(`load`,r,{once:!0});var i=matchMedia(`(prefers-reduced-motion: reduce)`).matches,a=e=>{let t=e.firstChild,n=t?.nodeType===3?/^(\d+)(.*)$/s.exec(t.textContent):null;if(!n)return;let r=+n[1],i=performance.now(),a=e=>{let o=Math.min(1,(e-i)/900);t.textContent=Math.round(r*(1-(1-o)**3))+n[2],o<1&&requestAnimationFrame(a)};requestAnimationFrame(a)};if(!i&&`IntersectionObserver`in window){let e=new IntersectionObserver(t=>t.forEach(t=>{let n=t.target;if(n.dataset.seen)t.isIntersecting&&(e.unobserve(n),n.classList.add(`is-in`),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a));else{if(n.dataset.seen=`1`,t.isIntersecting){e.unobserve(n),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a);return}n.classList.add(`anim`)}}),{rootMargin:`0px 0px -15% 0px`});document.querySelectorAll(`.draw, .figures, .steps`).forEach(t=>e.observe(t))}document.querySelectorAll(`.pm__table`).forEach(e=>{let t=t=>{e.querySelectorAll(`.is-col`).forEach(e=>e.classList.remove(`is-col`));let n=t?.closest(`td, th`);!n||n.cellIndex<1||e.querySelectorAll(`tr`).forEach(e=>e.cells[n.cellIndex]?.classList.add(`is-col`))};e.addEventListener(`pointerover`,e=>t(e.target)),e.addEventListener(`pointerleave`,()=>t(null)),e.addEventListener(`focusin`,e=>t(e.target)),e.addEventListener(`focusout`,()=>t(null))});</script><script type="module">var e=new Map;document.querySelectorAll(`.prose table`).forEach((t,n)=>{let r=document.createElement(`div`);r.className=`tscroll`,r.setAttribute(`role`,`region`),r.tabIndex=0;let i=t.previousElementSibling;for(;i&&!/^H[23]$/.test(i.tagName);)i=i.previousElementSibling;let a=i?`Table: ${i.textContent?.trim()}`:`Table ${n+1}`,o=(e.get(a)??0)+1;e.set(a,o),r.setAttribute(`aria-label`,o>1?`${a} (${o})`:a),t.before(r),r.append(t);let s=document.createElement(`p`);s.className=`tscroll__hint`,s.textContent=`Swipe the table sideways to see every column.`,r.after(s);let c=()=>r.classList.toggle(`tscroll--wide`,r.scrollWidth>r.clientWidth+1);c(),addEventListener(`resize`,c,{passive:!0})}),document.querySelectorAll(`.prose .flow__scroll`).forEach((e,t)=>{let n=document.createElement(`p`);n.className=`flow__hint`,n.id=`flow-hint-${t+1}`,e.setAttribute(`aria-describedby`,n.id),n.textContent=`Swipe or scroll the diagram sideways to see all of it.`,e.after(n);let r=()=>{let t=e.scrollWidth>e.clientWidth+1;e.classList.toggle(`flow__scroll--wide`,t),t?e.tabIndex=0:e.removeAttribute(`tabindex`)};r(),addEventListener(`resize`,r,{passive:!0})});</script>

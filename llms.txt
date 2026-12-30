@@ -32,6 +32,8 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [Line sizing: which limit decides the pipe, velocity or pressure drop?](https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/): Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means.
+- [Pump sizing: head, power and the NPSH margin that decides it](https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/): Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum.
 - [Cable sizing for a motor: current, voltage drop or short circuit?](https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/): Cable sizing for a motor feeder, worked through three site situations to show when current, voltage drop or short circuit sets the size, and what to check next.
 - [Relief valve sizing: which relief case sets the size?](https://www.brillante-engineers.com/news/relief-valve-sizing-governing-case/): How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve.
 - [Working with a Lahore design office from the Gulf: standards, time zones and deliverables](https://www.brillante-engineers.com/news/working-with-lahore-design-office-from-gulf/): What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.

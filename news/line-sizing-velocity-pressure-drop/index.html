@@ -1,0 +1,445 @@
+<!DOCTYPE html><html lang="en"> <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Line Sizing: Velocity and Pressure Drop, Worked</title><meta name="description" content="Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means."><meta name="robots" content="noindex, nofollow"><link rel="canonical" href="https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/"><link rel="preload" href="/brillante-preview-v2/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/brillante-preview-v2/fonts/sofia-xcond.woff2" as="font" type="font/woff2" crossorigin><link rel="icon" href="/brillante-preview-v2/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/brillante-preview-v2/apple-touch-icon.png"><meta name="theme-color" content="#0054a2"><meta property="og:site_name" content="Brillante Engineers"><meta property="og:type" content="article"><meta property="og:title" content="Line Sizing: Velocity and Pressure Drop, Worked"><meta property="og:description" content="Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means."><meta property="og:url" content="https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/"><meta property="og:image" content="https://www.brillante-engineers.com/_astro/ai-pipe-reducer-share.DRm2kTGA_Z8qImv.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Line Sizing: Velocity and Pressure Drop, Worked"><meta property="og:locale" content="en_GB"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Line Sizing: Velocity and Pressure Drop, Worked"><meta name="twitter:description" content="Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means."><meta name="twitter:image" content="https://www.brillante-engineers.com/_astro/ai-pipe-reducer-share.DRm2kTGA_Z8qImv.jpg"><link rel="sitemap" href="/brillante-preview-v2/sitemap.xml"><link rel="alternate" type="application/rss+xml" title="Brillante Engineers news" href="/brillante-preview-v2/news/rss.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.brillante-engineers.com/"},{"@type":"ListItem","position":2,"name":"News","item":"https://www.brillante-engineers.com/news/"},{"@type":"ListItem","position":3,"name":"Line sizing: which limit decides the pipe, velocity or pressure drop?","item":"https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Line sizing: which limit decides the pipe, velocity or pressure drop?","description":"Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means.","url":"https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/","mainEntityOfPage":"https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/","datePublished":"2026-12-30T00:00:00.000Z","dateModified":"2026-12-30T00:00:00.000Z","image":"https://www.brillante-engineers.com/_astro/ai-pipe-reducer.CqukswBT_Z4XPle.jpg","author":{"@type":"Organization","name":"Brillante Engineers","url":"https://www.brillante-engineers.com"},"publisher":{"@id":"https://www.brillante-engineers.com/#org"},"citation":[{"@type":"CreativeWork","name":"ADNOC: Process Design Criteria, guideline AGES-GL-08-001 rev. 1, section 14 (classified public; read from a copy fetched in October 2026; ADNOC has since moved the file)","url":"https://www.adnoc.ae/-/media/adnoc-v2/files/specs/2021/engineering-standards-and-specifications-october14th/process-design-criteria.ashx"},{"@type":"CreativeWork","name":"NORSOK P-001: Process design, edition 5, September 2006, section 6 (public copy; since replaced by P-002)","url":"https://files.engineering.com/files/a4cd608d-6d82-4ddc-9942-5fe7901a4701/p-001e5.pdf"},{"@type":"CreativeWork","name":"Standards Norway: what changed in NORSOK P-002:2023, Process system design","url":"https://standard.no/globalassets/fagomrader-sektorer/petroleum/p-002/norsok-p-002-rev-2023-info-external_sn.pdf"},{"@type":"CreativeWork","name":"Madani Sani, Huizinga, Esaklul and Nesic: Review of the API RP 14E erosional velocity equation (NACE 2019)","url":"https://www.icmt.ohio.edu/documents/NACE2019/C2019-13206%20Fazlollah%20Madani%20Sani.pdf"},{"@type":"CreativeWork","name":"Energy Institute: Guidelines for the avoidance of vibration-induced fatigue failure in process pipework, third edition, December 2026","url":"https://www.energyinst.org/technical/publications/topics/asset-integrity/guidelines-for-the-avoidance-of-vibration-induced-fatigue-failure-in-process-pipework"},{"@type":"CreativeWork","name":"Universiti Teknologi MARA: Vibration induced fatigue failure prediction in process pipework (the Energy Institute screening bands)","url":"https://ir.uitm.edu.my/id/eprint/72721/1/72721.pdf"},{"@type":"CreativeWork","name":"NIST Chemistry WebBook: thermophysical properties of fluid systems (water, propane, methane)","url":"https://webbook.nist.gov/chemistry/fluid/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is line sizing?","acceptedAnswer":{"@type":"Answer","text":"Line sizing is choosing the pipe diameter for each process line so the flow gets through within the allowed pressure drop, without the fluid moving fast enough to cause noise, vibration or erosion, or slowly enough to let solids or liquid settle. The pipe wall is a separate calculation, based on design pressure."}},{"@type":"Question","name":"What velocity should be used for line sizing?","acceptedAnswer":{"@type":"Answer","text":"It depends on the service. ADNOC’s published guideline gives 1.5 to 5 m/s for pump discharge and no more than 0.9 to 1.5 m/s for common pump suction sizes. For general gas lines inside a plant it sets no fixed velocity: it limits density times velocity squared to 15,000, so the allowed speed falls as pressure rises. For gas pipelines it says to avoid running continuously above 20 m/s."}},{"@type":"Question","name":"What does a C factor of 100 mean?","acceptedAnswer":{"@type":"Answer","text":"C is the constant in the API RP 14E erosional velocity equation, in US units. A value of 100 is the usual, conservative limit for continuous, solids-free service. In SI units it becomes 122, which is the same as capping density times velocity squared at about 14,900. It does not cover sand."}},{"@type":"Question","name":"Is a larger pipe always the safer choice?","acceptedAnswer":{"@type":"Answer","text":"No. It lowers pressure drop, but costs more in pipe, valves and steel, and a two-phase line that is too large can run slowly enough to form slugs. Lines that carry solids or some cooling waters also have a minimum velocity. Check the lowest flow as well as the highest."}}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.brillante-engineers.com/#org","name":"Brillante Engineers","url":"https://www.brillante-engineers.com","logo":"https://www.brillante-engineers.com/media/logo.png","email":"info@brillante-engineers.com"}</script><link rel="stylesheet" href="/brillante-preview-v2/_astro/Base.D8PnFe7j.css"><style>.reach[data-astro-cid-3drm2kog]{background:var(--blue);color:#e3eefa}.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1.7fr 1fr 1fr;width:min(100%,1536px);display:grid}.reach__main[data-astro-cid-3drm2kog]{padding:clamp(40px, 5vw, 80px) var(--s7) clamp(40px, 5vw, 80px) 48px}.reach[data-astro-cid-3drm2kog] h2[data-astro-cid-3drm2kog]{color:var(--white);margin-bottom:var(--s3);max-width:14ch}.reach__a[data-astro-cid-3drm2kog]{gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap;display:flex}.reach__o[data-astro-cid-3drm2kog]{justify-content:flex-start;gap:var(--s2);border-left:2px solid #ffffff59;flex-direction:column;padding:clamp(40px,5vw,80px) clamp(24px,3vw,44px) 40px;font-style:normal;display:flex}.reach__o[data-astro-cid-3drm2kog] strong[data-astro-cid-3drm2kog]{font:750 2.5rem/1 var(--display);color:var(--white)}.reach__o[data-astro-cid-3drm2kog] a[data-astro-cid-3drm2kog]{color:var(--white);align-items:center;min-height:44px;font-size:1.25rem;font-weight:700;display:inline-flex}@media (width<=1000px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr 1fr}.reach__main[data-astro-cid-3drm2kog]{grid-column:1/-1;padding:48px 24px 32px}.reach__o[data-astro-cid-3drm2kog]{border-top:2px solid #ffffff59;border-left:0;padding-top:28px}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:2px solid #ffffff59}}@media (width<=560px){.reach__g[data-astro-cid-3drm2kog]{grid-template-columns:1fr}.reach__o[data-astro-cid-3drm2kog]+.reach__o[data-astro-cid-3drm2kog]{border-left:0}.reach__a[data-astro-cid-3drm2kog] .btn[data-astro-cid-3drm2kog]{width:100%}}
+.ac[data-astro-cid-ce4x22dx]{gap:var(--s5);grid-template-columns:repeat(3,minmax(0,1fr));margin:0;padding:0;list-style:none;display:grid}.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:repeat(2,minmax(0,1fr))}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]{background:var(--white);border:1px solid var(--line);height:100%;color:var(--ink-2);flex-direction:column;text-decoration:none;transition:border-color .2s;display:flex}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover{border-color:var(--blue)}.ac[data-astro-cid-ce4x22dx] a[data-astro-cid-ce4x22dx]:hover .ac__t[data-astro-cid-ce4x22dx]{color:var(--blue)}.ac[data-astro-cid-ce4x22dx] img{aspect-ratio:16/9;object-fit:cover;width:100%}.ac__b[data-astro-cid-ce4x22dx]{gap:var(--s2);padding:var(--s5);flex-direction:column;flex:1;display:flex}.ac__t[data-astro-cid-ce4x22dx]{font:750 1.9rem/1 var(--display);color:var(--ink);text-wrap:balance}.ac__d[data-astro-cid-ce4x22dx]{font-size:1.0625rem;line-height:1.45}.ac__m[data-astro-cid-ce4x22dx]{padding-top:var(--s2);font-size:var(--fs-sm);color:var(--muted);margin-top:auto}@media (width<=1000px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr 1fr}}@media (width<=680px){.ac[data-astro-cid-ce4x22dx],.ac--2[data-astro-cid-ce4x22dx]{grid-template-columns:1fr}}
+</style><link rel="stylesheet" href="/brillante-preview-v2/_astro/_slug_.CE8P4YO2.css"><meta name="robots" content="noindex, nofollow"></head> <body><style>#pv-note{display:block;margin:0;background:#111;color:#fff;font:600 12px/1.4 system-ui,sans-serif;padding:4px 12px;text-align:center}.pv-form-note{background:#fff4d6;border:1px solid #e0b84a;color:#3a2a00;padding:12px 14px;border-radius:8px;font:500 15px/1.5 system-ui,sans-serif;margin:0 0 16px;grid-column:1/-1}</style><div id="pv-note" role="note">Version 2 preview, not the live site</div> <a class="skip" href="#main">Skip to content</a> <header class="hdr" data-astro-cid-nen7h5rs> <div class="wrap hdr__in" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/" class="hdr__logo" aria-label="Brillante Engineers home" data-astro-cid-nen7h5rs>  <img src="/brillante-preview-v2/_astro/brillante-logo.DeZVROZO_2wsTKH.webp" alt="Brillante Engineers" loading="eager" fetchpriority="high" data-astro-cid-nen7h5rs="true" decoding="async" width="107" height="44"> </a> <a class="hdr__call" href="tel:+924235313338" aria-label="Call the Lahore office" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span data-astro-cid-nen7h5rs>Call</span></a> <nav class="hdr__nav" aria-label="Main" data-astro-cid-nen7h5rs> <button class="hdr__toggle" type="button" aria-expanded="false" aria-controls="menu" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-open" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="i-close" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Menu</span> </button> <ul id="menu" class="hdr__menu" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/" data-astro-cid-nen7h5rs>Home</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/about/" data-astro-cid-nen7h5rs>About</a></li><li class="has-sub" data-astro-cid-nen7h5rs> <a href="/brillante-preview-v2/services/" data-astro-cid-nen7h5rs>Services</a> <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-services" data-astro-cid-nen7h5rs> <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg><span class="sr-only" data-astro-cid-nen7h5rs>Show disciplines</span> </button> <ul id="sub-services" class="sub" data-astro-cid-nen7h5rs> <li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-nen7h5rs>Process Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-nen7h5rs>Piping Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-nen7h5rs>Mechanical and Static Equipment</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-nen7h5rs>Pipeline Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-nen7h5rs>Electrical Engineering</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-nen7h5rs>Instrumentation and Controls</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-nen7h5rs>Civil and Structure</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-nen7h5rs>3D Modelling</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-nen7h5rs>EPC Proposal Support</a></li> </ul> </li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/projects/" data-astro-cid-nen7h5rs>Projects</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/news/" aria-current="page" data-astro-cid-nen7h5rs>News</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/careers/" data-astro-cid-nen7h5rs>Careers</a></li><li data-astro-cid-nen7h5rs><a href="/brillante-preview-v2/contact/" data-astro-cid-nen7h5rs>Contact</a></li> <li class="hdr__cta" data-astro-cid-nen7h5rs><a class="btn" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs>Request a proposal</a></li> </ul> </nav> </div> </header> <nav class="mbar" aria-label="Quick contact" data-astro-cid-nen7h5rs> <a href="tel:+924235313338" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a> <a href="mailto:info@brillante-engineers.com" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email</a> <a href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-nen7h5rs><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></svg>Proposal</a> </nav><script type="module">var e=document.querySelector(`.hdr__toggle`),t=document.getElementById(`menu`),n=()=>e?.getAttribute(`aria-expanded`)===`true`,r=r=>{e&&r!==n()&&(e.setAttribute(`aria-expanded`,String(r)),t?.classList.toggle(`open`,r),document.body.style.overflow=r?`hidden`:``,document.querySelectorAll(`body > :not(.hdr, [data-consent], script, style)`).forEach(e=>{e.inert=r}))};e?.addEventListener(`click`,()=>r(!n())),t?.addEventListener(`click`,e=>{e.target.closest(`a`)&&r(!1)});var i=matchMedia(`(min-width: 1081px)`);i.addEventListener(`change`,()=>{i.matches&&r(!1)});var a=()=>i.matches;document.querySelectorAll(`.sub-toggle`).forEach(e=>{e.addEventListener(`click`,()=>{let t=e.closest(`li`),n=!t?.classList.contains(`open`);t?.classList.toggle(`open`,n),e.setAttribute(`aria-expanded`,String(n||a()&&!!t?.matches(`:hover`)))});let t=e.closest(`li`);t?.addEventListener(`mouseenter`,()=>{a()&&e.setAttribute(`aria-expanded`,`true`)}),t?.addEventListener(`mouseleave`,()=>{t.classList.contains(`open`)||e.setAttribute(`aria-expanded`,`false`)});let n=()=>{t?.classList.remove(`open`),e.setAttribute(`aria-expanded`,`false`)};t?.addEventListener(`focusout`,e=>{a()&&!t.contains(e.relatedTarget)&&n()}),t?.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.getAttribute(`aria-expanded`)===`true`&&(n(),e.focus())})});var o=document.querySelector(`.mbar`);if(o){let e=()=>o.classList.toggle(`mbar--away`,scrollY<innerHeight*.4);e(),addEventListener(`scroll`,e,{passive:!0})}document.addEventListener(`keydown`,t=>{t.key===`Escape`&&(document.querySelectorAll(`.has-sub.open`).forEach(e=>{e.classList.remove(`open`),e.querySelector(`.sub-toggle`)?.setAttribute(`aria-expanded`,`false`)}),n()&&(r(!1),e?.focus()))});</script> <main id="main" tabindex="-1">  <article class="post" data-astro-cid-hqq7p32a> <header class="post__head" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <nav class="crumbs" aria-label="Breadcrumb" data-astro-cid-hqq7p32a><ol role="list" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/" data-astro-cid-hqq7p32a>Home</a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>News</a></li><li data-astro-cid-hqq7p32a><span aria-current="page" data-astro-cid-hqq7p32a>Article</span></li></ol></nav> <h1 data-astro-cid-hqq7p32a>Line sizing: which limit decides the pipe, velocity or pressure drop?</h1> <p class="post__meta" data-astro-cid-hqq7p32a> <span data-astro-cid-hqq7p32a>Brillante Engineers</span> <span data-astro-cid-hqq7p32a>Published <time datetime="2026-12-30T00:00:00.000Z" data-nofact data-astro-cid-hqq7p32a>30 December 2026</time></span>  <span data-nofact data-astro-cid-hqq7p32a>19 min read</span> </p> <p class="post__gap" data-astro-cid-hqq7p32a><span class="gap" data-gap="G17"><strong>Content to come:</strong> review by a Brillante engineer before this article is published.</span></p> </div> </header> <figure class="wrap post__cover" data-astro-cid-hqq7p32a> <span class="blur"> <img class="blur__ph" src="data:image/webp;base64,UklGRsIAAABXRUJQVlA4ILYAAADwBACdASogABUAPu1osFAppaUiqAqpMB2JZwDGQDMEfXpR6lVYfugAOIxDE5sHOOAA/shKBFzsD20lXop1Iu/R4XVIJ3WMjQxa06ayfVoGfIhCCYdN+NG0obNY+X/OgPy8/uErZZPhzXYRJJALxWdvByt488OPLvDvhkiqJrekdRS8O4MrG5N5rZCkGYcMpS7uyd4kJeY1Kd81GFw6VqDV32Q7FEhW0liGSWDs+Gg9ZC5rc0AAAA==" alt="" aria-hidden="true" width="1536" height="1024" decoding="sync">  <img src="/brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_1sMTAd.webp" srcset="/brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_Z2u7wmx.webp 640w, /brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_19ejOd.webp 960w, /brillante-preview-v2/_astro/ai-pipe-reducer.CqukswBT_Z1Mr8mR.webp 1320w" alt="Illustration: a wide grey process pipe bolted by a flange to a tapered reducer that leads into a narrower pipe, outdoors in a plant" sizes="(max-width: 1360px) 100vw, 1320px" loading="eager" decoding="async" fetchpriority="high" data-blur="true" width="1536" height="1024" class="blur__full"> </span> <figcaption class="post__ill" data-astro-cid-hqq7p32a>Illustration, not a photograph of a Brillante project.</figcaption> </figure> <div class="wrap post__grid" data-astro-cid-hqq7p32a> <aside class="post__side" aria-label="About this article" data-astro-cid-hqq7p32a> <nav class="side-block" aria-label="In this article" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>In this article</p> <ol role="list" class="toc" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="#what-are-the-steps-in-line-sizing" data-astro-cid-hqq7p32a>What are the steps in line sizing?</a></li><li data-astro-cid-hqq7p32a><a href="#how-is-a-liquid-line-sized" data-astro-cid-hqq7p32a>How is a liquid line sized?</a></li><li data-astro-cid-hqq7p32a><a href="#how-is-a-gas-line-sized" data-astro-cid-hqq7p32a>How is a gas line sized?</a></li><li data-astro-cid-hqq7p32a><a href="#how-is-a-two-phase-line-sized" data-astro-cid-hqq7p32a>How is a two-phase line sized?</a></li><li data-astro-cid-hqq7p32a><a href="#which-line-sizing-criteria-can-be-used-for-a-first-estimate" data-astro-cid-hqq7p32a>Which line sizing criteria can be used for a first estimate?</a></li><li data-astro-cid-hqq7p32a><a href="#what-should-be-written-down-for-each-line" data-astro-cid-hqq7p32a>What should be written down for each line?</a></li><li data-astro-cid-hqq7p32a><a href="#frequently-asked-questions" data-astro-cid-hqq7p32a>Frequently asked questions</a></li></ol> </nav> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Related services</p> <ul role="list" class="side-links" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-hqq7p32a>Process Engineering <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li data-astro-cid-hqq7p32a><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-hqq7p32a>Piping Engineering <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li></ul> </div> <div class="side-block" data-astro-cid-hqq7p32a> <p class="side-h" data-astro-cid-hqq7p32a>Share</p> <ul role="list" class="share" data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fline-sizing-velocity-pressure-drop%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>LinkedIn<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://wa.me/?text=Line%20sizing%3A%20which%20limit%20decides%20the%20pipe%2C%20velocity%20or%20pressure%20drop%3F%20https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fline-sizing-velocity-pressure-drop%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>WhatsApp<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="mailto:?subject=Line%20sizing%3A%20which%20limit%20decides%20the%20pipe%2C%20velocity%20or%20pressure%20drop%3F&amp;body=https%3A%2F%2Fwww.brillante-engineers.com%2Fnews%2Fline-sizing-velocity-pressure-drop%2F" target="_blank" rel="noopener" data-astro-cid-hqq7p32a>Email<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ul> </div> </aside> <div class="prose" data-astro-cid-hqq7p32a> <div class="ab__intro"><div><p>Line sizing means choosing the pipe diameter that carries the flow within two limits: how much pressure may be lost, and how hard the fluid may push on the pipe. The skill is knowing which limit decides. In the examples below, gas at <span data-nofact>46 m/s</span> is acceptable in one line, while the same gas at <span data-nofact>25 m/s</span> is too fast in another. A single table of “good velocities” would get at least one of them wrong.</p>
+</div><aside class="kp" aria-label="Key points"><p class="kp__t">Key points</p><ul>
+<li>One liquid flow, <span data-nofact>110 m³/h</span>, needs a <span data-nofact>6</span>, <span data-nofact>8</span> or <span data-nofact>10 inch</span> pipe, depending only on what the line does.</li>
+<li>One gas flow, <span data-nofact>20,000 kg/h</span>, needs a <span data-nofact>12</span>, <span data-nofact>8</span>, <span data-nofact>6</span> or <span data-nofact>4 inch</span> pipe, depending on its pressure and service.</li>
+<li>Low-pressure gas is decided by pressure drop. High-pressure gas is decided by momentum, written ρv² (density times velocity squared).</li>
+<li>The erosional velocity rule is a ρv² limit too. A C factor of <span data-nofact>100</span> means <span data-nofact>14,884</span>, whatever the density.</li>
+<li>Two-phase lines have a floor as well as a ceiling. A size that works at full flow can fail at half flow.</li>
+</ul></aside><div class="ab__after">
+</div></div> <section class="sheet ab"><h2 id="what-are-the-steps-in-line-sizing">What are the steps in line sizing?</h2>
+<p>Line sizing starts from the flow and the service, not from a velocity. Take the highest flow the line must carry, look up the limits your client sets for that service, then test standard pipe sizes from small to large. The first size that meets every limit is the answer, once the lowest flow has been checked too.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Diagram of which line sizing limit to check first for each kind of service">
+<svg viewBox="0 0 680 372" width="100%" role="img" aria-labelledby="ls-dec-t ls-dec-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-dec-t">Which limit usually decides the line size</title>
+<desc id="ls-dec-d">A box at the top asks what the line carries. Four arrows lead down to four services. Liquid to a pump is decided by pressure drop, because the pump needs suction head. Liquid from a pump is decided by pressure drop, weighed against pump power. Gas is decided by pressure drop at low pressure and by momentum at high pressure. Gas with liquid is decided by momentum, with a lowest speed as well. All four lead to a last box: check the lowest flow, then the pipe wall.</desc>
+<defs>
+<marker id="ls-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<rect x="220" y="12" width="240" height="40" rx="6" fill="#0054a2"/>
+<text x="340" y="37" text-anchor="middle" fill="#ffffff" font-weight="650">What does the line carry?</text>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M340 52V74H91V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H257V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H423V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H589V96" marker-end="url(#ls-ar)"/>
+<path d="M91 138V166" marker-end="url(#ls-ar)"/>
+<path d="M257 138V166" marker-end="url(#ls-ar)"/>
+<path d="M423 138V166" marker-end="url(#ls-ar)"/>
+<path d="M589 138V166" marker-end="url(#ls-ar)"/>
+<path d="M91 260V284H589V260"/>
+<path d="M257 260V284M423 260V284"/>
+<path d="M340 284V308" marker-end="url(#ls-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="14" y="98" width="154" height="40" rx="6"/>
+<rect x="180" y="98" width="154" height="40" rx="6"/>
+<rect x="346" y="98" width="154" height="40" rx="6"/>
+<rect x="512" y="98" width="154" height="40" rx="6"/>
+</g>
+<g fill="#ffffff" stroke="#6f8f1c" stroke-width="2">
+<rect x="14" y="168" width="154" height="92" rx="6"/>
+<rect x="180" y="168" width="154" height="92" rx="6"/>
+<rect x="346" y="168" width="154" height="92" rx="6"/>
+<rect x="512" y="168" width="154" height="92" rx="6"/>
+</g>
+<rect x="170" y="310" width="340" height="44" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<g text-anchor="middle">
+<g font-weight="650">
+<text x="91" y="123">Liquid to a pump</text>
+<text x="257" y="123">Liquid from a pump</text>
+<text x="423" y="123">Gas</text>
+<text x="589" y="123">Gas with liquid</text>
+<text x="91" y="192">Pressure drop</text>
+<text x="257" y="192">Pressure drop</text>
+<text x="423" y="192">Pressure drop or ρv²</text>
+<text x="589" y="192">ρv², high and low</text>
+<text x="340" y="337">Check the lowest flow, then the pipe wall</text>
+</g>
+<text x="91" y="216">and a low speed cap,</text>
+<text x="91" y="235">to protect suction head</text>
+<text x="257" y="216">weighed against</text>
+<text x="257" y="235">pump power</text>
+<text x="423" y="216">drop at low pressure,</text>
+<text x="423" y="235">ρv² at high pressure</text>
+<text x="589" y="216">too fast: vibration</text>
+<text x="589" y="235">too slow: slugs</text>
+</g>
+</svg>
+</div>
+<figcaption>The usual deciding limit for each service. All the limits still have to be met.</figcaption>
+</figure>
+<ol>
+<li><strong>Fix the flow cases.</strong> Highest, normal and lowest flow, each with its own pressure, temperature, density and viscosity.</li>
+<li><strong>Name the service.</strong> Pump suction, compressor suction and general gas have different limits, even for the same fluid.</li>
+<li><strong>Take the limits from the client’s criteria.</strong> They come before any textbook value.</li>
+<li><strong>Test real inside diameters</strong> for the pipe schedule you expect, from small to large.</li>
+<li><strong>Check the lowest flow</strong> for slugging, settling and, for some waters, minimum velocity.</li>
+<li><strong>Check the total loss</strong> over the real length with fittings, and that enough pressure is left at the far end.</li>
+</ol>
+<p>Three sums do nearly all the work:</p>
+<ul>
+<li>Velocity (m/s) = flow (m³/s) ÷ pipe bore area (m²)</li>
+<li>Momentum, ρv² = density (kg/m³) × velocity²</li>
+<li>Pressure drop (Pa) = friction factor × (length ÷ inside diameter) × ρv² ÷ <span data-nofact>2</span></li>
+</ul>
+<p>The last one uses the Darcy friction factor, found from the Colebrook equation. For new steel pipe in these examples it lies between <span data-nofact>0.013</span> and <span data-nofact>0.017</span>.</p>
+</section><section class="sheet ab"><h2 id="how-is-a-liquid-line-sized">How is a liquid line sized?</h2>
+<p>A liquid line is sized mainly on pressure drop per <span data-nofact>100 m</span>, with a velocity cap. Pump suction lines get the tightest limits, because every bit of pressure lost there comes off the pump’s suction head. Pump discharge lines may lose more, since the pump can supply it at the cost of power.</p>
+<p>The example carries <span data-nofact>110 m³/h</span> in schedule <span data-nofact>40</span> pipe at <span data-nofact>40 °C</span>. ADNOC’s guideline sets the limits:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Limits (ADNOC)</th>
+<th>Size below</th>
+<th>First size that passes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pump discharge, water, up to <span data-nofact>50 bar</span> gauge</td>
+<td><span data-nofact>1.5 to 5 m/s</span>, at most <span data-nofact>0.45 bar</span> per <span data-nofact>100 m</span></td>
+<td><span data-nofact>4 inch</span>: <span data-nofact>3.72 m/s</span>, <span data-nofact>1.16 bar</span>. Fails on drop</td>
+<td><strong><span data-nofact>6 inch</span></strong>: <span data-nofact>1.64 m/s</span>, <span data-nofact>0.14 bar</span></td>
+</tr>
+<tr>
+<td>Pump suction, cool water</td>
+<td><span data-nofact>1.2 m/s</span> to <span data-nofact>6 inch</span>, <span data-nofact>1.5 m/s</span> from <span data-nofact>8 inch</span>, at most <span data-nofact>0.35 bar</span> per <span data-nofact>100 m</span></td>
+<td><span data-nofact>6 inch</span>: <span data-nofact>1.64 m/s</span>, <span data-nofact>0.14 bar</span>. Fails on speed</td>
+<td><strong><span data-nofact>8 inch</span></strong>: <span data-nofact>0.95 m/s</span>, <span data-nofact>0.04 bar</span></td>
+</tr>
+<tr>
+<td>Pump suction, boiling propane</td>
+<td><span data-nofact>0.9 m/s</span> from <span data-nofact>3</span> to <span data-nofact>10 inch</span>, at most <span data-nofact>0.09 bar</span> per <span data-nofact>100 m</span></td>
+<td><span data-nofact>8 inch</span>: <span data-nofact>0.95 m/s</span>, <span data-nofact>0.02 bar</span>. Fails on speed, just</td>
+<td><strong><span data-nofact>10 inch</span></strong>: <span data-nofact>0.60 m/s</span>, under <span data-nofact>0.01 bar</span></td>
+</tr>
+</tbody>
+</table>
+<p>Same flow, three sizes. Here is the <span data-nofact>6 inch</span> discharge line in full, so any figure on this page can be repeated:</p>
+<ol>
+<li>Fluid: water at <span data-nofact>40 °C</span>, density <span data-nofact>992.2 kg/m³</span>, viscosity <span data-nofact>0.000653 Pa·s</span>. Flow <span data-nofact>110 ÷ 3,600 = 0.03056 m³/s</span>.</li>
+<li>Bore <span data-nofact>154.05 mm</span>, so area is <span data-nofact>0.01864 m²</span> and velocity is <span data-nofact>0.03056 ÷ 0.01864 = 1.64 m/s</span>.</li>
+<li>Reynolds number = density × velocity × diameter ÷ viscosity = about <span data-nofact>384,000</span>, so the flow is turbulent.</li>
+<li>The Colebrook equation, with roughness <span data-nofact>0.046 mm</span>, gives a friction factor of <span data-nofact>0.0166</span>.</li>
+<li>ρv² = <span data-nofact>992.2 × 1.6394² = 2,667</span>. Drop over <span data-nofact>100 m</span> = <span data-nofact>0.0166 × (100 ÷ 0.15405) × 2,667 ÷ 2</span>, about <span data-nofact>14,360 Pa</span> or <span data-nofact>0.14 bar</span>.</li>
+</ol>
+<p>The propane line (<span data-nofact>467.5 kg/m³</span>, <span data-nofact>0.083 mPa·s</span>) is a close call: the <span data-nofact>8 inch</span> pipe is only <span data-nofact>5%</span> over the speed cap. In our article on <a href="/brillante-preview-v2/news/pump-sizing-npsh-margin/">pump sizing</a>, going from <span data-nofact>8</span> to <span data-nofact>10 inch</span> on such a line gained only <span data-nofact>0.07 m</span> of suction head, and the pump was short of head at either size. ADNOC also asks for a <span data-nofact>2 m</span> margin on LPG pumps. So fix the vessel height or the pump first. Ask the client for a deviation on speed only once the suction head passes.</p>
+<h3 id="do-different-companies-give-different-sizes">Do different companies give different sizes?</h3>
+<p>Yes, and it means rework if it is found late in line sizing. The <span data-nofact>2006</span> edition of the Norwegian offshore standard, NORSOK P-<span data-nofact>001</span>, allows liquids in carbon steel up to <span data-nofact>6 m/s</span> and controls pump suction by pressure drop. Run the same three lines through it:</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>ADNOC guideline</th>
+<th>NORSOK P-<span data-nofact>001</span>, <span data-nofact>2006</span></th>
+<th>NORSOK limit that applies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pump discharge</td>
+<td><span data-nofact>6 inch</span></td>
+<td><span data-nofact>6 inch</span></td>
+<td><span data-nofact>0.9 bar</span> per <span data-nofact>100 m</span></td>
+</tr>
+<tr>
+<td>Cool suction</td>
+<td><span data-nofact>8 inch</span></td>
+<td><span data-nofact>6 inch</span></td>
+<td><span data-nofact>0.25 bar</span> per <span data-nofact>100 m</span></td>
+</tr>
+<tr>
+<td>Boiling suction</td>
+<td><span data-nofact>10 inch</span></td>
+<td><span data-nofact>8 inch</span></td>
+<td><span data-nofact>0.05 bar</span> per <span data-nofact>100 m</span></td>
+</tr>
+</tbody>
+</table>
+<p>NORSOK counts a suction as cool only if the liquid is at least <span data-nofact>15 °C</span> below its boiling point. Both are serious published documents, and neither is wrong. The project’s own criteria decide, so ask for them before the first line is sized.</p>
+<h3 id="is-the-next-size-up-worth-the-money">Is the next size up worth the money?</h3>
+<p>Work out what the extra pressure drop costs. Moving the discharge line from <span data-nofact>6</span> to <span data-nofact>8 inch</span> saves about <span data-nofact>0.11 bar</span> per <span data-nofact>100 m</span>. With a <span data-nofact>72%</span> efficient pump that is about <span data-nofact>0.46 kW</span> at the shaft, or <span data-nofact>3.6 MWh</span> over <span data-nofact>8,000</span> hours, for each <span data-nofact>100 m</span>. Set that against the price of the larger pipe, valves and supports. On short plant lines it rarely pays; on long lines it can.</p>
+</section><section class="sheet ab"><h2 id="how-is-a-gas-line-sized">How is a gas line sized?</h2>
+<p>A gas line is sized on two limits that trade places as pressure rises. At low pressure the gas has little pressure to spare, so pressure drop decides. At high pressure it is dense, so its momentum, ρv², decides first. Velocity on its own tells you very little, because the acceptable figure changes with density.</p>
+<p>ADNOC’s limits for general gas lines are ρv² up to <span data-nofact>15,000 kg/(m·s²)</span>, and a pressure drop per <span data-nofact>100 m</span> below <span data-nofact>5%</span> of the absolute pressure for long headers or <span data-nofact>10%</span> for short ones. The example is <span data-nofact>20,000 kg/h</span> of methane at <span data-nofact>40 °C</span>, sized on the <span data-nofact>5%</span> limit. Its density is <span data-nofact>3.73</span>, <span data-nofact>26.8</span> and <span data-nofact>48.2 kg/m³</span> at <span data-nofact>6</span>, <span data-nofact>41</span> and <span data-nofact>71 bar</span>, and its viscosity <span data-nofact>0.0116</span> to <span data-nofact>0.0130 mPa·s</span>. Pressures are absolute. These limits are for plant piping, not cross-country pipelines, where ADNOC says to avoid running continuously above <span data-nofact>20 m/s</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Size below, and why it fails</th>
+<th>First size that passes</th>
+<th>Velocity</th>
+<th>ρv²</th>
+<th>Drop per <span data-nofact>100 m</span></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-nofact>6 bar</span>, compressor suction</td>
+<td><span data-nofact>10 inch</span>: drop <span data-nofact>0.09 bar</span>, limit <span data-nofact>0.07</span></td>
+<td><strong><span data-nofact>12 inch</span></strong></td>
+<td><span data-nofact>20.6 m/s</span></td>
+<td><span data-nofact>1,587</span></td>
+<td><span data-nofact>0.04 bar</span></td>
+</tr>
+<tr>
+<td><span data-nofact>6 bar</span>, general</td>
+<td><span data-nofact>6 inch</span>: drop <span data-nofact>1.17 bar</span>, limit <span data-nofact>0.30</span>; ρv² <span data-nofact>23,825</span></td>
+<td><strong><span data-nofact>8 inch</span></strong></td>
+<td><span data-nofact>46.2 m/s</span></td>
+<td><span data-nofact>7,945</span></td>
+<td><span data-nofact>0.28 bar</span></td>
+</tr>
+<tr>
+<td><span data-nofact>41 bar</span>, general</td>
+<td><span data-nofact>4 inch</span>: ρv² <span data-nofact>17,096</span> at <span data-nofact>25.3 m/s</span>; its drop, <span data-nofact>1.37 bar</span>, is within <span data-nofact>2.05</span></td>
+<td><strong><span data-nofact>6 inch</span></strong></td>
+<td><span data-nofact>11.1 m/s</span></td>
+<td><span data-nofact>3,319</span></td>
+<td><span data-nofact>0.16 bar</span></td>
+</tr>
+<tr>
+<td><span data-nofact>71 bar</span>, general</td>
+<td><span data-nofact>3 inch</span>: ρv² <span data-nofact>28,165</span> at <span data-nofact>24.2 m/s</span></td>
+<td><strong><span data-nofact>4 inch</span></strong></td>
+<td><span data-nofact>14.0 m/s</span></td>
+<td><span data-nofact>9,500</span></td>
+<td><span data-nofact>0.76 bar</span></td>
+</tr>
+</tbody>
+</table>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Drawing of four pipe bores to one scale, all carrying the same gas flow">
+<svg viewBox="0 0 680 262" width="100%" role="img" aria-labelledby="ls-bor-t ls-bor-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-bor-t">Four pipes that carry the same mass of gas, drawn to one scale</title>
+<desc id="ls-bor-d">Four circles standing on one line, drawn to one scale. The largest is the low-pressure compressor suction line. Next is the low-pressure general line, about two thirds as wide. Then the medium-pressure line, about half as wide as the first. The smallest is the high-pressure line, about a third as wide as the first.</desc>
+<path d="M20 170H660" stroke="#33415c" stroke-width="1.5"/>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="4">
+<circle cx="110" cy="92" r="75.8"/>
+<circle cx="290" cy="117.3" r="50.7"/>
+<circle cx="440" cy="129.5" r="38.5"/>
+<circle cx="580" cy="142.4" r="25.6"/>
+</g>
+<g text-anchor="middle">
+<g font-weight="650"><text x="110" y="97">12 inch</text><text x="290" y="122">8 inch</text><text x="440" y="134">6 inch</text><text x="580" y="147">4 inch</text>
+<text x="110" y="194">Compressor suction</text><text x="290" y="194">General gas</text><text x="440" y="194">General gas</text><text x="580" y="194">General gas</text></g>
+<text x="110" y="214">6 bar</text><text x="290" y="214">6 bar</text><text x="440" y="214">41 bar</text><text x="580" y="214">71 bar</text>
+<text x="110" y="234">pressure drop decides</text><text x="290" y="234">pressure drop decides</text><text x="440" y="234">ρv² decides</text><text x="580" y="234">ρv² decides</text>
+</g>
+</svg>
+</div>
+<figcaption>Every bore carries <span data-nofact>20,000 kg/h</span> of methane at <span data-nofact>40 °C</span>. Drawn to scale from schedule <span data-nofact>40</span> inside diameters; pressures are absolute.</figcaption>
+</figure>
+<p>Two rows need a note. On the <span data-nofact>6 bar</span> general line both limits reject the <span data-nofact>6 inch</span> pipe, but pressure drop is the tighter one. The pressure at which the two trade places depends on the pipe size and on whether the <span data-nofact>5%</span> or <span data-nofact>10%</span> limit applies. The <span data-nofact>12 inch</span> compressor suction meets ADNOC’s maximum drop, not its normal figure of <span data-nofact>0.02 bar</span>. Meeting that takes a <span data-nofact>16 inch</span> line.</p>
+<p>Look at the velocities again. The <span data-nofact>8 inch</span> line runs at <span data-nofact>46 m/s</span> and passes. The <span data-nofact>4 inch</span> line at <span data-nofact>41 bar</span> is rejected at <span data-nofact>25 m/s</span>. Speed alone would have ranked them the wrong way round.</p>
+<p>Three things to check before the size is final:</p>
+<ul>
+<li><strong>Noise.</strong> ADNOC asks for noise to be looked at on top of these limits. The line at <span data-nofact>46 m/s</span> is the one to raise with the noise specialist.</li>
+<li><strong>Large pressure drops.</strong> If a stretch loses more than <span data-nofact>10%</span> of its inlet pressure, split it and update the density for each part.</li>
+<li><strong>Wall thickness.</strong> High pressure may need a thicker schedule, and a thicker wall means a smaller bore. Size on the pipe that will be bought.</li>
+</ul>
+</section><section class="sheet ab"><h2 id="how-is-a-two-phase-line-sized">How is a two-phase line sized?</h2>
+<p>A two-phase line is sized to stay inside a window. Too fast, and ρv² shakes the pipe and wears it. Too slow, and the liquid collects and moves in slugs. The mixture is treated as one fluid with an average density for the first estimate, then the flow pattern is checked at the highest and lowest flows.</p>
+<p>ADNOC’s window for the first estimate is <span data-nofact>10 to 23 m/s</span>, with ρv² from <span data-nofact>5,000</span> to <span data-nofact>10,000</span> and ρv³ from <span data-nofact>100,000</span> to <span data-nofact>150,000 kg/s³</span>. Take the <span data-nofact>41 bar</span> gas line above and add <span data-nofact>40 m³/h</span> of oil at <span data-nofact>800 kg/m³</span>. The oil is only <span data-nofact>5%</span> of the volume, but it raises the average density from <span data-nofact>26.8</span> to <span data-nofact>66 kg/m³</span>.</p>
+<table>
+<thead>
+<tr>
+<th>Size</th>
+<th>Full flow</th>
+<th>ρv²</th>
+<th>Half flow</th>
+<th>ρv²</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span data-nofact>4 inch</span></td>
+<td><span data-nofact>26.6 m/s</span></td>
+<td><span data-nofact>46,828</span></td>
+<td><span data-nofact>13.3 m/s</span></td>
+<td><span data-nofact>11,707</span></td>
+<td>Too fast</td>
+</tr>
+<tr>
+<td><span data-nofact>6 inch</span></td>
+<td><span data-nofact>11.7 m/s</span></td>
+<td><span data-nofact>9,092</span></td>
+<td><span data-nofact>5.9 m/s</span></td>
+<td><span data-nofact>2,273</span></td>
+<td>Passes full, too slow at half</td>
+</tr>
+<tr>
+<td><span data-nofact>8 inch</span></td>
+<td><span data-nofact>6.8 m/s</span></td>
+<td><span data-nofact>3,032</span></td>
+<td><span data-nofact>3.4 m/s</span></td>
+<td><span data-nofact>758</span></td>
+<td>Too slow</td>
+</tr>
+</tbody>
+</table>
+<p>The <span data-nofact>6 inch</span> line is right at full flow, where its ρv³ is about <span data-nofact>106,700</span>. Yet at half flow it drops out of the window. That does not prove it will slug. It means the flow pattern at half flow must be checked on a flow map, such as Mandhane or Taitel and Dukler for near-horizontal pipe, with a separate map for vertical runs, and the separator, supports and controls designed for slugs if they form. What causes slugs in well flowlines is covered in our article on <a href="/brillante-preview-v2/news/well-manifolds-flowlines-multi-well-pads/">well manifolds</a>.</p>
+<h3 id="what-does-the-erosional-velocity-really-limit">What does the erosional velocity really limit?</h3>
+<p>The API equation is velocity = C ÷ √density. Square both sides and the density cancels: ρv² = C². So each C factor is simply a fixed ρv² limit. In SI units, multiply C by <span data-nofact>1.22</span> first.</p>
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of the momentum limit behind each line sizing rule">
+<svg viewBox="0 0 680 318" width="100%" role="img" aria-labelledby="ls-mom-t ls-mom-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-mom-t">The momentum limit hidden in each rule</title>
+<desc id="ls-mom-d">Six horizontal bars on one scale of density times velocity squared. Compressor suction is shortest, then the top of the two-phase window. The C factor of one hundred and the general gas limit are almost equal and stay in the medium vibration band. The C factor of one hundred and fifty and the C factor of two hundred both run far into the high vibration band.</desc>
+<rect x="230" y="34" width="35" height="226" fill="#eaf2fa"/>
+<rect x="265" y="34" width="105" height="226" fill="#d5e6f5"/>
+<rect x="370" y="34" width="290" height="226" fill="#eef3df"/>
+<g stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"><path d="M265 34V260M370 34V260"/></g>
+<g font-size="12" text-anchor="middle"><text x="247" y="24">Low</text><text x="317" y="24">Medium</text><text x="515" y="24">High vibration band</text></g>
+<g fill="#0054a2">
+<rect x="230" y="46" width="42" height="22"/>
+<rect x="230" y="82" width="70" height="22"/>
+<rect x="230" y="118" width="104" height="22"/>
+<rect x="230" y="154" width="105" height="22"/>
+<rect x="230" y="190" width="234" height="22"/>
+<rect x="230" y="226" width="417" height="22"/>
+</g>
+<g text-anchor="end">
+<text x="222" y="62">Centrifugal compressor suction</text>
+<text x="222" y="98">Two-phase window, top</text>
+<text x="222" y="134">C factor 100</text>
+<text x="222" y="170">General gas</text>
+<text x="222" y="206">C factor 150</text>
+<text x="222" y="242">C factor 200</text>
+</g>
+<g font-weight="650">
+<text x="280" y="62">6,000</text><text x="308" y="98">10,000</text><text x="380" y="134">14,884</text><text x="380" y="170">15,000</text><text x="472" y="206">33,489</text><text x="600" y="242" fill="#ffffff">59,536</text>
+</g>
+<path d="M230 260H660" stroke="#33415c" stroke-width="1.5"/>
+<g text-anchor="middle"><text x="230" y="279">0</text><text x="370" y="279">20,000</text><text x="510" y="279">40,000</text><text x="650" y="279">60,000</text><text x="440" y="304">ρv², kg/(m·s²)</text></g>
+</svg>
+</div>
+<figcaption>Limits from ADNOC’s guideline and API RP <span data-nofact>14E</span> C factors in SI units, against the Energy Institute’s screening bands. Medium and high both mean “look closer”, not “will fail”. The bands are from the <span data-nofact>2008</span> edition, as quoted by Universiti Teknologi MARA.</figcaption>
+</figure>
+<p>This changes how the C factor should be read:</p>
+<ul>
+<li>C = <span data-nofact>100</span> and ADNOC’s gas limit are almost the same number, <span data-nofact>14,884</span> against <span data-nofact>15,000</span>. Two rules, one idea.</li>
+<li>C = <span data-nofact>150</span> to <span data-nofact>200</span>, which API allows for continuous service where corrosion is controlled and there are no solids, lands in the Energy Institute’s high band. C = <span data-nofact>100</span> is already in the medium band, so it needs a vibration check too. A line can be safe from erosion and still shake.</li>
+<li>API gives no C factor for sand. A <span data-nofact>2019</span> review from Ohio University points out that the equation gives no figure for lines carrying solids. Those need an erosion calculation.</li>
+</ul>
+<p>The standards are moving the same way. The <span data-nofact>2006</span> NORSOK edition allowed <span data-nofact>183</span> ÷ √density for mixtures, which is C = <span data-nofact>150</span>, and for gas <span data-nofact>175</span> ÷ density^<span data-nofact>0.43</span>. NORSOK applies that gas rule only to lines where pressure drop is not critical. On such a line at <span data-nofact>41 bar</span> it would pass the <span data-nofact>4 inch</span> pipe above, and any speed up to <span data-nofact>42.6 m/s</span>. Standards Norway says the <span data-nofact>2023</span> edition of the successor, P-<span data-nofact>002</span>, replaced the old rule of thumb with the Energy Institute’s vibration method because the old one was not conservative. The Energy Institute issued a third edition of that method in December <span data-nofact>2026</span>, so check the bands above against it.</p>
+</section><section class="sheet ab"><h2 id="which-line-sizing-criteria-can-be-used-for-a-first-estimate">Which line sizing criteria can be used for a first estimate?</h2>
+<p>Use these figures only until the client’s own criteria arrive. They come from one owner’s guideline and one national standard, so each row can be traced. Relief and flare lines are left out, because they have their own rules on back pressure and sound speed. For a project in the Gulf, ask which edition of the owner’s guideline applies.</p>
+<table>
+<thead>
+<tr>
+<th>Service</th>
+<th>Velocity or ρv²</th>
+<th>Pressure drop per <span data-nofact>100 m</span></th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pump suction, boiling liquid, <span data-nofact>3 to 10 inch</span></td>
+<td><span data-nofact>0.9 m/s</span></td>
+<td><span data-nofact>0.06 bar</span> normal, <span data-nofact>0.09</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>Pump suction, liquid well below boiling, <span data-nofact>8 to 18 inch</span></td>
+<td><span data-nofact>1.5 m/s</span></td>
+<td><span data-nofact>0.23 bar</span> normal, <span data-nofact>0.35</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>Pump discharge, up to <span data-nofact>50 bar</span> gauge</td>
+<td><span data-nofact>1.5 to 5 m/s</span></td>
+<td><span data-nofact>0.35 bar</span> normal, <span data-nofact>0.45</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>Pump discharge, above <span data-nofact>50 bar</span> gauge</td>
+<td><span data-nofact>1.5 to 5 m/s</span></td>
+<td><span data-nofact>0.7 bar</span> normal, <span data-nofact>0.9</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>Gravity flow</td>
+<td><span data-nofact>0.6 m/s</span></td>
+<td><span data-nofact>0.025 bar</span> normal, <span data-nofact>0.045</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>Rich amine, carbon steel</td>
+<td><span data-nofact>1.5 m/s</span></td>
+<td>Not given</td>
+<td>ADNOC, table <span data-nofact>14.3</span></td>
+</tr>
+<tr>
+<td>General gas</td>
+<td>ρv² <span data-nofact>15,000</span></td>
+<td>Below <span data-nofact>5%</span> of absolute pressure, long headers</td>
+<td>ADNOC, table <span data-nofact>14.4</span></td>
+</tr>
+<tr>
+<td>Centrifugal compressor suction</td>
+<td>ρv² <span data-nofact>6,000</span></td>
+<td><span data-nofact>0.02 bar</span> normal, <span data-nofact>0.07</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.4</span></td>
+</tr>
+<tr>
+<td>Reciprocating compressor suction</td>
+<td>ρv² <span data-nofact>3,000</span></td>
+<td><span data-nofact>0.02 bar</span> normal, <span data-nofact>0.07</span> maximum</td>
+<td>ADNOC, table <span data-nofact>14.4</span></td>
+</tr>
+<tr>
+<td>Two-phase, first estimate</td>
+<td><span data-nofact>10 to 23 m/s</span>, ρv² <span data-nofact>5,000 to 10,000</span>, ρv³ <span data-nofact>100,000 to 150,000</span></td>
+<td>Check flow pattern</td>
+<td>ADNOC, section <span data-nofact>14.5</span></td>
+</tr>
+<tr>
+<td>Two-phase, corrosive, carbon steel</td>
+<td><span data-nofact>10 m/s</span>, and no more than <span data-nofact>183</span> ÷ √density</td>
+<td>Not given</td>
+<td>NORSOK P-<span data-nofact>001</span>, <span data-nofact>2006</span></td>
+</tr>
+<tr>
+<td>Smallest process line</td>
+<td><span data-nofact>2 inch</span></td>
+<td></td>
+<td>ADNOC and NORSOK</td>
+</tr>
+</tbody>
+</table>
+<p>Two inputs change the answer as much as the limits do:</p>
+<ul>
+<li><strong>Pipe roughness.</strong> ADNOC uses <span data-nofact>0.046 mm</span> for new carbon steel and <span data-nofact>0.46 mm</span> for existing pipe. On the <span data-nofact>6 inch</span> discharge line that moves the drop from <span data-nofact>0.14</span> to <span data-nofact>0.23 bar</span> per <span data-nofact>100 m</span>, up <span data-nofact>60%</span>. Use the second figure when checking an old line for more flow. ADNOC also suggests it for new vacuum and very low-pressure lines.</li>
+<li><strong>Length.</strong> Before the layout exists, ADNOC multiplies the straight length by <span data-nofact>1.3</span> inside the plot and <span data-nofact>1.1</span> outside it to allow for fittings. Recheck with the real fittings once the piping drawings are out.</li>
+</ul>
+</section><section class="sheet ab"><h2 id="what-should-be-written-down-for-each-line">What should be written down for each line?</h2>
+<p>A line size without its basis cannot be checked, and it will be questioned when the flow changes. Record the flow case, the fluid properties, the limit that decided the size and the margin left on it. The next engineer can then see at once whether a new flow still fits, without repeating the work.</p>
+<ol>
+<li>Line number, from and to, and the service name used to pick the limits.</li>
+<li>Highest, normal and lowest flow, with pressure, temperature, density and viscosity for each.</li>
+<li>Size, schedule and inside diameter used.</li>
+<li>Velocity, ρv² and pressure drop per <span data-nofact>100 m</span>, each beside its limit.</li>
+<li><strong>The limit that decided the size</strong>, and how close the line is to it.</li>
+<li>Equivalent length, total loss and the pressure left at the far end.</li>
+<li>Any deviation from the client’s criteria, with who accepted it.</li>
+</ol>
+<p>On the <span data-nofact>6 bar</span> gas line, item five would read “pressure drop, at <span data-nofact>94%</span> of the limit”. Anyone planning more flow through it knows straight away that there is no room.</p>
+</section><section class="sheet ab"><h2 id="frequently-asked-questions">Frequently asked questions</h2>
+<h3 id="what-is-line-sizing">What is line sizing?</h3>
+<p>Line sizing is choosing the pipe diameter for each process line so the flow gets through within the allowed pressure drop, without the fluid moving fast enough to cause noise, vibration or erosion, or slowly enough to let solids or liquid settle. The pipe wall is a separate calculation, based on design pressure.</p>
+<h3 id="what-velocity-should-be-used-for-line-sizing">What velocity should be used for line sizing?</h3>
+<p>It depends on the service. ADNOC’s published guideline gives <span data-nofact>1.5</span> to <span data-nofact>5</span> m/s for pump discharge and no more than <span data-nofact>0.9</span> to <span data-nofact>1.5</span> m/s for common pump suction sizes. For general gas lines inside a plant it sets no fixed velocity: it limits density times velocity squared to <span data-nofact>15,000</span>, so the allowed speed falls as pressure rises. For gas pipelines it says to avoid running continuously above <span data-nofact>20</span> m/s.</p>
+<h3 id="what-does-a-c-factor-of-100-mean">What does a C factor of <span data-nofact>100</span> mean?</h3>
+<p>C is the constant in the API RP <span data-nofact>14</span>E erosional velocity equation, in US units. A value of <span data-nofact>100</span> is the usual, conservative limit for continuous, solids-free service. In SI units it becomes <span data-nofact>122</span>, which is the same as capping density times velocity squared at about <span data-nofact>14,900</span>. It does not cover sand.</p>
+<h3 id="is-a-larger-pipe-always-the-safer-choice">Is a larger pipe always the safer choice?</h3>
+<p>No. It lowers pressure drop, but costs more in pipe, valves and steel, and a two-phase line that is too large can run slowly enough to form slugs. Lines that carry solids or some cooling waters also have a minimum velocity. Check the lowest flow as well as the highest.</p>
+<hr>
+<p>Every line size rests on a hydraulic check. <span data-src="S1">Hydraulic calculations and process data sheets</span> are part of our <a href="/brillante-preview-v2/services/process-engineering/">process engineering</a> service. To have a line list checked, <a href="/brillante-preview-v2/contact/?discipline=process-engineering#enquiry">write to us</a> with the flows, the pressures and your sizing criteria.</p>
+</section>  <section class="sources sheet" aria-labelledby="src-title" data-astro-cid-hqq7p32a> <h2 id="src-title" data-astro-cid-hqq7p32a>Sources</h2> <ol data-nofact data-astro-cid-hqq7p32a><li data-astro-cid-hqq7p32a><a href="https://www.adnoc.ae/-/media/adnoc-v2/files/specs/2021/engineering-standards-and-specifications-october14th/process-design-criteria.ashx" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>ADNOC: Process Design Criteria, guideline AGES-GL-08-001 rev. 1, section 14 (classified public; read from a copy fetched in October 2026; ADNOC has since moved the file)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://files.engineering.com/files/a4cd608d-6d82-4ddc-9942-5fe7901a4701/p-001e5.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>NORSOK P-001: Process design, edition 5, September 2006, section 6 (public copy; since replaced by P-002)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://standard.no/globalassets/fagomrader-sektorer/petroleum/p-002/norsok-p-002-rev-2023-info-external_sn.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Standards Norway: what changed in NORSOK P-002:2023, Process system design<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.icmt.ohio.edu/documents/NACE2019/C2019-13206%20Fazlollah%20Madani%20Sani.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Madani Sani, Huizinga, Esaklul and Nesic: Review of the API RP 14E erosional velocity equation (NACE 2019)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://www.energyinst.org/technical/publications/topics/asset-integrity/guidelines-for-the-avoidance-of-vibration-induced-fatigue-failure-in-process-pipework" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Energy Institute: Guidelines for the avoidance of vibration-induced fatigue failure in process pipework, third edition, December 2026<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://ir.uitm.edu.my/id/eprint/72721/1/72721.pdf" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>Universiti Teknologi MARA: Vibration induced fatigue failure prediction in process pipework (the Energy Institute screening bands)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li><li data-astro-cid-hqq7p32a><a href="https://webbook.nist.gov/chemistry/fluid/" rel="noopener" target="_blank" data-astro-cid-hqq7p32a>NIST Chemistry WebBook: thermophysical properties of fluid systems (water, propane, methane)<span class="sr-only" data-astro-cid-hqq7p32a> (opens in a new tab)</span></a></li></ol> </section> </div> </div> </article> <section class="section section--panel" aria-labelledby="rel-title" data-astro-cid-hqq7p32a> <div class="wrap" data-astro-cid-hqq7p32a> <div class="section-head" data-astro-cid-hqq7p32a><div data-astro-cid-hqq7p32a><h2 id="rel-title" data-astro-cid-hqq7p32a>Related articles</h2></div><a class="btn btn--ghost" href="/brillante-preview-v2/news/" data-astro-cid-hqq7p32a>All news <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div> <ul class="ac ac--3" role="list" data-astro-cid-ce4x22dx> <li data-s="process-engineering mechanical-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/pump-sizing-npsh-margin/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_1gPjBB.webp" srcset="/brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_2j56rt.webp 360w, /brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_Z2sdL81.webp 560w, /brillante-preview-v2/_astro/ai-process-pump.9H5skZlo_Z1XKx7O.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1536" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Pump sizing: head, power and the NPSH margin that decides it</span> <span class="ac__d" data-astro-cid-ce4x22dx>Pump sizing worked on one process pump: how the head is built up, what sets the motor, and why the same pump passes on a cool tank but fails on a boiling drum.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-29T00:00:00.000Z" data-astro-cid-ce4x22dx>29 December 2026</time>, 18 min read</span> </span> </a> </li><li data-s="process-engineering mechanical-engineering" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/relief-valve-sizing-governing-case/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Z23INRz.webp" srcset="/brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Zqun4o.webp 360w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_Z1pAqRj.webp 560w, /brillante-preview-v2/_astro/ai-separator-cutaway.CKYPqMKj_ZnUtIp.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="1536" height="1024"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Relief valve sizing: which relief case sets the size?</span> <span class="ac__d" data-astro-cid-ce4x22dx>How relief valve sizing works, with one separator worked through three relief cases to show why the largest flow is not always the one that sets the valve.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-25T00:00:00.000Z" data-astro-cid-ce4x22dx>25 December 2026</time>, 19 min read</span> </span> </a> </li><li data-s="process-engineering piping-engineering mechanical-engineering pipeline-engineering electrical-engineering instrumentation-control-engineering civil-structural-engineering 3d-modelling epc-proposal-support" data-astro-cid-ce4x22dx> <a href="/brillante-preview-v2/news/working-with-lahore-design-office-from-gulf/" data-astro-cid-ce4x22dx>  <img src="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z1ptjk2.webp" srcset="/brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_23H802.webp 360w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z16kp5F.webp 560w, /brillante-preview-v2/_astro/office-design-floor.-NSK9WQ1_Z29n8UF.webp 800w" alt sizes="(max-width: 720px) 100vw, 33vw" loading="lazy" data-astro-cid-ce4x22dx="true" decoding="async" width="2400" height="1602"> <span class="ac__b" data-astro-cid-ce4x22dx> <span class="ac__t" data-astro-cid-ce4x22dx>Working with a Lahore design office from the Gulf: standards, time zones and deliverables</span> <span class="ac__d" data-astro-cid-ce4x22dx>What Gulf operators and EPC contractors should settle when using a Pakistan engineering office: company standards, working hours, deliverables and reviews.</span> <span class="ac__m" data-nofact data-astro-cid-ce4x22dx><time datetime="2026-12-22T00:00:00.000Z" data-astro-cid-ce4x22dx>22 December 2026</time>, 13 min read</span> </span> </a> </li> </ul> <p class="ill-note" data-nofact data-astro-cid-ce4x22dx>Some pictures here are illustrations, not photographs of Brillante projects.</p> </div> </section><section class="reach" aria-labelledby="reach-t" data-astro-cid-3drm2kog> <div class="wrap reach__g" data-astro-cid-3drm2kog> <div class="reach__main" data-astro-cid-3drm2kog> <h2 id="reach-t" data-astro-cid-3drm2kog>Ask us about this</h2> <p data-astro-cid-3drm2kog>We reply with how we can help. For a tender, name the package and the bid date.</p> <div class="reach__a" data-astro-cid-3drm2kog> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-3drm2kog>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> <a class="btn btn--on-dark" href="mailto:inquiry@brillante-engineers.com" data-astro-cid-3drm2kog><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> inquiry@brillante-engineers.com</a> </div> </div> <address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Lahore</strong> <a href="tel:+924235313338" data-src="S1" data-astro-cid-3drm2kog>+92 42 35313338</a> <span data-src="S2" data-astro-cid-3drm2kog>318, Block H-3, Johar Town, Lahore</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address><address class="reach__o" data-astro-cid-3drm2kog> <strong data-astro-cid-3drm2kog>Karachi</strong> <a href="tel:+922134832916" data-src="S1" data-astro-cid-3drm2kog>+92 21 34832916</a> <span data-src="S1" data-astro-cid-3drm2kog>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <span data-src="S1" data-astro-cid-3drm2kog>Monday to Friday, 9:00 to 18:30</span> </address> </div> </section>  </main> <footer class="ftr" data-astro-cid-jo6i4kqk> <div class="wrap ftr__grid" data-astro-cid-jo6i4kqk> <div class="ftr__brand" data-astro-cid-jo6i4kqk> <p class="ftr__name" data-astro-cid-jo6i4kqk>Brillante Engineers</p> <p class="ftr__slogan" data-src="S1" data-astro-cid-jo6i4kqk>From concept to reality</p> <p data-astro-cid-jo6i4kqk>Engineering and Project Management Services for oil and gas, petrochemical and power projects, from offices in Lahore and Karachi.</p> <a class="btn btn--light" href="/brillante-preview-v2/contact/#enquiry" data-astro-cid-jo6i4kqk>Request a proposal <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Disciplines</p> <ul data-astro-cid-jo6i4kqk><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/process-engineering/" data-astro-cid-jo6i4kqk>Process Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/piping-engineering/" data-astro-cid-jo6i4kqk>Piping Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/mechanical-engineering/" data-astro-cid-jo6i4kqk>Mechanical and Static Equipment</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/pipeline-engineering/" data-astro-cid-jo6i4kqk>Pipeline Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/electrical-engineering/" data-astro-cid-jo6i4kqk>Electrical Engineering</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/instrumentation-control-engineering/" data-astro-cid-jo6i4kqk>Instrumentation and Controls</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/civil-structural-engineering/" data-astro-cid-jo6i4kqk>Civil and Structure</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/3d-modelling/" data-astro-cid-jo6i4kqk>3D Modelling</a></li><li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/services/epc-proposal-support/" data-astro-cid-jo6i4kqk>EPC Proposal Support</a></li></ul> </div> <div data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Company</p> <ul data-astro-cid-jo6i4kqk> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/about/" data-astro-cid-jo6i4kqk>About</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/projects/" data-astro-cid-jo6i4kqk>Projects</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/project-list/" data-astro-cid-jo6i4kqk>Full project list</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/news/" data-astro-cid-jo6i4kqk>News</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/careers/" data-astro-cid-jo6i4kqk>Careers</a></li> <li data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/contact/" data-astro-cid-jo6i4kqk>Contact</a></li> </ul> </div> <div class="ftr__offices" data-astro-cid-jo6i4kqk> <p class="ftr__h" data-astro-cid-jo6i4kqk>Offices</p> <address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Lahore Office</strong> <span data-src="S2" data-astro-cid-jo6i4kqk>318, Block H-3, Johar Town, Lahore</span> <a href="tel:+924235313338" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 42 35313338</a> </address><address data-astro-cid-jo6i4kqk> <strong data-astro-cid-jo6i4kqk>Karachi Office</strong> <span data-src="S1" data-astro-cid-jo6i4kqk>House No. B-143, Block 5, Gulshan-e-Iqbal, Karachi</span> <a href="tel:+922134832916" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>+92 21 34832916</a> </address> <p class="ftr__line" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg><a href="mailto:info@brillante-engineers.com" data-astro-cid-jo6i4kqk>info@brillante-engineers.com</a></p>  <p class="ftr__line" data-src="S1" data-astro-cid-jo6i4kqk><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>Monday to Friday, 9:00 to 18:30</p> </div> </div> <div class="wrap ftr__base" data-astro-cid-jo6i4kqk> <p data-nofact data-astro-cid-jo6i4kqk>&copy; 2026 Brillante Engineers. All rights reserved.</p> <p data-astro-cid-jo6i4kqk><a href="/brillante-preview-v2/privacy/" data-astro-cid-jo6i4kqk>Privacy</a> <span aria-hidden="true" data-astro-cid-jo6i4kqk>&middot;</span> <a href="/brillante-preview-v2/accessibility/" data-astro-cid-jo6i4kqk>Accessibility</a></p> </div> </footer> <div class="gc" role="complementary" aria-label="Enquiry helper" data-gc data-email="info@brillante-engineers.com" data-project-email="inquiry@brillante-engineers.com" data-phone="+92 42 35313338" data-tel="+924235313338" data-sms data-disciplines="[&quot;Process Engineering&quot;,&quot;Piping Engineering&quot;,&quot;Mechanical and Static Equipment&quot;,&quot;Pipeline Engineering&quot;,&quot;Electrical Engineering&quot;,&quot;Instrumentation and Controls&quot;,&quot;Civil and Structure&quot;,&quot;3D Modelling&quot;,&quot;EPC Proposal Support&quot;]" data-astro-cid-arnkexwd> <a class="gc__fab" href="/brillante-preview-v2/contact/#enquiry" data-gc-open aria-haspopup="dialog" aria-expanded="false" aria-controls="gc-panel" data-astro-cid-arnkexwd> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg> <span data-astro-cid-arnkexwd>Ask us</span> </a> <section class="gc__panel" id="gc-panel" role="dialog" aria-modal="false" aria-labelledby="gc-title" hidden data-astro-cid-arnkexwd> <header class="gc__head" data-astro-cid-arnkexwd> <h2 id="gc-title" tabindex="-1" data-astro-cid-arnkexwd>How can we help?</h2> <button type="button" class="gc__x" data-gc-close aria-label="Close the chat" data-astro-cid-arnkexwd><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button> </header> <div class="gc__prog" data-gc-prog hidden data-astro-cid-arnkexwd> <p data-gc-step data-astro-cid-arnkexwd></p> <div class="gc__bar" aria-hidden="true" data-astro-cid-arnkexwd><i data-gc-bar data-astro-cid-arnkexwd></i></div> </div> <div class="gc__body" data-gc-body aria-live="polite" data-astro-cid-arnkexwd></div> <div class="gc__foot" data-gc-foot data-astro-cid-arnkexwd></div> <template data-gc-form data-astro-cid-arnkexwd> <form class="gc__form" data-form="chat" data-enhance="manual" action="https://brillante-forms.brillante-engineers.workers.dev/api/contact" method="post" enctype="multipart/form-data" novalidate data-astro-cid-arnkexwd><p role="note" class="pv-form-note">Preview copy: this form really sends. It goes to the Brillante inboxes as it will on the live site, so please use test details, not real CVs or personal data.</p> <input type="hidden" name="enquiry" data-astro-cid-arnkexwd> <input type="hidden" name="discipline" data-astro-cid-arnkexwd> <input type="hidden" name="deadline" data-astro-cid-arnkexwd> <input type="hidden" name="name" data-astro-cid-arnkexwd> <input type="hidden" name="company" data-astro-cid-arnkexwd> <input type="hidden" name="email" data-astro-cid-arnkexwd> <input type="hidden" name="phone" data-astro-cid-arnkexwd> <input type="hidden" name="message" data-astro-cid-arnkexwd> <div class="hp" data-hp aria-hidden="true" data-astro-cid-arnkexwd><label for="gc-website" data-astro-cid-arnkexwd>Leave this field empty</label><input id="gc-website" name="website" type="text" tabindex="-1" autocomplete="off" data-astro-cid-arnkexwd></div> <div class="field field--turnstile" data-field data-astro-cid-arnkexwd> <p class="field__hint" data-turnstile-note hidden data-astro-cid-arnkexwd>Please complete the spam check below; the message sends as soon as it passes.</p> <div class="turnstile" id="gc-turnstile" data-turnstile data-sitekey="0x4AAAAAAG_XHwHWQjXNZljd" hidden data-astro-cid-arnkexwd></div> <p class="field__error" id="gc-turnstile-error" hidden data-astro-cid-arnkexwd></p> </div> <button class="btn gc__send" type="submit" data-astro-cid-arnkexwd>Send message <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button> </form> </template> </section> </div>  </body> </html><script type="module" src="/brillante-preview-v2/_astro/Base.astro_astro_type_script_index_0_lang.DL7LeIDd.js"></script><script type="module">var e=`IntersectionObserver`in window?new IntersectionObserver(t=>t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-in`),e.unobserve(t.target))}),{rootMargin:`0px 0px -10% 0px`}):null;document.querySelectorAll(`.reveal-img`).forEach(t=>e?e.observe(t):t.classList.add(`is-in`)),document.querySelectorAll(`img[data-blur]`).forEach(e=>{if(e.complete)return;e.classList.add(`is-loading`);let t=()=>e.classList.remove(`is-loading`);e.addEventListener(`load`,t,{once:!0}),e.addEventListener(`error`,t,{once:!0})});var t=!1,n=()=>{t||(t=!0,document.querySelectorAll(`img[data-blur][loading="lazy"]`).forEach(e=>e.loading=`eager`))};try{new PerformanceObserver((e,t)=>{e.getEntries().length&&(t.disconnect(),setTimeout(n,200))}).observe({type:`largest-contentful-paint`,buffered:!0})}catch{}var r=()=>setTimeout(n,2500);document.readyState===`complete`?r():addEventListener(`load`,r,{once:!0});var i=matchMedia(`(prefers-reduced-motion: reduce)`).matches,a=e=>{let t=e.firstChild,n=t?.nodeType===3?/^(\d+)(.*)$/s.exec(t.textContent):null;if(!n)return;let r=+n[1],i=performance.now(),a=e=>{let o=Math.min(1,(e-i)/900);t.textContent=Math.round(r*(1-(1-o)**3))+n[2],o<1&&requestAnimationFrame(a)};requestAnimationFrame(a)};if(!i&&`IntersectionObserver`in window){let e=new IntersectionObserver(t=>t.forEach(t=>{let n=t.target;if(n.dataset.seen)t.isIntersecting&&(e.unobserve(n),n.classList.add(`is-in`),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a));else{if(n.dataset.seen=`1`,t.isIntersecting){e.unobserve(n),n.matches(`.figures`)&&n.querySelectorAll(`dd`).forEach(a);return}n.classList.add(`anim`)}}),{rootMargin:`0px 0px -15% 0px`});document.querySelectorAll(`.draw, .figures, .steps`).forEach(t=>e.observe(t))}document.querySelectorAll(`.pm__table`).forEach(e=>{let t=t=>{e.querySelectorAll(`.is-col`).forEach(e=>e.classList.remove(`is-col`));let n=t?.closest(`td, th`);!n||n.cellIndex<1||e.querySelectorAll(`tr`).forEach(e=>e.cells[n.cellIndex]?.classList.add(`is-col`))};e.addEventListener(`pointerover`,e=>t(e.target)),e.addEventListener(`pointerleave`,()=>t(null)),e.addEventListener(`focusin`,e=>t(e.target)),e.addEventListener(`focusout`,()=>t(null))});</script><script type="module">var e=new Map;document.querySelectorAll(`.prose table`).forEach((t,n)=>{let r=document.createElement(`div`);r.className=`tscroll`,r.setAttribute(`role`,`region`),r.tabIndex=0;let i=t.previousElementSibling;for(;i&&!/^H[23]$/.test(i.tagName);)i=i.previousElementSibling;let a=i?`Table: ${i.textContent?.trim()}`:`Table ${n+1}`,o=(e.get(a)??0)+1;e.set(a,o),r.setAttribute(`aria-label`,o>1?`${a} (${o})`:a),t.before(r),r.append(t);let s=document.createElement(`p`);s.className=`tscroll__hint`,s.textContent=`Swipe the table sideways to see every column.`,r.after(s);let c=()=>r.classList.toggle(`tscroll--wide`,r.scrollWidth>r.clientWidth+1);c(),addEventListener(`resize`,c,{passive:!0})}),document.querySelectorAll(`.prose .flow__scroll`).forEach((e,t)=>{let n=document.createElement(`p`);n.className=`flow__hint`,n.id=`flow-hint-${t+1}`,e.setAttribute(`aria-describedby`,n.id),n.textContent=`Swipe or scroll the diagram sideways to see all of it.`,e.after(n);let r=()=>{let t=e.scrollWidth>e.clientWidth+1;e.classList.toggle(`flow__scroll--wide`,t),t?e.tabIndex=0:e.removeAttribute(`tabindex`)};r(),addEventListener(`resize`,r,{passive:!0})});</script>

@@ -553,6 +553,589 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Line sizing: which limit decides the pipe, velocity or pressure drop?
+URL: https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/
+Date: 2026-12-30
+
+Line sizing means choosing the pipe diameter that carries the flow within two limits: how much pressure may be lost, and how hard the fluid may push on the pipe. The skill is knowing which limit decides. In the examples below, gas at <span data-nofact>46 m/s</span> is acceptable in one line, while the same gas at <span data-nofact>25 m/s</span> is too fast in another. A single table of “good velocities” would get at least one of them wrong.
+
+**Key points**
+
+- One liquid flow, <span data-nofact>110 m³/h</span>, needs a <span data-nofact>6</span>, <span data-nofact>8</span> or <span data-nofact>10 inch</span> pipe, depending only on what the line does.
+- One gas flow, <span data-nofact>20,000 kg/h</span>, needs a <span data-nofact>12</span>, <span data-nofact>8</span>, <span data-nofact>6</span> or <span data-nofact>4 inch</span> pipe, depending on its pressure and service.
+- Low-pressure gas is decided by pressure drop. High-pressure gas is decided by momentum, written ρv² (density times velocity squared).
+- The erosional velocity rule is a ρv² limit too. A C factor of <span data-nofact>100</span> means <span data-nofact>14,884</span>, whatever the density.
+- Two-phase lines have a floor as well as a ceiling. A size that works at full flow can fail at half flow.
+
+## What are the steps in line sizing?
+
+Line sizing starts from the flow and the service, not from a velocity. Take the highest flow the line must carry, look up the limits your client sets for that service, then test standard pipe sizes from small to large. The first size that meets every limit is the answer, once the lowest flow has been checked too.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Diagram of which line sizing limit to check first for each kind of service">
+<svg viewBox="0 0 680 372" width="100%" role="img" aria-labelledby="ls-dec-t ls-dec-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-dec-t">Which limit usually decides the line size</title>
+<desc id="ls-dec-d">A box at the top asks what the line carries. Four arrows lead down to four services. Liquid to a pump is decided by pressure drop, because the pump needs suction head. Liquid from a pump is decided by pressure drop, weighed against pump power. Gas is decided by pressure drop at low pressure and by momentum at high pressure. Gas with liquid is decided by momentum, with a lowest speed as well. All four lead to a last box: check the lowest flow, then the pipe wall.</desc>
+<defs>
+<marker id="ls-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<rect x="220" y="12" width="240" height="40" rx="6" fill="#0054a2"/>
+<text x="340" y="37" text-anchor="middle" fill="#ffffff" font-weight="650">What does the line carry?</text>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M340 52V74H91V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H257V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H423V96" marker-end="url(#ls-ar)"/>
+<path d="M340 74H589V96" marker-end="url(#ls-ar)"/>
+<path d="M91 138V166" marker-end="url(#ls-ar)"/>
+<path d="M257 138V166" marker-end="url(#ls-ar)"/>
+<path d="M423 138V166" marker-end="url(#ls-ar)"/>
+<path d="M589 138V166" marker-end="url(#ls-ar)"/>
+<path d="M91 260V284H589V260"/>
+<path d="M257 260V284M423 260V284"/>
+<path d="M340 284V308" marker-end="url(#ls-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="14" y="98" width="154" height="40" rx="6"/>
+<rect x="180" y="98" width="154" height="40" rx="6"/>
+<rect x="346" y="98" width="154" height="40" rx="6"/>
+<rect x="512" y="98" width="154" height="40" rx="6"/>
+</g>
+<g fill="#ffffff" stroke="#6f8f1c" stroke-width="2">
+<rect x="14" y="168" width="154" height="92" rx="6"/>
+<rect x="180" y="168" width="154" height="92" rx="6"/>
+<rect x="346" y="168" width="154" height="92" rx="6"/>
+<rect x="512" y="168" width="154" height="92" rx="6"/>
+</g>
+<rect x="170" y="310" width="340" height="44" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<g text-anchor="middle">
+<g font-weight="650">
+<text x="91" y="123">Liquid to a pump</text>
+<text x="257" y="123">Liquid from a pump</text>
+<text x="423" y="123">Gas</text>
+<text x="589" y="123">Gas with liquid</text>
+<text x="91" y="192">Pressure drop</text>
+<text x="257" y="192">Pressure drop</text>
+<text x="423" y="192">Pressure drop or ρv²</text>
+<text x="589" y="192">ρv², high and low</text>
+<text x="340" y="337">Check the lowest flow, then the pipe wall</text>
+</g>
+<text x="91" y="216">and a low speed cap,</text>
+<text x="91" y="235">to protect suction head</text>
+<text x="257" y="216">weighed against</text>
+<text x="257" y="235">pump power</text>
+<text x="423" y="216">drop at low pressure,</text>
+<text x="423" y="235">ρv² at high pressure</text>
+<text x="589" y="216">too fast: vibration</text>
+<text x="589" y="235">too slow: slugs</text>
+</g>
+</svg>
+</div>
+<figcaption>The usual deciding limit for each service. All the limits still have to be met.</figcaption>
+</figure>
+
+1. **Fix the flow cases.** Highest, normal and lowest flow, each with its own pressure, temperature, density and viscosity.
+2. **Name the service.** Pump suction, compressor suction and general gas have different limits, even for the same fluid.
+3. **Take the limits from the client’s criteria.** They come before any textbook value.
+4. **Test real inside diameters** for the pipe schedule you expect, from small to large.
+5. **Check the lowest flow** for slugging, settling and, for some waters, minimum velocity.
+6. **Check the total loss** over the real length with fittings, and that enough pressure is left at the far end.
+
+Three sums do nearly all the work:
+
+- Velocity (m/s) = flow (m³/s) ÷ pipe bore area (m²)
+- Momentum, ρv² = density (kg/m³) × velocity²
+- Pressure drop (Pa) = friction factor × (length ÷ inside diameter) × ρv² ÷ <span data-nofact>2</span>
+
+The last one uses the Darcy friction factor, found from the Colebrook equation. For new steel pipe in these examples it lies between <span data-nofact>0.013</span> and <span data-nofact>0.017</span>.
+
+## How is a liquid line sized?
+
+A liquid line is sized mainly on pressure drop per <span data-nofact>100 m</span>, with a velocity cap. Pump suction lines get the tightest limits, because every bit of pressure lost there comes off the pump’s suction head. Pump discharge lines may lose more, since the pump can supply it at the cost of power.
+
+The example carries <span data-nofact>110 m³/h</span> in schedule <span data-nofact>40</span> pipe at <span data-nofact>40 °C</span>. ADNOC’s guideline sets the limits:
+
+| Service | Limits (ADNOC) | Size below | First size that passes |
+| --- | --- | --- | --- |
+| Pump discharge, water, up to <span data-nofact>50 bar</span> gauge | <span data-nofact>1.5 to 5 m/s</span>, at most <span data-nofact>0.45 bar</span> per <span data-nofact>100 m</span> | <span data-nofact>4 inch</span>: <span data-nofact>3.72 m/s</span>, <span data-nofact>1.16 bar</span>. Fails on drop | **<span data-nofact>6 inch</span>**: <span data-nofact>1.64 m/s</span>, <span data-nofact>0.14 bar</span> |
+| Pump suction, cool water | <span data-nofact>1.2 m/s</span> to <span data-nofact>6 inch</span>, <span data-nofact>1.5 m/s</span> from <span data-nofact>8 inch</span>, at most <span data-nofact>0.35 bar</span> per <span data-nofact>100 m</span> | <span data-nofact>6 inch</span>: <span data-nofact>1.64 m/s</span>, <span data-nofact>0.14 bar</span>. Fails on speed | **<span data-nofact>8 inch</span>**: <span data-nofact>0.95 m/s</span>, <span data-nofact>0.04 bar</span> |
+| Pump suction, boiling propane | <span data-nofact>0.9 m/s</span> from <span data-nofact>3</span> to <span data-nofact>10 inch</span>, at most <span data-nofact>0.09 bar</span> per <span data-nofact>100 m</span> | <span data-nofact>8 inch</span>: <span data-nofact>0.95 m/s</span>, <span data-nofact>0.02 bar</span>. Fails on speed, just | **<span data-nofact>10 inch</span>**: <span data-nofact>0.60 m/s</span>, under <span data-nofact>0.01 bar</span> |
+
+Same flow, three sizes. Here is the <span data-nofact>6 inch</span> discharge line in full, so any figure on this page can be repeated:
+
+1. Fluid: water at <span data-nofact>40 °C</span>, density <span data-nofact>992.2 kg/m³</span>, viscosity <span data-nofact>0.000653 Pa·s</span>. Flow <span data-nofact>110 ÷ 3,600 = 0.03056 m³/s</span>.
+2. Bore <span data-nofact>154.05 mm</span>, so area is <span data-nofact>0.01864 m²</span> and velocity is <span data-nofact>0.03056 ÷ 0.01864 = 1.64 m/s</span>.
+3. Reynolds number = density × velocity × diameter ÷ viscosity = about <span data-nofact>384,000</span>, so the flow is turbulent.
+4. The Colebrook equation, with roughness <span data-nofact>0.046 mm</span>, gives a friction factor of <span data-nofact>0.0166</span>.
+5. ρv² = <span data-nofact>992.2 × 1.6394² = 2,667</span>. Drop over <span data-nofact>100 m</span> = <span data-nofact>0.0166 × (100 ÷ 0.15405) × 2,667 ÷ 2</span>, about <span data-nofact>14,360 Pa</span> or <span data-nofact>0.14 bar</span>.
+
+The propane line (<span data-nofact>467.5 kg/m³</span>, <span data-nofact>0.083 mPa·s</span>) is a close call: the <span data-nofact>8 inch</span> pipe is only <span data-nofact>5%</span> over the speed cap. In our article on [pump sizing](/news/pump-sizing-npsh-margin/), going from <span data-nofact>8</span> to <span data-nofact>10 inch</span> on such a line gained only <span data-nofact>0.07 m</span> of suction head, and the pump was short of head at either size. ADNOC also asks for a <span data-nofact>2 m</span> margin on LPG pumps. So fix the vessel height or the pump first. Ask the client for a deviation on speed only once the suction head passes.
+
+### Do different companies give different sizes?
+
+Yes, and it means rework if it is found late in line sizing. The <span data-nofact>2006</span> edition of the Norwegian offshore standard, NORSOK P-<span data-nofact>001</span>, allows liquids in carbon steel up to <span data-nofact>6 m/s</span> and controls pump suction by pressure drop. Run the same three lines through it:
+
+| Service | ADNOC guideline | NORSOK P-<span data-nofact>001</span>, <span data-nofact>2006</span> | NORSOK limit that applies |
+| --- | --- | --- | --- |
+| Pump discharge | <span data-nofact>6 inch</span> | <span data-nofact>6 inch</span> | <span data-nofact>0.9 bar</span> per <span data-nofact>100 m</span> |
+| Cool suction | <span data-nofact>8 inch</span> | <span data-nofact>6 inch</span> | <span data-nofact>0.25 bar</span> per <span data-nofact>100 m</span> |
+| Boiling suction | <span data-nofact>10 inch</span> | <span data-nofact>8 inch</span> | <span data-nofact>0.05 bar</span> per <span data-nofact>100 m</span> |
+
+NORSOK counts a suction as cool only if the liquid is at least <span data-nofact>15 °C</span> below its boiling point. Both are serious published documents, and neither is wrong. The project’s own criteria decide, so ask for them before the first line is sized.
+
+### Is the next size up worth the money?
+
+Work out what the extra pressure drop costs. Moving the discharge line from <span data-nofact>6</span> to <span data-nofact>8 inch</span> saves about <span data-nofact>0.11 bar</span> per <span data-nofact>100 m</span>. With a <span data-nofact>72%</span> efficient pump that is about <span data-nofact>0.46 kW</span> at the shaft, or <span data-nofact>3.6 MWh</span> over <span data-nofact>8,000</span> hours, for each <span data-nofact>100 m</span>. Set that against the price of the larger pipe, valves and supports. On short plant lines it rarely pays; on long lines it can.
+
+## How is a gas line sized?
+
+A gas line is sized on two limits that trade places as pressure rises. At low pressure the gas has little pressure to spare, so pressure drop decides. At high pressure it is dense, so its momentum, ρv², decides first. Velocity on its own tells you very little, because the acceptable figure changes with density.
+
+ADNOC’s limits for general gas lines are ρv² up to <span data-nofact>15,000 kg/(m·s²)</span>, and a pressure drop per <span data-nofact>100 m</span> below <span data-nofact>5%</span> of the absolute pressure for long headers or <span data-nofact>10%</span> for short ones. The example is <span data-nofact>20,000 kg/h</span> of methane at <span data-nofact>40 °C</span>, sized on the <span data-nofact>5%</span> limit. Its density is <span data-nofact>3.73</span>, <span data-nofact>26.8</span> and <span data-nofact>48.2 kg/m³</span> at <span data-nofact>6</span>, <span data-nofact>41</span> and <span data-nofact>71 bar</span>, and its viscosity <span data-nofact>0.0116</span> to <span data-nofact>0.0130 mPa·s</span>. Pressures are absolute. These limits are for plant piping, not cross-country pipelines, where ADNOC says to avoid running continuously above <span data-nofact>20 m/s</span>.
+
+| Line | Size below, and why it fails | First size that passes | Velocity | ρv² | Drop per <span data-nofact>100 m</span> |
+| --- | --- | --- | --- | --- | --- |
+| <span data-nofact>6 bar</span>, compressor suction | <span data-nofact>10 inch</span>: drop <span data-nofact>0.09 bar</span>, limit <span data-nofact>0.07</span> | **<span data-nofact>12 inch</span>** | <span data-nofact>20.6 m/s</span> | <span data-nofact>1,587</span> | <span data-nofact>0.04 bar</span> |
+| <span data-nofact>6 bar</span>, general | <span data-nofact>6 inch</span>: drop <span data-nofact>1.17 bar</span>, limit <span data-nofact>0.30</span>; ρv² <span data-nofact>23,825</span> | **<span data-nofact>8 inch</span>** | <span data-nofact>46.2 m/s</span> | <span data-nofact>7,945</span> | <span data-nofact>0.28 bar</span> |
+| <span data-nofact>41 bar</span>, general | <span data-nofact>4 inch</span>: ρv² <span data-nofact>17,096</span> at <span data-nofact>25.3 m/s</span>; its drop, <span data-nofact>1.37 bar</span>, is within <span data-nofact>2.05</span> | **<span data-nofact>6 inch</span>** | <span data-nofact>11.1 m/s</span> | <span data-nofact>3,319</span> | <span data-nofact>0.16 bar</span> |
+| <span data-nofact>71 bar</span>, general | <span data-nofact>3 inch</span>: ρv² <span data-nofact>28,165</span> at <span data-nofact>24.2 m/s</span> | **<span data-nofact>4 inch</span>** | <span data-nofact>14.0 m/s</span> | <span data-nofact>9,500</span> | <span data-nofact>0.76 bar</span> |
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Drawing of four pipe bores to one scale, all carrying the same gas flow">
+<svg viewBox="0 0 680 262" width="100%" role="img" aria-labelledby="ls-bor-t ls-bor-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-bor-t">Four pipes that carry the same mass of gas, drawn to one scale</title>
+<desc id="ls-bor-d">Four circles standing on one line, drawn to one scale. The largest is the low-pressure compressor suction line. Next is the low-pressure general line, about two thirds as wide. Then the medium-pressure line, about half as wide as the first. The smallest is the high-pressure line, about a third as wide as the first.</desc>
+<path d="M20 170H660" stroke="#33415c" stroke-width="1.5"/>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="4">
+<circle cx="110" cy="92" r="75.8"/>
+<circle cx="290" cy="117.3" r="50.7"/>
+<circle cx="440" cy="129.5" r="38.5"/>
+<circle cx="580" cy="142.4" r="25.6"/>
+</g>
+<g text-anchor="middle">
+<g font-weight="650"><text x="110" y="97">12 inch</text><text x="290" y="122">8 inch</text><text x="440" y="134">6 inch</text><text x="580" y="147">4 inch</text>
+<text x="110" y="194">Compressor suction</text><text x="290" y="194">General gas</text><text x="440" y="194">General gas</text><text x="580" y="194">General gas</text></g>
+<text x="110" y="214">6 bar</text><text x="290" y="214">6 bar</text><text x="440" y="214">41 bar</text><text x="580" y="214">71 bar</text>
+<text x="110" y="234">pressure drop decides</text><text x="290" y="234">pressure drop decides</text><text x="440" y="234">ρv² decides</text><text x="580" y="234">ρv² decides</text>
+</g>
+</svg>
+</div>
+<figcaption>Every bore carries <span data-nofact>20,000 kg/h</span> of methane at <span data-nofact>40 °C</span>. Drawn to scale from schedule <span data-nofact>40</span> inside diameters; pressures are absolute.</figcaption>
+</figure>
+
+Two rows need a note. On the <span data-nofact>6 bar</span> general line both limits reject the <span data-nofact>6 inch</span> pipe, but pressure drop is the tighter one. The pressure at which the two trade places depends on the pipe size and on whether the <span data-nofact>5%</span> or <span data-nofact>10%</span> limit applies. The <span data-nofact>12 inch</span> compressor suction meets ADNOC’s maximum drop, not its normal figure of <span data-nofact>0.02 bar</span>. Meeting that takes a <span data-nofact>16 inch</span> line.
+
+Look at the velocities again. The <span data-nofact>8 inch</span> line runs at <span data-nofact>46 m/s</span> and passes. The <span data-nofact>4 inch</span> line at <span data-nofact>41 bar</span> is rejected at <span data-nofact>25 m/s</span>. Speed alone would have ranked them the wrong way round.
+
+Three things to check before the size is final:
+
+- **Noise.** ADNOC asks for noise to be looked at on top of these limits. The line at <span data-nofact>46 m/s</span> is the one to raise with the noise specialist.
+- **Large pressure drops.** If a stretch loses more than <span data-nofact>10%</span> of its inlet pressure, split it and update the density for each part.
+- **Wall thickness.** High pressure may need a thicker schedule, and a thicker wall means a smaller bore. Size on the pipe that will be bought.
+
+## How is a two-phase line sized?
+
+A two-phase line is sized to stay inside a window. Too fast, and ρv² shakes the pipe and wears it. Too slow, and the liquid collects and moves in slugs. The mixture is treated as one fluid with an average density for the first estimate, then the flow pattern is checked at the highest and lowest flows.
+
+ADNOC’s window for the first estimate is <span data-nofact>10 to 23 m/s</span>, with ρv² from <span data-nofact>5,000</span> to <span data-nofact>10,000</span> and ρv³ from <span data-nofact>100,000</span> to <span data-nofact>150,000 kg/s³</span>. Take the <span data-nofact>41 bar</span> gas line above and add <span data-nofact>40 m³/h</span> of oil at <span data-nofact>800 kg/m³</span>. The oil is only <span data-nofact>5%</span> of the volume, but it raises the average density from <span data-nofact>26.8</span> to <span data-nofact>66 kg/m³</span>.
+
+| Size | Full flow | ρv² | Half flow | ρv² | Result |
+| --- | --- | --- | --- | --- | --- |
+| <span data-nofact>4 inch</span> | <span data-nofact>26.6 m/s</span> | <span data-nofact>46,828</span> | <span data-nofact>13.3 m/s</span> | <span data-nofact>11,707</span> | Too fast |
+| <span data-nofact>6 inch</span> | <span data-nofact>11.7 m/s</span> | <span data-nofact>9,092</span> | <span data-nofact>5.9 m/s</span> | <span data-nofact>2,273</span> | Passes full, too slow at half |
+| <span data-nofact>8 inch</span> | <span data-nofact>6.8 m/s</span> | <span data-nofact>3,032</span> | <span data-nofact>3.4 m/s</span> | <span data-nofact>758</span> | Too slow |
+
+The <span data-nofact>6 inch</span> line is right at full flow, where its ρv³ is about <span data-nofact>106,700</span>. Yet at half flow it drops out of the window. That does not prove it will slug. It means the flow pattern at half flow must be checked on a flow map, such as Mandhane or Taitel and Dukler for near-horizontal pipe, with a separate map for vertical runs, and the separator, supports and controls designed for slugs if they form. What causes slugs in well flowlines is covered in our article on [well manifolds](/news/well-manifolds-flowlines-multi-well-pads/).
+
+### What does the erosional velocity really limit?
+
+The API equation is velocity = C ÷ √density. Square both sides and the density cancels: ρv² = C². So each C factor is simply a fixed ρv² limit. In SI units, multiply C by <span data-nofact>1.22</span> first.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of the momentum limit behind each line sizing rule">
+<svg viewBox="0 0 680 318" width="100%" role="img" aria-labelledby="ls-mom-t ls-mom-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ls-mom-t">The momentum limit hidden in each rule</title>
+<desc id="ls-mom-d">Six horizontal bars on one scale of density times velocity squared. Compressor suction is shortest, then the top of the two-phase window. The C factor of one hundred and the general gas limit are almost equal and stay in the medium vibration band. The C factor of one hundred and fifty and the C factor of two hundred both run far into the high vibration band.</desc>
+<rect x="230" y="34" width="35" height="226" fill="#eaf2fa"/>
+<rect x="265" y="34" width="105" height="226" fill="#d5e6f5"/>
+<rect x="370" y="34" width="290" height="226" fill="#eef3df"/>
+<g stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"><path d="M265 34V260M370 34V260"/></g>
+<g font-size="12" text-anchor="middle"><text x="247" y="24">Low</text><text x="317" y="24">Medium</text><text x="515" y="24">High vibration band</text></g>
+<g fill="#0054a2">
+<rect x="230" y="46" width="42" height="22"/>
+<rect x="230" y="82" width="70" height="22"/>
+<rect x="230" y="118" width="104" height="22"/>
+<rect x="230" y="154" width="105" height="22"/>
+<rect x="230" y="190" width="234" height="22"/>
+<rect x="230" y="226" width="417" height="22"/>
+</g>
+<g text-anchor="end">
+<text x="222" y="62">Centrifugal compressor suction</text>
+<text x="222" y="98">Two-phase window, top</text>
+<text x="222" y="134">C factor 100</text>
+<text x="222" y="170">General gas</text>
+<text x="222" y="206">C factor 150</text>
+<text x="222" y="242">C factor 200</text>
+</g>
+<g font-weight="650">
+<text x="280" y="62">6,000</text><text x="308" y="98">10,000</text><text x="380" y="134">14,884</text><text x="380" y="170">15,000</text><text x="472" y="206">33,489</text><text x="600" y="242" fill="#ffffff">59,536</text>
+</g>
+<path d="M230 260H660" stroke="#33415c" stroke-width="1.5"/>
+<g text-anchor="middle"><text x="230" y="279">0</text><text x="370" y="279">20,000</text><text x="510" y="279">40,000</text><text x="650" y="279">60,000</text><text x="440" y="304">ρv², kg/(m·s²)</text></g>
+</svg>
+</div>
+<figcaption>Limits from ADNOC’s guideline and API RP <span data-nofact>14E</span> C factors in SI units, against the Energy Institute’s screening bands. Medium and high both mean “look closer”, not “will fail”. The bands are from the <span data-nofact>2008</span> edition, as quoted by Universiti Teknologi MARA.</figcaption>
+</figure>
+
+This changes how the C factor should be read:
+
+- C = <span data-nofact>100</span> and ADNOC’s gas limit are almost the same number, <span data-nofact>14,884</span> against <span data-nofact>15,000</span>. Two rules, one idea.
+- C = <span data-nofact>150</span> to <span data-nofact>200</span>, which API allows for continuous service where corrosion is controlled and there are no solids, lands in the Energy Institute’s high band. C = <span data-nofact>100</span> is already in the medium band, so it needs a vibration check too. A line can be safe from erosion and still shake.
+- API gives no C factor for sand. A <span data-nofact>2019</span> review from Ohio University points out that the equation gives no figure for lines carrying solids. Those need an erosion calculation.
+
+The standards are moving the same way. The <span data-nofact>2006</span> NORSOK edition allowed <span data-nofact>183</span> ÷ √density for mixtures, which is C = <span data-nofact>150</span>, and for gas <span data-nofact>175</span> ÷ density^<span data-nofact>0.43</span>. NORSOK applies that gas rule only to lines where pressure drop is not critical. On such a line at <span data-nofact>41 bar</span> it would pass the <span data-nofact>4 inch</span> pipe above, and any speed up to <span data-nofact>42.6 m/s</span>. Standards Norway says the <span data-nofact>2023</span> edition of the successor, P-<span data-nofact>002</span>, replaced the old rule of thumb with the Energy Institute’s vibration method because the old one was not conservative. The Energy Institute issued a third edition of that method in December <span data-nofact>2026</span>, so check the bands above against it.
+
+## Which line sizing criteria can be used for a first estimate?
+
+Use these figures only until the client’s own criteria arrive. They come from one owner’s guideline and one national standard, so each row can be traced. Relief and flare lines are left out, because they have their own rules on back pressure and sound speed. For a project in the Gulf, ask which edition of the owner’s guideline applies.
+
+| Service | Velocity or ρv² | Pressure drop per <span data-nofact>100 m</span> | Source |
+| --- | --- | --- | --- |
+| Pump suction, boiling liquid, <span data-nofact>3 to 10 inch</span> | <span data-nofact>0.9 m/s</span> | <span data-nofact>0.06 bar</span> normal, <span data-nofact>0.09</span> maximum | ADNOC, table <span data-nofact>14.3</span> |
+| Pump suction, liquid well below boiling, <span data-nofact>8 to 18 inch</span> | <span data-nofact>1.5 m/s</span> | <span data-nofact>0.23 bar</span> normal, <span data-nofact>0.35</span> maximum | ADNOC, table <span data-nofact>14.3</span> |
+| Pump discharge, up to <span data-nofact>50 bar</span> gauge | <span data-nofact>1.5 to 5 m/s</span> | <span data-nofact>0.35 bar</span> normal, <span data-nofact>0.45</span> maximum | ADNOC, table <span data-nofact>14.3</span> |
+| Pump discharge, above <span data-nofact>50 bar</span> gauge | <span data-nofact>1.5 to 5 m/s</span> | <span data-nofact>0.7 bar</span> normal, <span data-nofact>0.9</span> maximum | ADNOC, table <span data-nofact>14.3</span> |
+| Gravity flow | <span data-nofact>0.6 m/s</span> | <span data-nofact>0.025 bar</span> normal, <span data-nofact>0.045</span> maximum | ADNOC, table <span data-nofact>14.3</span> |
+| Rich amine, carbon steel | <span data-nofact>1.5 m/s</span> | Not given | ADNOC, table <span data-nofact>14.3</span> |
+| General gas | ρv² <span data-nofact>15,000</span> | Below <span data-nofact>5%</span> of absolute pressure, long headers | ADNOC, table <span data-nofact>14.4</span> |
+| Centrifugal compressor suction | ρv² <span data-nofact>6,000</span> | <span data-nofact>0.02 bar</span> normal, <span data-nofact>0.07</span> maximum | ADNOC, table <span data-nofact>14.4</span> |
+| Reciprocating compressor suction | ρv² <span data-nofact>3,000</span> | <span data-nofact>0.02 bar</span> normal, <span data-nofact>0.07</span> maximum | ADNOC, table <span data-nofact>14.4</span> |
+| Two-phase, first estimate | <span data-nofact>10 to 23 m/s</span>, ρv² <span data-nofact>5,000 to 10,000</span>, ρv³ <span data-nofact>100,000 to 150,000</span> | Check flow pattern | ADNOC, section <span data-nofact>14.5</span> |
+| Two-phase, corrosive, carbon steel | <span data-nofact>10 m/s</span>, and no more than <span data-nofact>183</span> ÷ √density | Not given | NORSOK P-<span data-nofact>001</span>, <span data-nofact>2006</span> |
+| Smallest process line | <span data-nofact>2 inch</span> | | ADNOC and NORSOK |
+
+Two inputs change the answer as much as the limits do:
+
+- **Pipe roughness.** ADNOC uses <span data-nofact>0.046 mm</span> for new carbon steel and <span data-nofact>0.46 mm</span> for existing pipe. On the <span data-nofact>6 inch</span> discharge line that moves the drop from <span data-nofact>0.14</span> to <span data-nofact>0.23 bar</span> per <span data-nofact>100 m</span>, up <span data-nofact>60%</span>. Use the second figure when checking an old line for more flow. ADNOC also suggests it for new vacuum and very low-pressure lines.
+- **Length.** Before the layout exists, ADNOC multiplies the straight length by <span data-nofact>1.3</span> inside the plot and <span data-nofact>1.1</span> outside it to allow for fittings. Recheck with the real fittings once the piping drawings are out.
+
+## What should be written down for each line?
+
+A line size without its basis cannot be checked, and it will be questioned when the flow changes. Record the flow case, the fluid properties, the limit that decided the size and the margin left on it. The next engineer can then see at once whether a new flow still fits, without repeating the work.
+
+1. Line number, from and to, and the service name used to pick the limits.
+2. Highest, normal and lowest flow, with pressure, temperature, density and viscosity for each.
+3. Size, schedule and inside diameter used.
+4. Velocity, ρv² and pressure drop per <span data-nofact>100 m</span>, each beside its limit.
+5. **The limit that decided the size**, and how close the line is to it.
+6. Equivalent length, total loss and the pressure left at the far end.
+7. Any deviation from the client’s criteria, with who accepted it.
+
+On the <span data-nofact>6 bar</span> gas line, item five would read “pressure drop, at <span data-nofact>94%</span> of the limit”. Anyone planning more flow through it knows straight away that there is no room.
+
+## Frequently asked questions
+
+### What is line sizing?
+
+Line sizing is choosing the pipe diameter for each process line so the flow gets through within the allowed pressure drop, without the fluid moving fast enough to cause noise, vibration or erosion, or slowly enough to let solids or liquid settle. The pipe wall is a separate calculation, based on design pressure.
+
+### What velocity should be used for line sizing?
+
+It depends on the service. ADNOC’s published guideline gives <span data-nofact>1.5</span> to <span data-nofact>5</span> m/s for pump discharge and no more than <span data-nofact>0.9</span> to <span data-nofact>1.5</span> m/s for common pump suction sizes. For general gas lines inside a plant it sets no fixed velocity: it limits density times velocity squared to <span data-nofact>15,000</span>, so the allowed speed falls as pressure rises. For gas pipelines it says to avoid running continuously above <span data-nofact>20</span> m/s.
+
+### What does a C factor of <span data-nofact>100</span> mean?
+
+C is the constant in the API RP <span data-nofact>14</span>E erosional velocity equation, in US units. A value of <span data-nofact>100</span> is the usual, conservative limit for continuous, solids-free service. In SI units it becomes <span data-nofact>122</span>, which is the same as capping density times velocity squared at about <span data-nofact>14,900</span>. It does not cover sand.
+
+### Is a larger pipe always the safer choice?
+
+No. It lowers pressure drop, but costs more in pipe, valves and steel, and a two-phase line that is too large can run slowly enough to form slugs. Lines that carry solids or some cooling waters also have a minimum velocity. Check the lowest flow as well as the highest.
+
+***
+
+Every line size rests on a hydraulic check. <span data-src="S1">Hydraulic calculations and process data sheets</span> are part of our [process engineering](/services/process-engineering/) service. To have a line list checked, [write to us](/contact/?discipline=process-engineering#enquiry) with the flows, the pressures and your sizing criteria.
+
+## Pump sizing: head, power and the NPSH margin that decides it
+URL: https://www.brillante-engineers.com/news/pump-sizing-npsh-margin/
+Date: 2026-12-29
+
+Pump sizing answers three questions: how much head must the pump add, how much power does that take, and does the liquid reach the pump with enough pressure to stay liquid? The first two pick the pump and the motor. The third, the NPSH margin, can send you back to move a vessel. This article sizes one <span data-nofact>110 m³/h</span> pump, then puts it on four different suctions. With <span data-nofact>1.0 m</span> of margin it passes on two and fails on two.
+
+**Key points**
+
+- The worked pump needs <span data-nofact>72 m</span> of head and about <span data-nofact>29.7 kW</span> at the shaft, which leads to a <span data-nofact>37 kW</span> motor.
+- More than half of that head is the pressure in the vessel it feeds. Pipe friction is only about <span data-nofact>7%</span>.
+- All four suctions offer more than the pump’s own NPSH figure. Two still fail once <span data-nofact>1.0 m</span> of margin is added.
+- For a boiling liquid, vessel pressure adds nothing. Height does: one metre up buys one metre.
+- Warming propane by a tenth of a degree on its way to the pump costs about <span data-nofact>0.7 m</span>, more than the example has to spare.
+
+## What are the steps in pump sizing?
+
+Pump sizing runs in this order: fix the rated flow, add up the head from the liquid surface at one end to the liquid surface or nozzle at the other, turn head and flow into shaft power, then check the NPSH margin at the worst suction conditions. If the margin fails, the layout or the pump speed changes and the sums start again.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Diagram of a pump, its suction side and its discharge side">
+<svg viewBox="0 0 680 330" width="100%" role="img" aria-labelledby="ps-lay-t ps-lay-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-lay-t">What decides the NPSH and what decides the head of a pump</title>
+<desc id="ps-lay-d">A supply vessel stands higher than the pump on the left. Its suction line drops to the pump. From the pump the discharge line runs through a flow meter, a heat exchanger and a control valve, then climbs to a pressure vessel on the right. A bracket under the left part says that this side decides the NPSH: surface pressure, liquid height, losses and vapour pressure. A bracket under the right part says that both sides together decide the head: lift, vessel pressure, friction, exchanger and control valve.</desc>
+<defs>
+<marker id="ps-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<rect x="14" y="30" width="120" height="72" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<path d="M15 62H133" stroke="#0054a2" stroke-width="1.5" stroke-dasharray="5 4"/>
+<rect x="546" y="14" width="120" height="72" rx="6" fill="#eaf2fa" stroke="#0054a2" stroke-width="2"/>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M74 102V204H184" marker-end="url(#ps-ar)"/>
+<path d="M208 182V152H252" marker-end="url(#ps-ar)"/>
+<path d="M322 152H348" marker-end="url(#ps-ar)"/>
+<path d="M438 152H464" marker-end="url(#ps-ar)"/>
+<path d="M554 152H606V88" marker-end="url(#ps-ar)"/>
+</g>
+<path d="M156 66V200" stroke="#6f8f1c" stroke-width="2" marker-start="url(#ps-ar)" marker-end="url(#ps-ar)"/>
+<path d="M134 62H164" stroke="#6f8f1c" stroke-width="1.5"/>
+<circle cx="208" cy="204" r="22" fill="#0054a2"/>
+<g fill="#ffffff" stroke="#0054a2" stroke-width="2">
+<rect x="254" y="132" width="68" height="40" rx="4"/>
+<rect x="350" y="132" width="88" height="40" rx="4"/>
+<rect x="466" y="132" width="88" height="40" rx="4"/>
+</g>
+<g text-anchor="middle">
+<text x="74" y="52" font-weight="650">Supply vessel</text>
+<text x="74" y="84">low level</text>
+<text x="606" y="46" font-weight="650">Fed vessel</text>
+<text x="606" y="65">at pressure</text>
+<text x="288" y="157">Meter</text>
+<text x="394" y="157">Exchanger</text>
+<text x="510" y="157">Valve</text>
+<text x="208" y="209" fill="#ffffff" font-weight="650">Pump</text>
+</g>
+<text x="166" y="112">Liquid</text>
+<text x="166" y="129">height</text>
+<path d="M14 240V250H200V240M216 240V250H666V240" fill="none" stroke="#6f8f1c" stroke-width="2"/>
+<g text-anchor="middle">
+<text x="107" y="272" font-weight="650">Suction side: NPSH</text>
+<text x="107" y="291">surface pressure, height,</text>
+<text x="107" y="308">losses, vapour pressure</text>
+<text x="441" y="272" font-weight="650">Whole path: head</text>
+<text x="441" y="291">lift, vessel pressure, friction both sides,</text>
+<text x="441" y="308">meter, exchanger, control valve</text>
+</g>
+</svg>
+</div>
+<figcaption>The suction side decides whether the pump can run. The whole path decides how much head it must add.</figcaption>
+</figure>
+
+1. **Fix the flow.** Take the normal flow from the heat and material balance, then add one margin to get the rated flow.
+2. **Add up the head** at rated flow: lift, pressure difference, pipe friction, equipment and control valve.
+3. **Work out the power** and pick the motor.
+4. **Check the NPSH margin** at the lowest level, hottest liquid and highest flow.
+5. **Check the top of the curve.** The pressure at a closed valve must stay within what the discharge pipe can hold.
+
+## How is the pump head worked out?
+
+Pump head is the sum of everything the liquid must overcome between the two ends, written in metres of that liquid. Some parts are fixed, such as lift and vessel pressure. Others grow with roughly the square of the flow, such as pipe friction and exchanger loss. Each part is worked at the rated flow, not the normal one.
+
+The example moves water at <span data-nofact>40 °C</span> from an open tank to a vessel at <span data-nofact>4 bar</span> gauge. The normal flow is <span data-nofact>100 m³/h</span>; one <span data-nofact>10%</span> margin makes it <span data-nofact>110 m³/h</span>. The discharge pipe is <span data-nofact>6 inch</span>, the suction <span data-nofact>8 inch</span>, both schedule <span data-nofact>40</span>.
+
+| Part of the head | Basis | Metres |
+| --- | --- | --- |
+| Lift | Nozzle <span data-nofact>10 m</span> above the pump, low tank level <span data-nofact>1 m</span> above it | <span data-nofact>9.0</span> |
+| Vessel pressure | <span data-nofact>4 bar</span> ÷ (density × g) | <span data-nofact>41.1</span> |
+| Discharge pipe friction | <span data-nofact>330 m</span> equivalent length at <span data-nofact>1.64 m/s</span> | <span data-nofact>4.9</span> |
+| Suction pipe and strainer | <span data-nofact>30 m</span> equivalent length plus <span data-nofact>0.2 m</span> for the strainer | <span data-nofact>0.3</span> |
+| Heat exchanger | <span data-nofact>50 kPa</span> allowance | <span data-nofact>5.1</span> |
+| Flow meter | <span data-nofact>10 kPa</span> allowance | <span data-nofact>1.0</span> |
+| Control valve | <span data-nofact>100 kPa</span> allowance | <span data-nofact>10.3</span> |
+| **Total** | Rounded to <span data-nofact>72 m</span> | **<span data-nofact>71.7</span>** |
+
+Two lines deserve a question. The vessel pressure is more than half of the total, so an error there outweighs any friction calculation. The valve allowance looks generous, but Masoneilan’s handbook suggests <span data-nofact>0.7 to 1.7 bar</span> for a valve on a pump discharge of about <span data-nofact>7 bar</span>. It says this holds where line and exchanger losses are not large, and prefers the higher figure. A valve with no pressure drop to work with cannot control the flow.
+
+To run the friction line with your own numbers:
+
+- Friction head = Darcy friction factor × (length ÷ inside diameter) × velocity² ÷ (<span data-nofact>2</span> × g)
+- <span data-nofact>0.0166 × (330 ÷ 0.1541) × 1.64² ÷ (2 × 9.81) = 4.9 m</span>, for clean steel pipe with <span data-nofact>0.046 mm</span> roughness
+
+### What does the pump curve show?
+
+A pump does not deliver one head. It follows its curve, and the control valve takes whatever the rest of the system does not use. Here the valve takes about <span data-nofact>10.6 m</span> at rated flow (the <span data-nofact>10.3 m</span> in the table plus the rounding up to <span data-nofact>72 m</span>) and about <span data-nofact>15 m</span> at normal flow. On an offered curve, look for the rated point close to the best efficiency flow, a head that keeps rising towards zero flow, and the power at the far right end.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Chart of the pump curve and the system curve">
+<svg viewBox="0 0 680 300" width="100%" role="img" aria-labelledby="ps-cur-t ps-cur-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-cur-t">Pump curve against the system without its control valve</title>
+<desc id="ps-cur-d">Head in metres against flow in cubic metres an hour. The pump curve starts high at zero flow and falls to the right. The system curve starts at the fixed head of lift and vessel pressure and rises to the right. Two vertical lines between the curves show the head the control valve takes: a longer dashed line at normal flow, a shorter solid line at rated flow.</desc>
+<path d="M70 24V250H640" fill="none" stroke="#33415c" stroke-width="1.5"/>
+<path d="M70 59.9L110 60.2L150 61.0L190 62.3L230 64.1L270 66.5L310 69.3L350 72.7L390 76.7L430 81.1L470 86.1L510 91.6L550 97.6L590 104.2L630 111.2" fill="none" stroke="#0054a2" stroke-width="3"/>
+<path d="M70 139.8L110 139.6L150 139.0L190 137.9L230 136.5L270 134.6L310 132.4L350 129.7L390 126.6L430 123.1L470 119.2L510 114.8L550 110.1L590 104.9L630 99.4" fill="none" stroke="#6f8f1c" stroke-width="3"/>
+<g stroke="#0b1b33" stroke-width="2">
+<path d="M470 86.1V119.2" stroke-dasharray="4 3"/>
+<path d="M510 91.6V114.8"/>
+</g>
+<circle cx="510" cy="91.6" r="5" fill="#0b1b33"/>
+<g text-anchor="middle"><text x="70" y="270">0</text><text x="270" y="270">50</text><text x="470" y="270">100</text><text x="630" y="270">140</text><text x="355" y="291">Flow, m³/h</text></g>
+<g text-anchor="end"><text x="60" y="254">0</text><text x="60" y="144">50</text><text x="60" y="34">100</text></g>
+<text x="80" y="20">Head, m</text>
+<text x="150" y="52" font-weight="650">Pump curve</text>
+<text x="150" y="162" font-weight="650">System without the valve</text>
+<text x="524" y="76" font-weight="650">Rated point</text>
+<text x="456" y="150" text-anchor="middle">Valve takes the gap</text>
+</svg>
+</div>
+<figcaption>Illustrative curve with a closed-valve head of <span data-nofact>1.2</span> times rated. Use the maker’s own curve for a real pump.</figcaption>
+</figure>
+
+## How much power and what motor does the pump need?
+
+Shaft power is density × g × flow × head, divided by the pump efficiency. The motor is then chosen above the shaft power, because the pump may run further along its curve than planned. The API pump standard for refineries sets that allowance by size: the smaller the pump, the larger the percentage.
+
+With <span data-nofact>72%</span> efficiency, assumed until a maker’s curve is in hand:
+
+- <span data-nofact>992 × 9.81 × (110 ÷ 3,600) × 72 ÷ 0.72 = 29.7 kW</span> at the shaft
+- <span data-nofact>29.7 × 1.15 = 34.2 kW</span>, so the next standard motor is <span data-nofact>37 kW</span>
+
+The motor must also cover the end of the curve, where a pump that runs out takes more power. Read the power there on the offered curve before the motor size is final. The motor rating then goes to the electrical team for [cable sizing](/news/cable-sizing-voltage-drop-short-circuit/).
+
+### What happens when everyone adds a margin?
+
+The rated flow already holds <span data-nofact>10%</span>. Suppose someone adds <span data-nofact>10%</span> to the head “to be safe”:
+
+| Case | Flow | Head | Shaft power | With the <span data-nofact>15%</span> allowance | Motor |
+| --- | --- | --- | --- | --- | --- |
+| One margin, on flow | <span data-nofact>110 m³/h</span> | <span data-nofact>72.0 m</span> | <span data-nofact>29.7 kW</span> | <span data-nofact>34.2 kW</span> | <span data-nofact>37 kW</span> |
+| Plus <span data-nofact>10%</span> head | <span data-nofact>110 m³/h</span> | <span data-nofact>79.2 m</span> | <span data-nofact>32.7 kW</span> | <span data-nofact>37.6 kW</span> | <span data-nofact>45 kW</span> |
+| Plus <span data-nofact>10%</span> head and <span data-nofact>10%</span> more flow | <span data-nofact>121 m³/h</span> | <span data-nofact>79.2 m</span> | <span data-nofact>36.0 kW</span> | <span data-nofact>41.4 kW</span> | <span data-nofact>45 kW</span> |
+
+The extra <span data-nofact>7.2 m</span> does nothing useful. At normal flow the control valve burns it, at a cost of about <span data-nofact>2.7 kW</span> at the shaft, or <span data-nofact>21.6 MWh</span> over <span data-nofact>8,000</span> running hours. The US Department of Energy’s pump sourcebook lists the signs of a pump sized this way: valves throttled hard, noise, and bearings and seals that need changing often.
+
+## How much NPSH margin does the pump need?
+
+A hydrocarbon process pump needs an NPSHa at least <span data-nofact>1.1</span> times its NPSHr and at least <span data-nofact>1.0 m</span> above it, under the <span data-nofact>2017</span> Hydraulic Institute guideline. NPSHa is the suction head the system offers; NPSHr is what the pump needs. Makers usually quote NPSHr where cavitation has already cut the head by <span data-nofact>3%</span>, so it is not a safe limit.
+
+The <span data-nofact>2017</span> margin is counted from that <span data-nofact>3%</span> point. The <span data-nofact>2024</span> edition counts it from the NPSHr the maker states, which can be higher, so check it before writing a figure into a specification.
+
+**Before a curve exists**, NPSHr can be estimated from suction specific speed, an index that ties speed, flow and NPSHr together. The oil and gas producers’ specification caps it at <span data-nofact>213</span> in metric units. A pump right at that cap has the lowest NPSHr the specification allows:
+
+- NPSHr = (speed × √flow in m³/s ÷ <span data-nofact>213</span>) to the power <span data-nofact>4/3</span>
+- At <span data-nofact>2,950 rpm</span> and <span data-nofact>110 m³/h</span>: <span data-nofact>(2,950 × 0.1748 ÷ 213)^(4/3) = 3.25 m</span>
+- With <span data-nofact>1.0 m</span> of margin, the system must offer <span data-nofact>4.25 m</span>
+
+**This is the best case.** A real pump may need more: at a suction specific speed of <span data-nofact>174</span> the system must offer <span data-nofact>5.26 m</span>. Do not fix a vessel height on this estimate. Leave room, then check the offered curve.
+
+The same <span data-nofact>1.0 m</span> is used for all four suctions below so they can be compared. With the <span data-nofact>0.6 m</span> minimum for chemical process pumps, the need is <span data-nofact>3.85 m</span> and the hot tank would just pass. The propane drum fails either way.
+
+The estimate assumes the best efficiency flow is close to the rated flow. The cap has a history: a refinery study of <span data-nofact>480</span> pumps found that those above it failed about twice as often. A very low quoted NPSHr is therefore a reason to ask questions, not a bonus.
+
+## Why does the same pump pass on one tank and fail on another?
+
+NPSHa is the pressure on the liquid surface minus the vapour pressure, turned into metres, plus the liquid height above the pump, minus suction losses. Change the temperature or the vessel and that sum changes, while the pump’s need stays the same. In the example, a cool tank passes easily and a boiling drum fails.
+
+- NPSHa = (surface pressure − vapour pressure) ÷ (density × g) + height − suction losses, with both pressures absolute
+
+| Suction | Pressure less vapour pressure | Height | Losses | NPSHa | Against <span data-nofact>4.25 m</span> |
+| --- | --- | --- | --- | --- | --- |
+| Open tank, water at <span data-nofact>40 °C</span> | <span data-nofact>9.65 m</span> | <span data-nofact>+1.0 m</span> | <span data-nofact>0.31 m</span> | <span data-nofact>10.34 m</span> | Passes |
+| Pump <span data-nofact>3 m</span> above the water, <span data-nofact>40 °C</span> | <span data-nofact>9.65 m</span> | <span data-nofact>−3.0 m</span> | <span data-nofact>0.31 m</span> | <span data-nofact>6.34 m</span> | Passes |
+| Open tank, water at <span data-nofact>90 °C</span> | <span data-nofact>3.29 m</span> | <span data-nofact>+1.0 m</span> | <span data-nofact>0.30 m</span> | <span data-nofact>3.98 m</span> | Fails |
+| Propane drum at <span data-nofact>40 °C</span>, <span data-nofact>13.7 bar</span> absolute | <span data-nofact>0 m</span> | <span data-nofact>+4.0 m</span> | <span data-nofact>0.30 m</span> | <span data-nofact>3.70 m</span> | Fails |
+
+A pump above the liquid must also be primed before it starts, and its head rises with the extra lift.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of suction head offered by four suctions against what the pump needs">
+<svg viewBox="0 0 680 250" width="100%" role="img" aria-labelledby="ps-bar-t ps-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="ps-bar-t">Suction head offered by four suctions, against the head the pump needs with margin</title>
+<desc id="ps-bar-d">Four bars drawn to one scale, with one vertical line for the head the pump needs including margin. The cool tank reaches well over twice the line. The pump above the water reaches about half as far again as the line. The hot tank stops just short of the line. The boiling propane drum stops a little shorter still.</desc>
+<g text-anchor="end">
+<text x="178" y="51">Cool open tank</text>
+<text x="178" y="95">Pump above the water</text>
+<text x="178" y="139">Hot open tank</text>
+<text x="178" y="183">Boiling propane drum</text>
+</g>
+<path d="M190 22V206" stroke="#33415c" stroke-width="1"/>
+<g fill="#0054a2">
+<rect x="190" y="32" width="414" height="28"/>
+<rect x="190" y="76" width="254" height="28"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="1.5">
+<rect x="190" y="120" width="159" height="28"/>
+<rect x="190" y="164" width="148" height="28"/>
+</g>
+<path d="M360 22V206" stroke="#0b1b33" stroke-width="2" stroke-dasharray="6 4"/>
+<g fill="#ffffff" font-weight="650"><text x="202" y="51">Passes</text><text x="202" y="95">Passes</text></g>
+<g font-weight="650"><text x="202" y="139">Fails</text><text x="202" y="183">Fails</text></g>
+<text x="360" y="225" text-anchor="middle" font-weight="650">Needed, with margin</text>
+<text x="190" y="245" font-size="12">Bar length = suction head offered, all to one scale</text>
+</svg>
+</div>
+<figcaption>One pump, one flow, four suctions. The two failing bars still pass the pump’s own figure, so a check without a margin would have missed them.</figcaption>
+</figure>
+
+### Hot water: temperature takes the head away
+
+At <span data-nofact>40 °C</span> water has a vapour pressure of <span data-nofact>7.4 kPa</span>. At <span data-nofact>90 °C</span> it is <span data-nofact>70.2 kPa</span>, so most of the push from the atmosphere is gone. The tank level and the pipe have not changed.
+
+### Boiling liquid: pressure does not help
+
+The propane drum sits at <span data-nofact>13.7 bar</span>, which looks like plenty. But the liquid is boiling at that pressure, so the vapour pressure is the same number and the two cancel. NPSHa is the <span data-nofact>4 m</span> of height less <span data-nofact>0.30 m</span> of losses, and nothing else. Reflux drums, column bottoms and LPG vessels all behave this way.
+
+It is also why heat matters so much. Warm the propane by <span data-nofact>0.1 °C</span> between drum and pump and its vapour pressure rises by about <span data-nofact>3 kPa</span>. That is <span data-nofact>0.7 m</span> of NPSH, more than the <span data-nofact>0.45 m</span> between this drum and the pump’s bare NPSHr. A suction line in the sun needs that check. So does a fast drop in drum pressure: liquid already in the line keeps its old temperature and can flash. The steady sums here do not cover that case.
+
+## Which fix buys the most NPSH?
+
+For a boiling liquid, height, speed and slight cooling are the fixes that work. A larger suction pipe rarely saves a layout, because a well-sized line loses little to begin with. The table applies each fix to the propane drum, which is <span data-nofact>0.55 m</span> short.
+
+| Fix | NPSHa becomes | Needed | Result | What it costs |
+| --- | --- | --- | --- | --- |
+| Raise the drum, or lower the pump, by <span data-nofact>1 m</span> | <span data-nofact>4.70 m</span> | <span data-nofact>4.25 m</span> | Passes | Taller steel, or a pit |
+| Suction line one size up, to <span data-nofact>10 inch</span> | <span data-nofact>3.77 m</span> | <span data-nofact>4.25 m</span> | Fails | Larger pipe and valves for <span data-nofact>0.07 m</span> |
+| Run the drum at a higher pressure, still boiling | <span data-nofact>3.70 m</span> | <span data-nofact>4.25 m</span> | Fails | Nothing gained |
+| Cool the liquid by <span data-nofact>1 °C</span> after the drum | About <span data-nofact>10.5 m</span> | <span data-nofact>4.25 m</span> | Passes | A cooler, and its own pressure loss comes off this figure |
+| Choose a pump that runs at <span data-nofact>1,475 rpm</span> for the same flow | <span data-nofact>3.70 m</span> | <span data-nofact>2.29 m</span> | Passes | A larger pump: about twice the impeller diameter, or more stages, and often lower efficiency |
+
+The Hydraulic Institute guideline agrees on speed: if the margin is out of reach, it advises a slower pump for the same flow. The cheapest time to use any of these is before the vessel heights are fixed on the plot plan and the steel is designed.
+
+## Which limits should the pump data sheet carry?
+
+These are the figures a reviewer looks for on a pump data sheet and an offered curve. API <span data-nofact>610</span> is a paid standard, so those rows name the public guide that quotes it. Confirm them against the edition named in your contract. The margins come from the <span data-nofact>2017</span> Hydraulic Institute guideline.
+
+| Limit | Value | Source |
+| --- | --- | --- |
+| NPSH margin, hydrocarbon process pumps | Ratio <span data-nofact>1.1</span>, at least <span data-nofact>1.0 m</span> | HI <span data-nofact>9.6.1-2017</span> |
+| NPSH margin, chemical process pumps near best efficiency | Ratio <span data-nofact>1.1</span>, at least <span data-nofact>0.6 m</span> | HI <span data-nofact>9.6.1-2017</span> |
+| NPSHr basis | <span data-nofact>3%</span> head loss, unless the maker says otherwise | HI <span data-nofact>9.6.1-2017</span> |
+| Suction specific speed | <span data-nofact>213</span> at most | IOGP <span data-nofact>S-615</span> |
+| Rated flow | <span data-nofact>80 to 110%</span> of best efficiency flow (guidance, agreed with the supplier) | API <span data-nofact>610</span>, quoted by Amarinth |
+| Preferred operating range | <span data-nofact>70 to 120%</span> of best efficiency flow (guidance, agreed with the supplier) | API <span data-nofact>610</span>, quoted by Amarinth |
+| Motor rating over rated shaft power | <span data-nofact>125%</span> below <span data-nofact>22 kW</span>, <span data-nofact>115%</span> to <span data-nofact>55 kW</span>, <span data-nofact>110%</span> above | API <span data-nofact>610</span>, quoted by Forte |
+| Spare head | <span data-nofact>5%</span> more at rated flow, for example with a larger impeller | API <span data-nofact>610</span>, quoted by ChemProcessEng |
+| Pumps in parallel | Head rises <span data-nofact>10%</span> from rated point to closed valve | API <span data-nofact>610</span>, quoted by ChemProcessEng |
+| Suction pipe | At most <span data-nofact>8 ft/s</span> (<span data-nofact>2.4 m/s</span>); <span data-nofact>6</span> diameters straight after an elbow | Pentair manual |
+
+The sheet also needs the maker’s **minimum flow**. Below it, liquid churns inside the impeller and causes damage much like cavitation. If the plant can turn down past that flow, add a recycle line back to the supply vessel, not straight to the pump inlet, where the liquid would heat up.
+
+One more check protects the pipe. Against a closed valve a pump makes its highest head. If this one reached <span data-nofact>1.2</span> times its rated head, that is <span data-nofact>86.4 m</span>, or <span data-nofact>8.4 bar</span>. A full tank <span data-nofact>8 m</span> above the pump adds <span data-nofact>0.8 bar</span>, for <span data-nofact>9.2 bar</span> gauge in all. On a real pump, work this out with the largest impeller the casing takes, not only the one fitted. If the discharge system is designed for less than that pressure, it needs protection, and a blocked outlet becomes one of the cases in [relief valve sizing](/news/relief-valve-sizing-governing-case/).
+
+## Frequently asked questions
+
+### What is NPSH margin?
+
+NPSH margin is the suction head the system offers (NPSHa) minus the suction head the pump needs (NPSHr), in metres of liquid. The pump maker normally states NPSHr at the point where the pump has already lost <span data-nofact>3%</span> of its head to cavitation, so a pump with no margin is already cavitating.
+
+### How much NPSH margin does a pump need?
+
+For hydrocarbon process pumps, the <span data-nofact>2017</span> Hydraulic Institute guideline gives a ratio of <span data-nofact>1.1</span> with at least <span data-nofact>1.0</span> m. Other services differ, and the <span data-nofact>2024</span> edition should be checked before a figure goes into a specification. The margin must hold at the lowest level, the hottest liquid and the highest flow.
+
+### Does raising the vessel pressure increase NPSH?
+
+Not when the liquid is boiling at that pressure, as it is in a reflux drum or an LPG vessel. The vapour pressure rises with the vessel pressure and the two cancel. Only liquid height above the pump, less suction losses, is left. Pressure does help when the liquid is well below its boiling point.
+
+### How much margin should be added to the pump head?
+
+Add margin once, usually on flow, and record it in the design basis. In the worked example, another <span data-nofact>10%</span> on head alone moves the motor from <span data-nofact>37</span> kW to <span data-nofact>45</span> kW and wastes about <span data-nofact>21.6</span> MWh a year at the shaft (<span data-nofact>8,000</span> running hours), because the control valve has to burn the surplus.
+
+***
+
+Pump duties start with the process data. <span data-src="S1">Hydraulic calculations and process data sheets</span> are part of our [process engineering](/services/process-engineering/) service. To have a pump checked, [write to us](/contact/?discipline=process-engineering#enquiry) with the liquid, the flow and the lowest vessel level.
+
 ## Cable sizing for a motor: current, voltage drop or short circuit?
 URL: https://www.brillante-engineers.com/news/cable-sizing-voltage-drop-short-circuit/
 Date: 2026-12-28
@@ -3359,7 +3942,7 @@ IPA lists the deliverables it expects at issued for design. Used as a checklist,
 8. Emissions report.
 9. Tie-in list to existing facilities, for piping, electrical and instrumentation, on a brownfield site.
 
-Behind those sit the process documents: the design basis, process flow diagrams with heat and material balances for every operating case, the hydraulic and line sizing checks, and process data sheets for each vessel, exchanger and pump. The Chemical Engineer’s guide to FEED adds the trip and alarm schedule and the cause and effect matrix, which it calls key items for a successful HAZOP.
+Behind those sit the process documents: the design basis, process flow diagrams with heat and material balances for every operating case, the hydraulic and [line sizing](/news/line-sizing-velocity-pressure-drop/) checks, and process data sheets for each vessel, exchanger and pump. The Chemical Engineer’s guide to FEED adds the trip and alarm schedule and the cause and effect matrix, which it calls key items for a successful HAZOP.
 
 Studies belong here too: a HAZID, the flare and relief load study, and a first HAZOP once the P&IDs are complete. Practice differs on how far the safety studies go. IPA says the first HAZOP must happen in FEED. FEEC puts the HAZID in FEED and says the full HAZOP and the safety integrity level work largely follow once the design is frozen in detailed engineering. Either way, a finding is cheap on paper and expensive once steel is ordered.
 
@@ -4198,7 +4781,7 @@ A higher rate costs pumps and pipes more than the percentage suggests. Friction 
 | <span data-nofact>10%</span> | <span data-nofact>21%</span> more | <span data-nofact>33%</span> more |
 | <span data-nofact>20%</span> | <span data-nofact>44%</span> more | <span data-nofact>73%</span> more |
 
-These figures cover the friction part only. Static lift and the pressure difference between vessels do not change with flow. The square rule is from the US Department of Energy’s pumping sourcebook and assumes the same pipe and fluid. In practice, check control valves early: a valve already almost fully open at today’s rate has nothing left to give.
+These figures cover the friction part only. Static lift and the pressure difference between vessels do not change with flow. The square rule is from the US Department of Energy’s pumping sourcebook and assumes the same pipe and fluid. In practice, check control valves early: a valve already almost fully open at today’s rate has nothing left to give. How the head, the motor and the suction margin are worked out for one pump is shown in [pump sizing](/news/pump-sizing-npsh-margin/).
 
 ## Which safety checks come with extra throughput?
 
