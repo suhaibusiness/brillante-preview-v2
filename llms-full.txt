@@ -553,6 +553,253 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Heat exchanger design: which data sheet lines decide the size and the TEMA type?
+URL: https://www.brillante-engineers.com/news/heat-exchanger-design-tema-data-sheet/
+Date: 2026-12-31
+
+Heat exchanger design is only as good as the data sheet behind it. The formulas are settled. What changes the result is a handful of lines: the fouling figures, the outlet temperatures and the pressure drop each side may use. Below, one oil cooler is sized in full at <span data-nofact>228 m²</span>. Then one line is changed at a time, and the area of a single shell moves between <span data-nofact>171</span> and <span data-nofact>350 m²</span>.
+
+**Key points**
+
+- The two fouling figures take up <span data-nofact>29%</span> of this cooler’s resistance to heat. Double them and nothing fits the limits on the sheet.
+- The TEMA type is not a matter of taste. Here three lines on the sheet, fouling, water service and shell size, lead to type AES.
+- Asking for the oil <span data-nofact>5 °C</span> colder turns one shell into two.
+- A tight pressure drop limit on the water side forces slow water, which fouls sooner.
+- Margin belongs in one place. Stacked margins make a bigger, slower exchanger.
+
+## What must the data sheet say before design starts?
+
+The buyer’s side of the data sheet has to fix the duty, the fluids, the fouling and the pressure drop each side may use. Everything else on it, from tube count to baffle spacing, is the designer’s answer. If a line in the first group is blank, someone will assume it, and the area will rest on that guess.
+
+| Line on the sheet | What it decides | Our example |
+| --- | --- | --- |
+| Flow and temperatures, both sides | Heat duty, and whether one shell can do it | Oil <span data-nofact>100,000 kg/h</span>, <span data-nofact>90</span> to <span data-nofact>45 °C</span>. Water <span data-nofact>32</span> to <span data-nofact>42 °C</span> |
+| Fluid properties | Heat transfer on each side | Average oil values: density <span data-nofact>760 kg/m³</span>, viscosity <span data-nofact>0.9 mPa·s</span>, heat capacity <span data-nofact>2.2 kJ/kg·K</span>, conductivity <span data-nofact>0.125 W/m·K</span> |
+| Fouling resistance, each side | Area, and the TEMA type | Oil <span data-nofact>0.0002</span>, water <span data-nofact>0.0003 m²K/W</span> |
+| Allowed pressure drop, each side | Velocity, passes, baffle spacing | Oil <span data-nofact>50 kPa</span>, water <span data-nofact>75 kPa</span>, both fouled |
+| Design pressure and temperature | Wall thickness and flanges | Set for the mechanical design |
+| Other cases: start-up, upset, turndown | Expansion, metal temperature | None in this example |
+| Tube size, length and material limits | What can be pulled, cleaned and bought | Carbon steel, <span data-nofact>25.4 mm</span> outside, <span data-nofact>2.11 mm</span> wall, up to <span data-nofact>7.3 m</span> long |
+
+The TEMA metric sheet has two pages. The first holds performance and construction. The second holds design, operating and upset cases, metal temperatures, code, TEMA class and materials. Leaving page two blank is a common way to get an exchanger that suits only the normal case.
+
+Which edition applies? TEMA issued its <span data-nofact>2026</span> edition on <span data-nofact>1 August 2026</span>, with a six-month grace period in which work in progress may stay on the <span data-nofact>2024</span> one. In oil and gas, API <span data-nofact>660</span> usually sits on top. Its ninth edition, with a <span data-nofact>2020</span> addendum, was still current when we checked on <span data-nofact>31 December 2026</span>, and a tenth was being drafted. Write the edition on the sheet.
+
+## How does a heat exchanger design calculation work?
+
+A heat exchanger design calculation is a loop. Work out the duty and the mean temperature difference, choose a trial layout, then find how well that layout passes heat. Compare the area it needs with the area it has, and check velocity and pressure drop. Change the layout and repeat until everything fits.
+
+The oil goes through the shell and the cooling water through the tubes, because the water side is the one that needs brushing out. S-<span data-nofact>614</span> also puts corrosive, high-pressure and slurry streams in the tubes, and the stream with the lower allowed pressure drop in the shell. The first layout that fits all the limits has <span data-nofact>476</span> tubes in four passes, <span data-nofact>6.096 m</span> long, on a <span data-nofact>31.75 mm</span> square pitch, in a <span data-nofact>940 mm</span> shell with baffles every <span data-nofact>290 mm</span>.
+
+1. **Duty.** <span data-nofact>27.78 kg/s × 2.2 kJ/kg·K × 45 °C = 2,750 kW</span>. The water needed is <span data-nofact>2,750 ÷ (4.179 × 10) = 65.8 kg/s</span>, or <span data-nofact>239 m³/h</span>.
+2. **Mean temperature difference.** The ends differ by <span data-nofact>48</span> and <span data-nofact>13 °C</span>, so the log mean is <span data-nofact>(48 − 13) ÷ ln(48 ÷ 13) = 26.8 °C</span>.
+3. **Correction for the tube passes.** With R = <span data-nofact>45 ÷ 10 = 4.5</span> and P = <span data-nofact>10 ÷ 58 = 0.172</span>, the factor F for one shell is <span data-nofact>0.872</span>. The useful difference is <span data-nofact>23.4 °C</span>.
+4. **Water side.** With <span data-nofact>119</span> tubes per pass the water runs at <span data-nofact>1.58 m/s</span>. Reynolds number <span data-nofact>48,500</span>, coefficient about <span data-nofact>7,420 W/m²K</span>.
+5. **Oil side, Kern’s method.** Velocity <span data-nofact>0.67 m/s</span>, Reynolds number <span data-nofact>14,200</span>, coefficient about <span data-nofact>865 W/m²K</span>.
+6. **Overall coefficient.** Add the five resistances in the table below and turn the sum over: <span data-nofact>1 ÷ 0.001924 = 520 W/m²K</span>.
+7. **Area.** <span data-nofact>2,750,000 ÷ (520 × 23.37) = 226 m²</span> needed. The layout has <span data-nofact>228 m²</span>, leaving <span data-nofact>0.6%</span> spare.
+8. **Pressure drop.** Water <span data-nofact>50 kPa</span> clean, <span data-nofact>75 kPa</span> with IOGP’s <span data-nofact>1.5</span> allowance for fouled carbon steel tubes. Oil <span data-nofact>38 kPa</span> clean, <span data-nofact>42 kPa</span> with the <span data-nofact>1.1</span> allowance for light fouling. Nozzle losses are left out, and pressure drops are rounded to the nearest kPa.
+
+| Resistance, based on the outside of the tube | m²K/W | Share |
+| --- | --- | --- |
+| Oil film | <span data-nofact>0.001156</span> | <span data-nofact>60%</span> |
+| Oil fouling | <span data-nofact>0.000200</span> | <span data-nofact>10%</span> |
+| Tube wall | <span data-nofact>0.000046</span> | <span data-nofact>2%</span> |
+| Water fouling, <span data-nofact>0.0003</span> moved to the outside | <span data-nofact>0.000360</span> | <span data-nofact>19%</span> |
+| Water film | <span data-nofact>0.000162</span> | <span data-nofact>8%</span> |
+| Total | <span data-nofact>0.001924</span> | |
+
+Read the shares before changing anything. The oil film is <span data-nofact>60%</span> of the problem, so faster water buys little heat transfer. Closer baffles do more, until the oil side runs out of pressure drop. Moving them from <span data-nofact>300</span> to <span data-nofact>200 mm</span> in this shell lifts the oil coefficient by <span data-nofact>25%</span>, but triples its pressure drop to about <span data-nofact>108 kPa</span> clean.
+
+Kern’s method is a first check. It treats the oil as one stream across the tubes, while some of it really leaks around the baffles and the bundle. If the true oil coefficient were <span data-nofact>20%</span> lower than <span data-nofact>865</span>, the area needed would rise from <span data-nofact>226</span> to <span data-nofact>260 m²</span>, far more than the <span data-nofact>0.6%</span> spare. So use these areas to compare choices, not to place an order. The final design is run in thermal design software from the same data sheet, and that run also checks tube vibration and whether the oil inlet needs a plate or rods to shield the tubes.
+
+The other formulas behind these steps, so any figure can be repeated:
+
+- Tube side: Nusselt number = <span data-nofact>0.027</span> × Reynolds^<span data-nofact>0.8</span> × Prandtl^<span data-nofact>0.33</span>, with water at <span data-nofact>993 kg/m³</span>, <span data-nofact>0.685 mPa·s</span> and <span data-nofact>0.63 W/m·K</span>.
+- Shell side: Nusselt number = <span data-nofact>0.36</span> × Reynolds^<span data-nofact>0.55</span> × Prandtl^<span data-nofact>1/3</span>, on an equivalent diameter of <span data-nofact>25.1 mm</span>.
+- Area counts <span data-nofact>5.996 m</span> of each tube, because the tubesheets cover the rest. Tube wall conductivity is <span data-nofact>50 W/m·K</span>.
+- Water pressure drop uses a friction factor of <span data-nofact>0.184</span> ÷ Reynolds^<span data-nofact>0.2</span>, plus four velocity heads for each pass.
+- Oil pressure drop uses a friction factor of <span data-nofact>1.728</span> ÷ Reynolds^<span data-nofact>0.188</span>, times the shell diameter over the equivalent diameter, times the number of baffle spaces, times the velocity head.
+
+## How does the data sheet pick the TEMA type?
+
+The TEMA type is three letters: front end, shell and rear end. Fouling and cleaning decide the two ends, and allowed pressure drop usually decides the shell. IOGP’s specification S-<span data-nofact>614</span> turns this into simple limits, so a filled-in data sheet leads to a type almost by itself, before anyone states a preference.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Decision diagram for the three letters of a TEMA type">
+<svg viewBox="0 0 680 420" width="100%" role="img" aria-labelledby="hx-typ-t hx-typ-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="hx-typ-t">How the data sheet leads to the three TEMA letters</title>
+<desc id="hx-typ-d">Three columns. Front end: if the tubes carry cooling water or a dirty fluid, use type A with a removable cover, otherwise type B, a bonnet. Shell: if the allowed pressure drop is normal, use type E, one pass, and if it is very low use type J, X or H. Rear end: if the shell side is clean and needs no brushing, use a fixed tubesheet. If not, and the tube side is clean, use U-tubes. If neither side is clean, use a floating head, type S, or type T in large shells. The path taken by the example is A, E and S.</desc>
+<defs>
+<marker id="hx-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker>
+</defs>
+<g fill="#0054a2"><rect x="12" y="12" width="190" height="36" rx="6"/><rect x="226" y="12" width="190" height="36" rx="6"/><rect x="440" y="12" width="228" height="36" rx="6"/></g>
+<g text-anchor="middle" fill="#ffffff" font-weight="650"><text x="107" y="35">First letter: front end</text><text x="321" y="35">Second letter: shell</text><text x="554" y="35">Third letter: rear end</text></g>
+<g fill="none" stroke="#33415c" stroke-width="2">
+<path d="M107 48V70" marker-end="url(#hx-ar)"/><path d="M321 48V70" marker-end="url(#hx-ar)"/><path d="M554 48V70" marker-end="url(#hx-ar)"/>
+<path d="M57 126V176" marker-end="url(#hx-ar)"/><path d="M157 126V176" marker-end="url(#hx-ar)"/>
+<path d="M271 126V176" marker-end="url(#hx-ar)"/><path d="M371 126V176" marker-end="url(#hx-ar)"/>
+<path d="M491 126V176" marker-end="url(#hx-ar)"/><path d="M611 126V176" marker-end="url(#hx-ar)"/>
+<path d="M630 232V292" marker-end="url(#hx-ar)"/><path d="M580 232V260H491V292" marker-end="url(#hx-ar)"/>
+</g>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2">
+<rect x="12" y="72" width="190" height="54" rx="6"/><rect x="226" y="72" width="190" height="54" rx="6"/><rect x="440" y="72" width="228" height="54" rx="6"/><rect x="554" y="178" width="114" height="54" rx="6"/>
+</g>
+<g fill="#ffffff" stroke="#33415c" stroke-width="1.5">
+<rect x="110" y="178" width="92" height="54" rx="6"/><rect x="324" y="178" width="92" height="54" rx="6"/><rect x="440" y="178" width="102" height="54" rx="6"/><rect x="440" y="294" width="102" height="54" rx="6"/>
+</g>
+<g fill="#eef3df" stroke="#6f8f1c" stroke-width="3">
+<rect x="12" y="178" width="88" height="54" rx="6"/><rect x="226" y="178" width="88" height="54" rx="6"/><rect x="554" y="294" width="114" height="54" rx="6"/>
+</g>
+<g text-anchor="middle">
+<text x="107" y="95">Cooling water, or dirty</text><text x="107" y="113">fluid, in the tubes?</text>
+<text x="321" y="95">Is the allowed shell</text><text x="321" y="113">pressure drop normal?</text>
+<text x="554" y="95">Shell side clean, with no</text><text x="554" y="113">mechanical cleaning?</text>
+<text x="611" y="201">Tube side</text><text x="611" y="219">clean?</text>
+<g font-weight="650"><text x="56" y="200">A</text><text x="156" y="200">B</text><text x="270" y="200">E</text><text x="370" y="200">J, X or H</text><text x="491" y="200">L, M or N</text><text x="491" y="316">U</text><text x="611" y="316">S</text></g>
+<text x="56" y="219">flat cover</text><text x="156" y="219">bonnet</text><text x="270" y="219">one pass</text><text x="370" y="219">low drop</text><text x="491" y="219">fixed</text><text x="491" y="335">U-tubes</text><text x="611" y="335">floating head</text>
+</g>
+<g font-size="12" fill="#33415c"><text x="64" y="156">Yes</text><text x="164" y="156">No</text><text x="278" y="156">Yes</text><text x="378" y="156">No</text><text x="498" y="156">Yes</text><text x="618" y="156">No</text><text x="535" y="254" text-anchor="middle">Yes</text><text x="637" y="268">No</text></g>
+<rect x="12" y="372" width="18" height="18" rx="4" fill="#eef3df" stroke="#6f8f1c" stroke-width="3"/><text x="40" y="386">The path our oil cooler takes: A, E, S</text>
+</svg>
+</div>
+<figcaption>Drawn from annex D of IOGP S-<span data-nofact>614</span>. It covers the usual choices, not every TEMA letter: kettles, high pressures and thermal expansion need their own look.</figcaption>
+</figure>
+
+Follow the cooler through it:
+
+- **Front end, A.** S-<span data-nofact>614</span> asks for a removable channel cover on all cooling water service, and wherever tube-side fouling is above <span data-nofact>0.00026 m²K/W</span>. Ours is <span data-nofact>0.0003</span>. The tubes can be brushed without breaking the pipework.
+- **Shell, E.** It is the default for most services, and <span data-nofact>42 kPa</span> fouled is within the <span data-nofact>50</span> allowed.
+- **Rear end, S.** Oil fouling of <span data-nofact>0.0002</span> is above the <span data-nofact>0.00018</span> limit for a fixed tubesheet. Water fouling is above the <span data-nofact>0.00026</span> limit for U-tubes. That leaves a floating head. S suits shells up to <span data-nofact>1,200 mm</span>, and T the larger ones. S-<span data-nofact>614</span> also limits type S to design pressures below <span data-nofact>41 bar</span> gauge in the tubes and <span data-nofact>62</span> in the shell.
+- **Square pitch.** A removable bundle with oil fouling above <span data-nofact>0.000176</span> needs straight cleaning lanes between the tubes.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Simplified section through a type AES heat exchanger">
+<svg viewBox="0 0 680 330" width="100%" role="img" aria-labelledby="hx-aes-t hx-aes-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="hx-aes-t">Section through a type AES exchanger</title>
+<desc id="hx-aes-d">A long horizontal shell. On the left is the channel with a flat removable cover. A plate splits the channel in two, so water enters at the bottom, runs through the lower tubes to the right, turns round in the floating head and returns through the upper tubes to leave at the top. Oil enters the shell at the top right and leaves at the bottom left, weaving up and down between baffles. On the right the floating head sits inside a wider shell cover, free to move as the tubes grow.</desc>
+<defs>
+<marker id="hx-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+<marker id="hx-ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6f8f1c"/></marker>
+</defs>
+<g fill="#eef3df" stroke="#33415c" stroke-width="2.5"><rect x="180" y="100" width="330" height="100"/><path d="M510 88H570Q604 88 604 150Q604 212 570 212H510z"/></g>
+<g fill="#eaf2fa" stroke="#33415c" stroke-width="2.5"><rect x="92" y="100" width="80" height="100"/><path d="M528 108H544Q566 112 566 150Q566 188 544 192H528z"/></g>
+<g fill="#33415c"><rect x="78" y="88" width="12" height="124"/><rect x="170" y="88" width="10" height="124"/><rect x="518" y="106" width="10" height="88"/><rect x="504" y="82" width="7" height="136"/></g>
+<path d="M92 150H170" stroke="#33415c" stroke-width="4"/>
+<g stroke="#0054a2" stroke-width="3"><path d="M180 110H518M180 122H518M180 134H518M180 166H518M180 178H518M180 190H518"/></g>
+<g stroke="#33415c" stroke-width="4"><path d="M250 128V200M313 100V172M376 128V200M440 100V172"/></g>
+<g fill="#eaf2fa" stroke="#33415c" stroke-width="2.5"><path d="M120 100V74H144V100M120 200V226H144V200"/></g>
+<g fill="#eef3df" stroke="#33415c" stroke-width="2.5"><path d="M464 100V74H488V100M198 200V226H222V200"/></g>
+<g fill="none" stroke-width="3"><g stroke="#0054a2"><path d="M132 262V212" marker-end="url(#hx-ab)"/><path d="M132 88V44" marker-end="url(#hx-ab)"/></g><g stroke="#6f8f1c"><path d="M476 44V92" marker-end="url(#hx-ag)"/><path d="M210 212V262" marker-end="url(#hx-ag)"/></g></g>
+<g text-anchor="middle"><text x="132" y="34">Water out</text><text x="132" y="282">Water in</text><text x="476" y="34">Oil in</text><text x="224" y="282">Oil out</text>
+<text x="340" y="80">Baffles steer the oil across the tubes</text></g>
+<g font-weight="650" text-anchor="middle"><text x="50" y="312">A: flat cover</text><text x="340" y="312">E: shell with one pass</text><text x="592" y="312">S: floating head</text></g>
+<g stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"><path d="M50 298L82 214M340 298V204M592 298L552 190"/></g>
+</svg>
+</div>
+<figcaption>Simplified, not to scale. Two tube passes are drawn for clarity; the example uses four.</figcaption>
+</figure>
+
+Type S costs more. Mukherjee ranks fixed tubesheets as the cheapest, U-tubes as comparable, and floating heads as the dearest. So the fouling figures are worth an argument. If plant records support <span data-nofact>0.00017</span> on the oil side, and nobody needs to brush the outside of the tubes, a fixed tubesheet comes back into play. The stress from the shell and tubes growing by different amounts must be checked first.
+
+## Which data sheet lines change the size?
+
+Outlet temperatures, fouling and allowed pressure drop change the size most. To show how much, we sized the same cooler again for each change, keeping every other limit: water from <span data-nofact>1.5</span> to <span data-nofact>3.0 m/s</span>, the same tube diameter and pitch, tubes up to <span data-nofact>7.3 m</span>, and F of at least <span data-nofact>0.8</span>. The smallest single shell is reported, or two shells where one is ruled out.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of heat exchanger area after one change to the data sheet">
+<svg viewBox="0 0 680 352" width="100%" role="img" aria-labelledby="hx-bar-t hx-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="hx-bar-t">Area after one change to the data sheet</title>
+<desc id="hx-bar-d">Seven horizontal bars of installed area. The sheet as written needs two hundred and twenty-eight square metres. Smaller: no fouling given, and more water. Larger: ten percent more flow, oil five degrees colder, less water, and fouling doubled, which is the largest. The last three only work if an allowed pressure drop is raised.</desc>
+<path d="M489 20V300" stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"/>
+<g fill="#0054a2"><rect x="230" y="30" width="259" height="24"/><rect x="230" y="68" width="194" height="24"/><rect x="230" y="106" width="218" height="24"/><rect x="230" y="144" width="285" height="24"/></g>
+<g fill="#eef3df" stroke="#6f8f1c" stroke-width="2.5"><rect x="231" y="183" width="286" height="22"/><rect x="231" y="221" width="312" height="22"/><rect x="231" y="259" width="396" height="22"/></g>
+<g text-anchor="end"><text x="222" y="47" font-weight="650">Sheet as written</text><text x="222" y="85">No fouling given</text><text x="222" y="123">Water leaves at 38 °C</text><text x="222" y="161">Oil flow up 10%</text><text x="222" y="199">Oil leaves at 40 °C</text><text x="222" y="237">Water leaves at 45 °C</text><text x="222" y="275">Fouling doubled</text></g>
+<g font-weight="650"><g fill="#ffffff" text-anchor="end"><text x="480" y="47">228 m²</text><text x="415" y="85">171 m²</text><text x="438" y="123">192 m²</text><text x="480" y="161">251 m²</text></g><g text-anchor="end"><text x="480" y="199">253 m², two shells</text><text x="480" y="237">276 m²</text><text x="480" y="275">350 m², one shell</text></g></g>
+<path d="M230 300H660" stroke="#33415c" stroke-width="1.5"/>
+<rect x="230" y="318" width="16" height="16" fill="#0054a2"/><text x="253" y="331">Fits the sheet</text>
+<rect x="375" y="318" width="16" height="16" fill="#eef3df" stroke="#6f8f1c" stroke-width="2.5"/><text x="398" y="331">Needs a higher pressure drop limit</text>
+</svg>
+</div>
+<figcaption>Installed area by the first-check method above. The dashed line marks the cooler as specified.</figcaption>
+</figure>
+
+| One change on the sheet | What happens |
+| --- | --- |
+| No fouling given | <span data-nofact>171 m²</span>, a quarter smaller. If the fouling is real, it runs short of area once the tubes foul |
+| Fouling doubled on both sides | Nothing fits. One shell takes <span data-nofact>350 m²</span>, six passes and <span data-nofact>108 kPa</span> on the water side. Fouling is then <span data-nofact>41%</span> of the resistance. Two shells in series would need about <span data-nofact>253 m²</span>, but break both pressure drop limits |
+| Water leaves at <span data-nofact>38 °C</span>, not <span data-nofact>42</span> | <span data-nofact>192 m²</span>, but <span data-nofact>398 m³/h</span> of water instead of <span data-nofact>239</span> |
+| Water leaves at <span data-nofact>45 °C</span> | <span data-nofact>23%</span> less water, but nothing fits at <span data-nofact>75 kPa</span>. It takes <span data-nofact>276 m²</span>, six passes and <span data-nofact>103 kPa</span> |
+| Oil leaves at <span data-nofact>40 °C</span>, not <span data-nofact>45</span> | F drops to <span data-nofact>0.746</span>, so one shell is ruled out. Two shells, <span data-nofact>253 m²</span> in all, need <span data-nofact>106 kPa</span> on the oil side and <span data-nofact>76 kPa</span> on the water side |
+| Oil flow up <span data-nofact>10%</span> | <span data-nofact>251 m²</span>. Put another <span data-nofact>10%</span> on the area as well, and no single shell fits the limits |
+| Water side allowed <span data-nofact>50 kPa</span>, not <span data-nofact>75</span> | No layout meets it with water at <span data-nofact>1.5 m/s</span>. Two passes in <span data-nofact>230 m²</span> would, at a slow <span data-nofact>0.94 m/s</span>. Four passes reach about <span data-nofact>1.1 m/s</span>, but need <span data-nofact>253 m²</span> |
+
+Three lessons for the person filling in the sheet:
+
+- **Check whether a small change adds a second shell.** Cooling the oil to <span data-nofact>45 °C</span> takes one shell. At <span data-nofact>40 °C</span> it takes two, with twice the nozzles and foundations. Ask whether those five degrees earn their cost.
+- **Give the water side enough pressure drop.** S-<span data-nofact>614</span> multiplies the clean figure by <span data-nofact>1.5</span> for open cooling water in carbon steel tubes. A limit that ignores this forces slow water. The drop has to be in the pump’s sums too, as our article on [pump sizing](/news/pump-sizing-npsh-margin/) shows.
+- **Do not hide margin in the fouling.** S-<span data-nofact>614</span> says large excess area can lead to poor design, control problems and more fouling. It asks for <span data-nofact>100</span> to <span data-nofact>105%</span> of the required area, and a word with the purchaser once fouling passes <span data-nofact>30%</span> of the resistance. How margins pile up is covered in [mechanical engineering and running cost](/news/why-mechanical-engineering-is-essential-for-efficient-industrial-systems/).
+
+## Which design limits can be used for a first check?
+
+These limits suit a first check of a shell and tube exchanger with no boiling or condensing. Most come from annex D of IOGP S-<span data-nofact>614</span>, which is free to download and is guidance, not a requirement. The client’s own specification comes first. Where two sources differ, both are shown.
+
+| Item | Figure | Source |
+| --- | --- | --- |
+| Cooling tower water in carbon steel tubes | <span data-nofact>1.5</span> to <span data-nofact>3.0 m/s</span> | S-<span data-nofact>614</span>, tables D.<span data-nofact>3</span> and D.<span data-nofact>4</span> |
+| Same water in titanium tubes | <span data-nofact>1.5</span> to <span data-nofact>4.9 m/s</span> | S-<span data-nofact>614</span>, tables D.<span data-nofact>3</span> and D.<span data-nofact>4</span> |
+| Lowest speed, other liquids, fouling up to <span data-nofact>0.00026</span> | <span data-nofact>1.0 m/s</span> in tubes, <span data-nofact>0.3</span> across the shell | S-<span data-nofact>614</span>, table D.<span data-nofact>2</span> |
+| Same, fouling <span data-nofact>0.00026</span> to <span data-nofact>0.00052</span> | <span data-nofact>1.8 m/s</span> in tubes, <span data-nofact>0.6</span> across the shell | S-<span data-nofact>614</span>, table D.<span data-nofact>2</span> |
+| Hottest cooling tower water | <span data-nofact>49 °C</span> in bulk, <span data-nofact>60 °C</span> at the tube wall | S-<span data-nofact>614</span>, table D.<span data-nofact>1</span> |
+| Hottest seawater | <span data-nofact>43 °C</span> in bulk, <span data-nofact>54 °C</span> at the tube wall | S-<span data-nofact>614</span>, table D.<span data-nofact>1</span> |
+| Correction factor F | At least <span data-nofact>0.8</span> (S-<span data-nofact>614</span>); above <span data-nofact>0.75</span> (NPTEL) | Both |
+| Reynolds number | Above <span data-nofact>10,000</span> in tubes, <span data-nofact>3,000</span> in the shell | S-<span data-nofact>614</span>, D.<span data-nofact>3.4.8</span> |
+| Pressure drop for liquids, per shell | <span data-nofact>0.5</span> to <span data-nofact>0.7 kg/cm²</span>, about <span data-nofact>49</span> to <span data-nofact>69 kPa</span> | Mukherjee |
+| Baffle spacing | <span data-nofact>0.3</span> to <span data-nofact>0.6</span> of the shell inside diameter | Mukherjee |
+| Baffle cut | <span data-nofact>20</span> to <span data-nofact>35%</span> | Mukherjee |
+| Fouling, cooling tower water | <span data-nofact>0.00017</span> to <span data-nofact>0.0003 m²K/W</span> | NPTEL |
+| Fouling, light hydrocarbons | <span data-nofact>0.0002 m²K/W</span> | NPTEL |
+| Largest removable bundle | <span data-nofact>1,525 mm</span> diameter, <span data-nofact>7,315 mm</span> long, <span data-nofact>18,145 kg</span> | S-<span data-nofact>614</span>, D.<span data-nofact>5.2</span> |
+
+Our cooler passes the ones that apply. Where the oil enters, the clean tube wall touching the water is about <span data-nofact>48 °C</span>, well below <span data-nofact>60 °C</span>. That check matters most when hot oil meets slow water.
+
+## What should be checked when the vendor’s sheet comes back?
+
+Check the vendor’s answer against the lines you filled in, not only against the area. Two offers with the same area can behave very differently, because one may use slow water or a very high pressure drop to get there. Ten minutes with the returned sheet will show which offer rests on what.
+
+1. Duty, flows, temperatures and fouling are exactly yours. Any change is listed as a deviation.
+2. Water velocity is above the minimum, at normal flow as well as rated flow.
+3. Pressure drops are stated for the fouled condition.
+4. Installed area is <span data-nofact>100</span> to <span data-nofact>105%</span> of required, with the clean and fouled coefficients both shown.
+5. The fouling share of the resistance is worked out: <span data-nofact>1</span> minus the fouled coefficient divided by the clean one. Ours is <span data-nofact>1 − 520 ÷ 733 = 29%</span>.
+6. TEMA type, class, code and materials match, and page two of the sheet is filled in.
+7. The tube vibration check is included, with the longest unsupported tube span and the inlet nozzle velocity.
+8. There is clear space to pull the bundle. A <span data-nofact>6 m</span> bundle needs at least its own length in front of the shell.
+
+An old exchanger can be checked the same way before anyone buys a new one. Mukherjee describes a naphtha cooler that was <span data-nofact>21%</span> short of area. The main cause was the baffles: they were too close together, so too much naphtha leaked between them and the shell. At the best spacing, <span data-nofact>190 mm</span> instead of <span data-nofact>140</span>, the shortfall fell to about <span data-nofact>6%</span>.
+
+## Frequently asked questions
+
+### What is a TEMA data sheet?
+
+It is the standard specification sheet for a shell and tube heat exchanger, published by the Tubular Exchanger Manufacturers Association. It lists the flows, temperatures, fouling and pressure drops for each side, then the tubes, shell, materials, nozzles, code and TEMA class. The buyer fills in the duty, and the thermal designer fills in the geometry.
+
+### What does TEMA type AES mean?
+
+The three letters name the front end, the shell and the rear end. A is a channel with a flat cover that comes off, E is a shell with one pass, and S is a floating head held by a split backing ring. The bundle can be pulled out, and both sides of the tubes can be cleaned mechanically.
+
+### What fouling factor should be used for cooling tower water?
+
+Use the figure from the plant’s own experience first. For a first estimate, the NPTEL design course gives <span data-nofact>0.00017</span> to <span data-nofact>0.0003</span> m²K/W for cooling tower water. TEMA publishes its own table of recommended values. State the figure for each side on the data sheet, never as one combined allowance.
+
+### Is thermal design the same as mechanical design?
+
+No. Thermal design finds the area, tube count, passes and baffles that meet the duty within the allowed pressure drops. Mechanical design then sets the thickness of the shell, tubesheets, flanges and nozzles for the design pressure and temperature, under a pressure vessel code. Both work from the same data sheet.
+
+***
+
+Fouling, outlet temperatures and pressure drop are worth settling before the enquiry goes out. Our [mechanical engineering](/services/mechanical-engineering/) service covers <span data-src="S1">shell and tube heat exchangers to TEMA types</span>. To have a data sheet checked, [send it to us](/contact/?discipline=mechanical-engineering#enquiry) with the duty and the plant’s fouling experience.
+
 ## Line sizing: which limit decides the pipe, velocity or pressure drop?
 URL: https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/
 Date: 2026-12-30
@@ -4927,7 +5174,7 @@ Make three checks before the order:
 
 ## Can a bigger heat exchanger foul faster?
 
-Yes. Extra surface at the same allowed pressure drop means more flow area and lower velocity, and most fouling grows as velocity falls. HTRI notes that fouling factors can add as much as <span data-nofact>30%</span> to <span data-nofact>50%</span> to exchanger size, while the values used may have little to do with the real fouling rate.
+Yes. Extra surface at the same allowed pressure drop means more flow area and lower velocity, and most fouling grows as velocity falls. HTRI notes that [fouling factors](/news/heat-exchanger-design-tema-data-sheet/) can add as much as <span data-nofact>30%</span> to <span data-nofact>50%</span> to exchanger size, while the values used may have little to do with the real fouling rate.
 
 Nesta and Bennett compared designs for one refinery exchanger with fouling fluids on both sides. The first allows more pressure drop and keeps the fluid moving. The second uses normal fouling factors and pressure drops.
 
