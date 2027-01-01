@@ -553,6 +553,268 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## Slug catcher design: finger or vessel, and what sets the volume?
+URL: https://www.brillante-engineers.com/news/slug-catcher-design-finger-or-vessel/
+Date: 2027-01-01
+
+A slug catcher is sized by the largest burst of liquid the pipeline can deliver, less what the plant can drain while it arrives. That burst usually comes from a pig, the plug sent through the line to clean it. For the pipeline worked below it is <span data-nofact>623 m³</span> in <span data-nofact>12 minutes</span>. With margin and a working volume, that means <span data-nofact>800 m³</span> of storage. At that size the long pipes of a finger type weigh a little over half as much as the shells of a vessel type.
+
+**Key points**
+
+- Pigging sets the volume in this example: <span data-nofact>800 m³</span> if the pig is launched at steady full flow. Launched after a long low-flow spell, it needs <span data-nofact>1,750 m³</span>.
+- A higher drain rate barely helps with a pig slug. It helps a great deal with a ramp-up.
+- Slope steals storage. At a single <span data-nofact>1%</span> slope, each <span data-nofact>48-inch</span> finger loses the equivalent of <span data-nofact>58 m</span> of pipe.
+- Gas flow sets the least number of fingers. Liquid volume sets their length.
+- The liquid forecast is the weakest number. On one large Norwegian gas line the operator’s estimate in service was <span data-nofact>37</span> to <span data-nofact>63%</span> above the prediction.
+
+## What sets the volume of a slug catcher?
+
+Three events compete, and the largest sets the volume: normal slug flow, a rise in gas flow after a quiet period, and a pig pushing the line’s liquid ahead of it. Work out all three. The answer is the liquid that arrives, less the liquid drained during arrival, plus margin and a working volume.
+
+| Event | What happens | What decides the storage |
+| --- | --- | --- |
+| Slug flow | Waves grow until they fill the pipe and travel as plugs | Slug length, pipe size |
+| Dips and risers | Liquid collects in a low point, then blows through | Line profile; needs a transient model |
+| Ramp-up | Faster gas sweeps out liquid that settled at low flow | Change in liquid content, and the drain rate |
+| Pigging | The pig pushes the liquid ahead of it | Liquid content of the whole line |
+
+The example is a <span data-nofact>24-inch</span> wet gas line, <span data-nofact>60 km</span> long, arriving at <span data-nofact>71 bar</span> absolute and <span data-nofact>30 °C</span>. All inputs are ours:
+
+- Bore <span data-nofact>575 mm</span>, so the line holds <span data-nofact>15,580 m³</span>.
+- Gas <span data-nofact>8.5 million Sm³/d</span> (at <span data-nofact>15 °C</span> and <span data-nofact>1.013 bar</span>), about <span data-nofact>300 MMscfd</span>. With a compressibility factor of <span data-nofact>0.85</span>, that is <span data-nofact>1.26 m³/s</span> at line conditions.
+- Liquid <span data-nofact>1,000 m³/d</span>, or <span data-nofact>42 m³/h</span>. The plant can drain <span data-nofact>100 m³/h</span>.
+- Gas and liquid together move at <span data-nofact>4.88 m/s</span>.
+- The pipeline study gives a liquid content (holdup) of <span data-nofact>4%</span> at full flow and <span data-nofact>9%</span> after a long spell at low flow.
+
+**Case one, slug flow.** The Brill correlation, built on Prudhoe Bay field data, gives a mean slug of <span data-nofact>373 m</span> and a longest slug of <span data-nofact>4.7</span> times that, <span data-nofact>1,755 m</span>. At <span data-nofact>69%</span> liquid this is <span data-nofact>314 m³</span> in <span data-nofact>six minutes</span>. Treat it as a rough figure. The correlation is listed for pipes up to <span data-nofact>16 inches</span>. The Norris correlation, listed up to <span data-nofact>24 inches</span>, gives a mean of about <span data-nofact>200 m</span>, so Brill is on the high side here. A wet gas line may not run in slug flow at all. The flow map comes first, as in our article on [line sizing](/news/line-sizing-velocity-pressure-drop/).
+
+**Case two, ramp-up.** Going from <span data-nofact>9%</span> to <span data-nofact>4%</span> pushes out <span data-nofact>779 m³</span>. If the study says this takes <span data-nofact>10 hours</span>, liquid arrives at <span data-nofact>78 + 42 = 120 m³/h</span>. The plant drains <span data-nofact>100</span>, so <span data-nofact>20 m³/h</span> piles up: <span data-nofact>196 m³</span> in all. This assumes an even rate. If the same liquid came in <span data-nofact>5 hours</span>, storage would rise to about <span data-nofact>490 m³</span>, so ask the study for the curve and not only the total.
+
+**Case three, pigging.**
+
+1. Liquid in the line: <span data-nofact>15,580 × 0.04 = 623 m³</span>.
+2. The pig moves with the gas at <span data-nofact>4.88 m/s</span>. Gregory’s correlation puts the slug ahead of it at <span data-nofact>69%</span> liquid. It was made for ordinary slugs, so the arrival rate is approximate.
+3. Arrival rate: <span data-nofact>0.2597 m² × 4.88 × 0.69 = 0.87 m³/s</span>, which is <span data-nofact>3,140 m³/h</span>, or <span data-nofact>75</span> times the normal liquid flow.
+4. Arrival time: <span data-nofact>623 ÷ 0.873 = 713 s</span>, just under <span data-nofact>12 minutes</span>.
+5. Drained meanwhile: <span data-nofact>100 m³/h × 11.9 minutes = 20 m³</span>.
+6. To store: <span data-nofact>603 m³</span>. With <span data-nofact>25%</span> margin, <span data-nofact>754 m³</span>. Add <span data-nofact>50 m³</span> of working volume, half an hour of drain flow, and call it <span data-nofact>800 m³</span>, about <span data-nofact>5,000 barrels</span>.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Bar chart of slug catcher storage needed for each event">
+<svg viewBox="0 0 680 330" width="100%" role="img" aria-labelledby="sc-bar-t sc-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="sc-bar-t">Storage needed for each event, before margin</title>
+<desc id="sc-bar-d">Six horizontal bars. Slug flow needs three hundred and four cubic metres. Ramp-up needs one hundred and ninety-six, and nothing if the drain rate is half as high again. Pigging at normal flow needs six hundred and three, and five hundred and eighty-four with twice the drain rate. Pigging after a long spell at low flow needs one thousand three hundred and fifty-eight.</desc>
+<g fill="#0054a2"><rect x="250" y="24" width="91" height="26"/><rect x="250" y="66" width="59" height="26"/><rect x="250" y="150" width="181" height="26"/></g>
+<g fill="#eef3df" stroke="#6f8f1c" stroke-width="2.5"><rect x="250" y="108" width="3" height="26"/><rect x="250" y="192" width="175" height="26"/><rect x="250" y="234" width="407" height="26"/></g>
+<g text-anchor="end"><text x="240" y="42">Slug flow</text><text x="240" y="84">Ramp-up</text><text x="240" y="126">Ramp-up, drain half as big again</text><text x="240" y="168" font-weight="650">Pig at full flow</text><text x="240" y="210">Pig, drain twice as big</text><text x="240" y="252">Pig after a low-flow spell</text></g>
+<g font-weight="650"><text x="350" y="42">304 m³</text><text x="318" y="84">196 m³</text><text x="264" y="126">none</text><text x="440" y="168">603 m³</text><text x="435" y="210">584 m³</text><text x="644" y="252" text-anchor="end">1,358 m³</text></g>
+<path d="M250 14V272" stroke="#33415c" stroke-width="1.5"/>
+<rect x="250" y="292" width="16" height="16" fill="#0054a2"/><text x="273" y="305">As specified</text>
+<rect x="390" y="292" width="16" height="16" fill="#eef3df" stroke="#6f8f1c" stroke-width="2.5"/><text x="413" y="305">One input changed</text>
+</svg>
+</div>
+<figcaption>Liquid to store after draining, before margin and working volume. A higher drain rate removes the ramp-up case, if the liquid arrives evenly, but hardly touches the pig.</figcaption>
+</figure>
+
+Two things follow. A pig slug is too quick to drain, so a higher drain rate is not the answer. Storage is, helped by pigging more often, so that less liquid builds up, or by a bypass pig, which lets some gas through and spreads the arrival over a longer time. And the pig after a low-flow spell needs more than twice the storage, so the operating manual matters as much as the steel. Raise the gas flow slowly first, let the liquid drain, then launch the pig. The <span data-nofact>800 m³</span> holds only if that rule is written into the operating procedure and kept. Without it, the same sum gives about <span data-nofact>1,750 m³</span>.
+
+This hand check is on the safe side in one way. It counts all <span data-nofact>623 m³</span>, although some of it leaves the line in the normal way while the pig travels for about <span data-nofact>3.4 hours</span>. At <span data-nofact>42 m³/h</span> that is up to <span data-nofact>142 m³</span>. A transient pipeline model gives the credit properly. Do not take it by hand.
+
+## How far can the liquid forecast be wrong?
+
+Far enough to matter more than the margin. At Ormen Lange in Norway, simulation before start-up predicted <span data-nofact>1,900 m³</span> of liquid in one <span data-nofact>30-inch</span>, <span data-nofact>120 km</span> line. Once it was running, the operator’s own tuned model first put it at <span data-nofact>2,600</span> to <span data-nofact>3,100 m³</span>, which is <span data-nofact>37</span> to <span data-nofact>63%</span> more.
+
+That plant had room to cope: two slug catchers with <span data-nofact>1,500 m³</span> of surge capacity each, and two flowlines that could be run separately. The lesson for a smaller project is to ask the pipeline study for a range, not one figure. In our example, <span data-nofact>6%</span> liquid instead of <span data-nofact>4%</span> adds almost half to the design volume. The <span data-nofact>25%</span> margin does not cover that.
+
+| Liquid content when the pig is launched | To store after draining | Design volume, with <span data-nofact>25%</span> and <span data-nofact>50 m³</span> |
+| --- | --- | --- |
+| <span data-nofact>4%</span>, as forecast | <span data-nofact>603 m³</span> | <span data-nofact>800 m³</span> |
+| <span data-nofact>6%</span>, forecast too low | <span data-nofact>905 m³</span> | <span data-nofact>1,180 m³</span> |
+| <span data-nofact>9%</span>, after a low-flow spell | <span data-nofact>1,358 m³</span> | <span data-nofact>1,750 m³</span> |
+
+## Finger or vessel slug catcher: which one fits?
+
+Choose a vessel for small volumes, short plots and offshore decks. Choose fingers for large volumes, high pressure and sites with a long plot. Published rules put the change at about <span data-nofact>100 m³</span> or at <span data-nofact>1,200</span> to <span data-nofact>1,500 barrels</span>, which is <span data-nofact>190</span> to <span data-nofact>240 m³</span>. Pressure can move it lower.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Side views of a finger-type and a vessel-type slug catcher">
+<svg viewBox="0 0 680 430" width="100%" role="img" aria-labelledby="sc-typ-t sc-typ-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="sc-typ-t">A finger-type and a vessel-type slug catcher, seen from the side</title>
+<desc id="sc-typ-d">Top: one finger of a finger-type slug catcher. The mixture enters on the left. Gas leaves through a riser near the inlet. The pipe then slopes down to the right. The liquid surface is level, so the upper end of the sloping pipe is only partly filled and that space is lost to storage. Liquid leaves at the low end on the right. Bottom: a vessel type, one horizontal drum with an inlet device on the left, a liquid section below, gas above, a mist eliminator and gas outlet on the right, and a liquid outlet at the bottom.</desc>
+<defs>
+<marker id="sc-ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0054a2"/></marker>
+<marker id="sc-ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#6f8f1c"/></marker>
+</defs>
+<text x="16" y="24" font-weight="650" font-size="14">Finger type: one of several parallel pipes</text>
+<path d="M70 92H200L610 150V190L200 132H70z" fill="#ffffff"/>
+<path d="M200 132H483L610 150V190z" fill="#eaf2fa"/>
+<path d="M200 132H483" stroke="#0054a2" stroke-width="2"/>
+<path d="M70 92H200L610 150V190L200 132H70z" fill="none" stroke="#33415c" stroke-width="2.5"/>
+<path d="M150 92V62H172V92" fill="#ffffff" stroke="#33415c" stroke-width="2.5"/>
+<path d="M578 186V214H598V188" fill="#eaf2fa" stroke="#33415c" stroke-width="2.5"/>
+<g fill="none" stroke-width="3"><path d="M20 112H64" stroke="#0054a2" marker-end="url(#sc-ab)"/><path d="M161 84V40" stroke="#6f8f1c" marker-end="url(#sc-ag)"/><path d="M588 206V240" stroke="#0054a2" marker-end="url(#sc-ab)"/></g>
+<text x="16" y="146">Gas and liquid in</text><text x="180" y="56">Gas out</text><text x="570" y="236" text-anchor="end">Liquid out</text>
+<text x="440" y="86" text-anchor="middle">Lost to slope: the liquid surface stays level</text>
+<path d="M400 92L350 124" stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="240" y="186" text-anchor="middle">Stored liquid</text>
+<path d="M284 181L420 148" stroke="#33415c" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M16 262H664" stroke="#33415c" stroke-width="1"/>
+<text x="16" y="290" font-weight="650" font-size="14">Vessel type: one drum</text>
+<path d="M150 322H530Q570 322 570 361Q570 400 530 400H150Q110 400 110 361Q110 322 150 322z" fill="#ffffff"/>
+<path d="M111 354H569Q572 400 530 400H150Q108 400 111 354z" fill="#eaf2fa"/>
+<path d="M111 354H569" stroke="#0054a2" stroke-width="2"/>
+<path d="M150 322H530Q570 322 570 361Q570 400 530 400H150Q110 400 110 361Q110 322 150 322z" fill="none" stroke="#33415c" stroke-width="2.5"/>
+<path d="M142 328V348" stroke="#33415c" stroke-width="5"/>
+<path d="M484 324V352M492 324V352" stroke="#33415c" stroke-width="2"/>
+<path d="M512 322V306H532V322" fill="#ffffff" stroke="#33415c" stroke-width="2.5"/>
+<g fill="none" stroke-width="3"><path d="M56 340H112" stroke="#0054a2" marker-end="url(#sc-ab)"/><path d="M522 318V282" stroke="#6f8f1c" marker-end="url(#sc-ag)"/><path d="M522 400V424" stroke="#0054a2" marker-end="url(#sc-ab)"/></g>
+<text x="16" y="326">Mixture in</text><text x="540" y="296">Gas out</text><text x="540" y="422">Liquid out</text>
+<text x="158" y="343">Inlet device</text><text x="476" y="343" text-anchor="end">Mist eliminator</text><text x="330" y="384" text-anchor="middle">Stored liquid</text>
+</svg>
+</div>
+<figcaption>Simplified, not to scale. The slope is drawn far steeper than the real one so that the lost space can be seen.</figcaption>
+</figure>
+
+| Question | Points to a vessel | Points to fingers |
+| --- | --- | --- |
+| Liquid to store | Below about <span data-nofact>100</span> to <span data-nofact>200 m³</span> | Above about <span data-nofact>200 m³</span> |
+| Plot | Under about <span data-nofact>30 m</span> long, or offshore | Long and narrow |
+| Pressure | Low to moderate | High: small pipe keeps the wall thin |
+| Site welding | Few welders, little time | Many field welds are acceptable |
+| Transport | Road and crane can take the drum | Pipe goes by ordinary truck |
+| Gas quality | Internals inside the drum | Separation by gravity, filters behind |
+| Later growth | Add a second drum | Longer fingers are easy, more gas is hard |
+
+Rules of thumb can be wrong at high pressure. The Margarita gas plant in Bolivia had to store only <span data-nofact>26 m³</span>, which points to a vessel. At <span data-nofact>2,025 psi</span>, about <span data-nofact>140 bar</span>, a vendor’s four short fingers, <span data-nofact>40-inch</span> pipe <span data-nofact>10 m</span> long and <span data-nofact>80 tonnes</span> in all, came out smaller and lighter.
+
+There is also a mix of the two: a drum separates the gas, and sloping pipes below it store the liquid. It suits low gas flow. The weak point is the connection, because the slug must leave the drum as fast as it enters.
+
+## How are the fingers sized?
+
+Gas flow gives the least number of fingers, and liquid volume gives their length. Use the largest actual gas flow, which comes at the lowest pressure and highest temperature. Keep the number even so the flow splits evenly. Then add back the storage lost to slope, which is where quick estimates go wrong.
+
+For our line, using <span data-nofact>48-inch</span> pipe with a <span data-nofact>28.6 mm</span> wall:
+
+1. **Number for gas.** One published method allows <span data-nofact>1 m/s</span> in each finger and adds <span data-nofact>20%</span> for uneven flow. At <span data-nofact>46 bar</span> absolute, the lowest pressure we expect, and <span data-nofact>30 °C</span>, the compressibility factor is about <span data-nofact>0.90</span> and gas flow is <span data-nofact>2.05 m³/s</span>. That gives <span data-nofact>2.05 × 1.2 ÷ 1.060 = 2.3</span>, so four fingers will do.
+2. **Length for liquid.** <span data-nofact>800 ÷ 4 = 200 m³</span> each. Divided by the bore area of <span data-nofact>1.060 m²</span>, this is <span data-nofact>189 m</span>.
+3. **Length lost to slope.** The liquid surface is level, so the top end fills only gradually, over <span data-nofact>1.162 ÷ 0.01 = 116 m</span>. Half of that is lost: <span data-nofact>58 m</span>.
+4. **Total.** <span data-nofact>189 + 58 = 247 m</span> of storage length for each of four fingers, falling <span data-nofact>2.5 m</span> from end to end. The separation section at the inlet comes on top.
+
+This is for one slope from end to end. Many designs use a steeper pipe just after the gas riser. At <span data-nofact>4%</span> there, the loss falls from <span data-nofact>58 m</span> to about <span data-nofact>15 m</span> and each finger to about <span data-nofact>203 m</span>, for a fall of about <span data-nofact>2.9 m</span>.
+
+| Fingers | Length at single <span data-nofact>1%</span> slope, m | Fall, m | Length at single <span data-nofact>2%</span> slope, m | Fall, m |
+| --- | --- | --- | --- | --- |
+| <span data-nofact>4</span> | <span data-nofact>247</span> | <span data-nofact>2.5</span> | <span data-nofact>218</span> | <span data-nofact>4.4</span> |
+| <span data-nofact>6</span> | <span data-nofact>184</span> | <span data-nofact>1.8</span> | <span data-nofact>155</span> | <span data-nofact>3.1</span> |
+| <span data-nofact>8</span> | <span data-nofact>152</span> | <span data-nofact>1.5</span> | <span data-nofact>123</span> | <span data-nofact>2.5</span> |
+| <span data-nofact>12</span> | <span data-nofact>121</span> | <span data-nofact>1.2</span> | <span data-nofact>92</span> | <span data-nofact>1.8</span> |
+
+Going from four fingers to eight does not halve the length, because every finger on a single <span data-nofact>1%</span> slope pays the <span data-nofact>58 m</span> again. Long and few is cheapest when the plot allows it. A steeper slope gives shorter pipes but taller supports.
+
+Even flow between fingers is the other common trap. In one published computer flow study, a large unit missed its <span data-nofact>150 micron</span> droplet target. Flow was uneven between fingers, and gas speed was uneven across the inlet of each one. A modified design met the target. Ask for this check on any unit with many fingers, and have the inlet header and the pipes down to the fingers sized for the slug arrival rate, not for the daily average. Here that is <span data-nofact>0.87 m³/s</span> of liquid at <span data-nofact>71 bar</span>, and about <span data-nofact>1.1 m³/s</span> if the pig is run at <span data-nofact>46 bar</span>.
+
+## Which slug catcher needs less steel?
+
+At <span data-nofact>800 m³</span>, fingers need about <span data-nofact>830 tonnes</span> of pipe and vessels about <span data-nofact>1,510 tonnes</span> of shell. At <span data-nofact>100 m³</span> the order is reversed. In this example the two cross near <span data-nofact>175 m³</span>, which sits within the range of the published rules of thumb. Steel weight is not cost, but it shows why the rule exists.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Chart of steel weight against stored volume for vessels and four fingers">
+<svg viewBox="0 0 680 360" width="100%" role="img" aria-labelledby="sc-wt-t sc-wt-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="sc-wt-t">Steel weight against stored liquid</title>
+<desc id="sc-wt-d">Two lines. The vessel line starts lower, at one hundred and eighty-nine tonnes for one hundred cubic metres, and climbs steeply to one thousand five hundred and ten tonnes for eight hundred. The line for four fingers starts at two hundred and fifty-eight tonnes and climbs slowly to eight hundred and twenty-nine. They cross a little below two hundred cubic metres.</desc>
+<g stroke="#33415c" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"><path d="M80 210H600M80 120H600M80 30H600"/></g>
+<path d="M80 20V300H610" fill="none" stroke="#33415c" stroke-width="1.5"/>
+<path d="M145 266L210 232L340 164L600 28" fill="none" stroke="#6f8f1c" stroke-width="3.5"/>
+<path d="M145 254L210 236L340 208L600 151" fill="none" stroke="#0054a2" stroke-width="3.5"/>
+<g fill="#6f8f1c"><circle cx="145" cy="266" r="4.5"/><circle cx="210" cy="232" r="4.5"/><circle cx="340" cy="164" r="4.5"/><circle cx="600" cy="28" r="4.5"/></g>
+<g fill="#0054a2"><circle cx="145" cy="254" r="4.5"/><circle cx="210" cy="236" r="4.5"/><circle cx="340" cy="208" r="4.5"/><circle cx="600" cy="151" r="4.5"/></g>
+<g text-anchor="end"><text x="72" y="304">0</text><text x="72" y="214">500</text><text x="72" y="124">1,000</text><text x="72" y="34">1,500</text></g>
+<g text-anchor="middle"><text x="145" y="320">100</text><text x="210" y="320">200</text><text x="340" y="320">400</text><text x="600" y="320">800</text><text x="345" y="346">Liquid stored, m³</text></g>
+<text x="88" y="18">Steel, tonnes</text>
+<g font-weight="650"><text x="440" y="84" text-anchor="end">Vessels</text><text x="480" y="232">Four fingers</text></g>
+</svg>
+</div>
+<figcaption>Shell and pipe only, for our example at a design pressure of <span data-nofact>90 bar</span>. Vessel heads, finger headers, supports and the gas separation section are left out.</figcaption>
+</figure>
+
+| Liquid stored | Vessels, <span data-nofact>3.5 m</span> bore | Four <span data-nofact>48-inch</span> fingers |
+| --- | --- | --- |
+| <span data-nofact>100 m³</span> | <span data-nofact>17 m</span> of drum, <span data-nofact>189 t</span> | <span data-nofact>77 m</span> each, <span data-nofact>258 t</span> |
+| <span data-nofact>200 m³</span> | <span data-nofact>35 m</span> of drum, <span data-nofact>378 t</span> | <span data-nofact>105 m</span> each, <span data-nofact>353 t</span> |
+| <span data-nofact>400 m³</span> | <span data-nofact>69 m</span> of drum, <span data-nofact>755 t</span> | <span data-nofact>152 m</span> each, <span data-nofact>512 t</span> |
+| <span data-nofact>800 m³</span> | <span data-nofact>139 m</span> of drum, <span data-nofact>1,510 t</span> | <span data-nofact>247 m</span> each, <span data-nofact>829 t</span> |
+
+The <span data-nofact>800 m³</span> vessel case is really five drums about <span data-nofact>28 m</span> long, each with a wall of <span data-nofact>122 mm</span>. The pipe wall is <span data-nofact>28.6 mm</span>. These figures rest on:
+
+- Vessel: liquid in <span data-nofact>60%</span> of the cross-section, allowable stress <span data-nofact>138 MPa</span> to ASME Section VIII Division <span data-nofact>1</span>, full weld efficiency, <span data-nofact>3 mm</span> corrosion allowance. Wall <span data-nofact>9.0 × 1,750 ÷ (138 − 0.6 × 9.0) = 118.8 mm</span> before the allowance. Division <span data-nofact>2</span> usually allows a thinner wall, which narrows the gap.
+- Fingers: yield strength <span data-nofact>450 MPa</span>, design factor <span data-nofact>0.5</span>, <span data-nofact>3 mm</span> corrosion allowance, <span data-nofact>1%</span> slope. Wall <span data-nofact>9.0 × 1,219 ÷ (2 × 450 × 0.5) = 24.4 mm</span> before the allowance, then the next plate size.
+
+Price per tonne differs too. One United States maker lists vessels at <span data-nofact>$3.50</span> to <span data-nofact>$4.00</span> a pound, line pipe at <span data-nofact>$1.00</span> and extruded headers at <span data-nofact>$7.00</span>. So a tonne of header costs about seven times a tonne of pipe, which is why a few long fingers usually cost less than many short ones.
+
+## Which design code applies?
+
+A vessel follows a pressure vessel code such as ASME Section VIII. A finger type is usually built as pipeline to ASME B<span data-nofact>31.8</span>, if nothing is welded inside the pipes. Inside a plant fence, B<span data-nofact>31.3</span> may apply instead. Settle this with the owner before pricing, because it changes the wall thickness.
+
+- **Design factor.** B<span data-nofact>31.8</span>, as quoted in a <span data-nofact>2017</span> industry talk, gives pipe-built liquid separators, away from compressor stations, a factor of <span data-nofact>0.5</span> in location classes <span data-nofact>1</span> to <span data-nofact>3</span> and <span data-nofact>0.4</span> in class <span data-nofact>4</span>. Check the edition your contract names.
+- **Internals.** Weld anything to the inside of the pipe and that route closes. The unit goes back to Section VIII.
+- **Cost.** One maker puts a finger type built to B<span data-nofact>31.3</span> at <span data-nofact>15</span> to <span data-nofact>25%</span> dearer than one built to B<span data-nofact>31.8</span>.
+- **Slug loads.** The same B<span data-nofact>31.8</span> paragraph asks the designer to cover corrosion and liquid hammer loads. With liquid of <span data-nofact>700 kg/m³</span> and gas of <span data-nofact>60 kg/m³</span>, our pig slug pushes on a <span data-nofact>90°</span> bend with about <span data-nofact>4.4 kN</span>, before any allowance for sudden loading. The inlet pipework needs a stress check with anchors and supports.
+
+## What limits can be used for a first check?
+
+These limits suit a first check before the pipeline study is complete. They come from a mix of journal papers, maker guides and society references, not from one standard. The client’s own specification comes first, and many operators have a detailed one. Where two sources differ, both are shown.
+
+| Item | Figure | Source |
+| --- | --- | --- |
+| Margin on volume | At least <span data-nofact>25%</span> | SPE, pipeline pigging |
+| Margin on receiving length, finger type | <span data-nofact>15%</span> | Kalat Jari and others |
+| Gas speed in each finger | Up to <span data-nofact>1 m/s</span> | Kalat Jari and others |
+| Gas speed in each inlet splitter | Up to <span data-nofact>2 m/s</span> | Kalat Jari and others |
+| Allowance for uneven flow | <span data-nofact>1.2</span> times the average | Kalat Jari and others |
+| Slope, storage section | <span data-nofact>1</span> to <span data-nofact>1.5%</span> | Kalat Jari and others; Taylor Forge uses <span data-nofact>1%</span> and puts some other designs near <span data-nofact>7%</span> |
+| Slope, under the gas riser | <span data-nofact>2.5</span> to about <span data-nofact>5%</span> | Kalat Jari and others |
+| Gas riser load factor | At most <span data-nofact>0.5 m/s</span> | Kalat Jari and others |
+| Droplet size removed | <span data-nofact>150 micron</span> usual, no coarser than <span data-nofact>200</span> | Taylor Forge |
+| Straight pipe before the inlet | <span data-nofact>5</span> pipe diameters | Taylor Forge |
+| Number of fingers | Even; <span data-nofact>2</span>, <span data-nofact>4</span> or <span data-nofact>8</span> split best | Kalat Jari and others; Taylor Forge |
+| Vessel type, largest usual volume | <span data-nofact>100 m³</span> (SPE <span data-nofact>107293</span>); <span data-nofact>190</span> to <span data-nofact>240 m³</span> (Taylor Forge) | As named |
+
+## What should go on the enquiry?
+
+Send the slug, not only the flow. A vendor who receives just daily rates has to guess the volume, and two vendors will guess differently. One page is enough if it holds the figures below, each with the case it comes from and the study that produced it.
+
+1. Design slug volume, its case and its range.
+2. Liquid arrival rate, with the time it lasts.
+3. Drain rate the plant can accept at the same moment.
+4. Gas flow at the lowest pressure and highest temperature.
+5. Design pressure, temperature and the code boundary.
+6. Gas and liquid properties, with water, glycol, sand, carbon dioxide and hydrogen sulphide.
+7. Droplet size to be removed, guaranteed during pigging as well as normal flow.
+8. Plot length and width, and the height available for the slope.
+9. Pigging plan: how often, at what gas flow, and after which conditions.
+
+## Frequently asked questions
+
+### What is a slug catcher?
+
+It is the first equipment at the end of a pipeline that carries gas and liquid together. It separates the two and holds the large bursts of liquid, called slugs, that arrive with the gas. The plant behind it then receives steady gas and a controlled flow of liquid.
+
+### What is the difference between a slug catcher and a separator?
+
+A separator is sized mainly for steady flow, with a few minutes of liquid inside. A slug catcher also has to store a burst that may be hundreds of cubic metres. A vessel-type slug catcher is in effect a separator with a very large liquid section.
+
+### When is a finger-type slug catcher better than a vessel?
+
+Usually when the liquid to store is above roughly <span data-nofact>100</span> to <span data-nofact>240</span> m³ and there is a long plot. Published rules of thumb put the change at different points in that range. High pressure moves it lower, and a short plot or an offshore deck moves it back towards a vessel.
+
+### How much margin should a slug catcher have?
+
+The pipeline pigging guide of the Society of Petroleum Engineers asks for at least <span data-nofact>25%</span> on volume. The larger risk is the liquid forecast itself, so size for the high end of the pipeline study’s range as well.
+
+***
+
+The type of slug catcher is easy to choose once the volume is settled. Our [process engineering](/services/process-engineering/) team can check that volume before the enquiry goes out. [Send us](/contact/?discipline=process-engineering#enquiry) the pipeline study summary, the drain rate and the plot size.
+
 ## Heat exchanger design: which data sheet lines decide the size and the TEMA type?
 URL: https://www.brillante-engineers.com/news/heat-exchanger-design-tema-data-sheet/
 Date: 2026-12-31
@@ -981,7 +1243,7 @@ Three things to check before the size is final:
 
 ## How is a two-phase line sized?
 
-A two-phase line is sized to stay inside a window. Too fast, and ρv² shakes the pipe and wears it. Too slow, and the liquid collects and moves in slugs. The mixture is treated as one fluid with an average density for the first estimate, then the flow pattern is checked at the highest and lowest flows.
+A two-phase line is sized to stay inside a window. Too fast, and ρv² shakes the pipe and wears it. Too slow, and the liquid collects and moves in [slugs](/news/slug-catcher-design-finger-or-vessel/). The mixture is treated as one fluid with an average density for the first estimate, then the flow pattern is checked at the highest and lowest flows.
 
 ADNOC’s window for the first estimate is <span data-nofact>10 to 23 m/s</span>, with ρv² from <span data-nofact>5,000</span> to <span data-nofact>10,000</span> and ρv³ from <span data-nofact>100,000</span> to <span data-nofact>150,000 kg/s³</span>. Take the <span data-nofact>41 bar</span> gas line above and add <span data-nofact>40 m³/h</span> of oil at <span data-nofact>800 kg/m³</span>. The oil is only <span data-nofact>5%</span> of the volume, but it raises the average density from <span data-nofact>26.8</span> to <span data-nofact>66 kg/m³</span>.
 
@@ -991,7 +1253,7 @@ ADNOC’s window for the first estimate is <span data-nofact>10 to 23 m/s</span>
 | <span data-nofact>6 inch</span> | <span data-nofact>11.7 m/s</span> | <span data-nofact>9,092</span> | <span data-nofact>5.9 m/s</span> | <span data-nofact>2,273</span> | Passes full, too slow at half |
 | <span data-nofact>8 inch</span> | <span data-nofact>6.8 m/s</span> | <span data-nofact>3,032</span> | <span data-nofact>3.4 m/s</span> | <span data-nofact>758</span> | Too slow |
 
-The <span data-nofact>6 inch</span> line is right at full flow, where its ρv³ is about <span data-nofact>106,700</span>. Yet at half flow it drops out of the window. That does not prove it will slug. It means the flow pattern at half flow must be checked on a flow map, such as Mandhane or Taitel and Dukler for near-horizontal pipe, with a separate map for vertical runs, and the separator, supports and controls designed for slugs if they form. What causes slugs in well flowlines is covered in our article on [well manifolds](/news/well-manifolds-flowlines-multi-well-pads/).
+The <span data-nofact>6 inch</span> line is right at full flow, where its ρv³ is about <span data-nofact>106,700</span>. Yet at half flow it drops out of the window. That does not prove it will slug. It means the flow pattern at half flow must be checked on a flow map, such as Mandhane or Taitel and Dukler for near-horizontal pipe, with a separate map for vertical runs, and the separator, supports and controls designed for slugs if they form. What causes slugs in well flowlines is covered in our article on well manifolds.
 
 ### What does the erosional velocity really limit?
 
