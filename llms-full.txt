@@ -7,7 +7,7 @@ Disciplines: Process Engineering, Piping Engineering, Mechanical and Static Equi
 ## Process Engineering
 URL: https://www.brillante-engineers.com/services/process-engineering/
 
-Brillante Engineers designs and optimises processes for oil and gas production facilities, refineries and chemical plants. Our process engineers take a project from concept selection and FEED through simulation, P&IDs and equipment sizing to field engineering, in line with international codes and standards and the client's specifications.
+Brillante Engineers provides process engineering services for oil and gas production facilities, refineries and chemical plants, from new designs to process optimisation. Our process engineers take a project from concept selection and FEED through simulation, P&IDs and equipment sizing to field engineering, in line with international codes and standards and the client's specifications.
 
 - Studies and FEED: Concept selection, feasibility studies, FEED preparation and FEED verification.
 - Simulation and balances: Process simulation in Aspen HYSYS, heat and material balances and process data sheets.
@@ -56,7 +56,7 @@ Points a check covers:
 - P&IDs, data sheets and hydraulic calculations carry the same figures.
 - The HAZOP is held on complete P&IDs, and each action is closed on the drawing.
 
-Q: What process design services does Brillante Engineers offer?
+Q: What process engineering services does Brillante Engineers offer?
 A: We provide end to end process engineering including concept selection, FEED preparation, process simulation, heat and material balances, PFDs, P&IDs and equipment sizing.
 
 Q: How do you ensure efficiency and safety in process design?
@@ -68,7 +68,7 @@ A: Yes. Our team supports the full lifecycle, including specification of rotary 
 ## Piping Engineering
 URL: https://www.brillante-engineers.com/services/piping-engineering/
 
-Brillante Engineers designs piping systems for process plants, from the plot plan and conceptual layouts to isometrics, stress analysis and as-built drawings. Our piping engineers work to international piping codes and standards and the client's specifications, with 3D models that support construction and operation.
+Brillante Engineers provides piping engineering services for process plants, from the plot plan and conceptual layouts to isometrics, stress analysis and as-built drawings. Our piping engineers work to international piping codes and standards and the client's specifications, with 3D models that support construction and operation.
 
 - Layout and plot plans: Plot plans, conceptual layouts, piping plans and information drawings.
 - Stress and supports: Mechanical analysis in CAESAR II and design of pipe supports.
@@ -133,7 +133,7 @@ A: Yes. We support a project from conceptual design and material specifications 
 ## Mechanical and Static Equipment
 URL: https://www.brillante-engineers.com/services/mechanical-engineering/
 
-Brillante Engineers designs static equipment for refineries, petrochemical plants and processing facilities, including pressure vessels, columns, drums, heat exchangers and storage tanks. Each design follows international codes and standards, from specification and detailed design to vendor coordination, field engineering and as-built documentation.
+Brillante Engineers provides mechanical engineering services for refineries, petrochemical plants and processing facilities. We design static equipment, including pressure vessels, columns, drums, heat exchangers and storage tanks. Each design follows international codes and standards, from specification and detailed design to vendor coordination, field engineering and as-built documentation.
 
 - Pressure equipment: Pressure vessels, drums, columns and separators, designed with PV Elite.
 - Heat exchangers: Shell and tube heat exchangers to TEMA types.
@@ -174,7 +174,7 @@ Points a check covers:
 - Every software warning has a written answer.
 - Vendor drawings are compared with the calculation and the specification before fabrication starts.
 
-Q: What static equipment engineering services does Brillante Engineers provide?
+Q: What mechanical engineering services does Brillante Engineers provide?
 A: We provide complete solutions for pressure vessels, storage tanks, columns, drums, heat exchangers and other critical static equipment, from design to field engineering and as-built documentation.
 
 Q: How do you ensure safety and compliance in your designs?
@@ -186,7 +186,7 @@ A: Yes. Our services cover specification, detailed design, vendor coordination, 
 ## Pipeline Engineering
 URL: https://www.brillante-engineers.com/services/pipeline-engineering/
 
-Brillante Engineers designs pipelines for oil and gas projects, from network hydraulics to pipeline design and field engineering. Our pipeline work includes wellheads and flowlines and oil trunk lines, carried out with the process and piping teams to international codes and standards.
+Brillante Engineers provides pipeline engineering services for oil and gas projects, from network hydraulics to pipeline design and field engineering. Our pipeline work includes wellheads and flowlines and oil trunk lines, carried out with the process and piping teams to international codes and standards.
 
 - Network hydraulics: Pipeline and piping network analysis and hydraulic calculations by the process team.
 - Pipeline design: Pipeline design within the piping discipline, from route to material specification.
@@ -226,7 +226,7 @@ Points a check covers:
 - The elevation profile in the hydraulic model matches the route survey.
 - The test pressure suits both the highest and the lowest point of each test section.
 
-Q: Does Brillante Engineers design pipelines?
+Q: Does Brillante Engineers provide pipeline engineering services?
 A: Yes. Pipeline is one of the engineering disciplines Brillante Engineers covers, alongside process, piping, mechanical, electrical, instrumentation and control, and civil and structure.
 
 Q: Which pipeline projects has Brillante Engineers worked on?
@@ -238,7 +238,7 @@ A: Yes. Brillante Engineers provides field engineering services as well as desig
 ## Electrical Engineering
 URL: https://www.brillante-engineers.com/services/electrical-engineering/
 
-Brillante Engineers designs electrical systems for oil and gas, petrochemical and power facilities, from high voltage distribution and substations to lighting, earthing, lightning and cathodic protection. Our electrical engineers design to international standards with a focus on safety, reliability, quality and sustainability.
+Brillante Engineers provides electrical engineering services for oil and gas, petrochemical and power facilities, from high voltage distribution and substations to lighting, earthing, lightning and cathodic protection. Our electrical engineers design to international standards with a focus on safety, reliability, quality and sustainability.
 
 - Power systems: Single line diagrams, schematics, substation design, load analysis and system studies.
 - Safety systems: Hazardous area classification, fire alarm and detection, grounding and lightning protection.
@@ -299,7 +299,7 @@ A: Yes. We support system studies, equipment sizing, material requisitions, vend
 ## Instrumentation and Controls
 URL: https://www.brillante-engineers.com/services/instrumentation-control-engineering/
 
-Brillante Engineers designs the monitoring, measuring and control systems of oil and gas, refining and chemical plants. From control philosophy to FAT, SAT and field engineering, our instrumentation engineers deliver process control and safety systems to international standards.
+Brillante Engineers provides instrumentation and control engineering services for oil and gas, refining and chemical plants, including the design of monitoring, measuring and control systems. From control philosophy to FAT, SAT and field engineering, our instrumentation engineers deliver process control and safety systems to international standards.
 
 - Control and safety systems: Process control system design, emergency shutdown, fire and gas systems, PLC, SCADA and modulating systems.
 - Field instrumentation: Field instruments, control valves, analysers, instrument data sheets and hook-up drawings.
@@ -368,7 +368,7 @@ A: Yes. We support detailed design, vendor document review, inspections, field e
 ## Civil and Structure
 URL: https://www.brillante-engineers.com/services/civil-structural-engineering/
 
-Brillante Engineers carries out analysis, calculations and detailed design for civil and structural works in industrial plants, from site development and foundations to pipe racks, flare stacks and plant buildings. Designs comply with international codes, and architectural design is handled with our associates.
+Brillante Engineers provides civil and structural engineering services for industrial plants: analysis, calculations and detailed design, from site development and foundations to pipe racks, flare stacks and plant buildings. Designs comply with international codes, and architectural design is handled with our associates.
 
 - Site and infrastructure: Site development and grading, roads and paving, storm and sanitary sewers, culverts and perimeter fencing.
 - Foundations: Shallow and deep foundations, including dynamic foundation analysis for rotary equipment.
@@ -431,7 +431,7 @@ A: Yes. Our work includes dynamic foundation analysis, elevated structures, flar
 ## 3D Modelling
 URL: https://www.brillante-engineers.com/services/3d-modelling/
 
-Brillante Engineers builds 3D plant models in E3D, SP3D, CADWorx and AutoCAD Plant 3D for oil and gas, petrochemical and power projects. The models carry the work of every discipline, so layouts, clashes and drawings come from one source that is compatible with the client's systems.
+Brillante Engineers provides 3D plant modelling services in E3D, SP3D, CADWorx and AutoCAD Plant 3D for oil and gas, petrochemical and power projects. The models carry the work of every discipline, so layouts, clashes and drawings come from one source that is compatible with the client's systems.
 
 - Plant design software: E3D, SP3D, CADWorx and AutoCAD Plant 3D, with PDMS and PDS.
 - Multi-discipline models: Process, piping, mechanical, electrical, instrumentation and structural items in one model.

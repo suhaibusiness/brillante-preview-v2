@@ -15,14 +15,14 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## Services
 
 - [Services](https://www.brillante-engineers.com/services/): The nine engineering disciplines, project support, procurement support and quality.
-- [Process Engineering](https://www.brillante-engineers.com/services/process-engineering/): Process design from concept selection and FEED to simulation, heat and material balances, PFDs, P&IDs, flare network analysis and field engineering.
-- [Piping Engineering](https://www.brillante-engineers.com/services/piping-engineering/): Piping engineering from plot plans and conceptual layouts to isometrics, CAESAR II stress analysis, pipe supports, 3D models and as-built drawings.
-- [Mechanical and Static Equipment](https://www.brillante-engineers.com/services/mechanical-engineering/): Design of pressure vessels, drums, columns, TEMA heat exchangers and storage tanks, with technical specifications, field engineering and as-built records.
-- [Pipeline Engineering](https://www.brillante-engineers.com/services/pipeline-engineering/): Pipeline engineering for oil and gas projects, including pipeline design, network hydraulics, flowlines and trunk lines, alongside the piping team.
-- [Electrical Engineering](https://www.brillante-engineers.com/services/electrical-engineering/): Electrical design for plants, from hazardous area classification, single line diagrams and substations to lighting, earthing and cathodic protection.
-- [Instrumentation and Controls](https://www.brillante-engineers.com/services/instrumentation-control-engineering/): Instrumentation and control design: process control, ESD and fire and gas systems, PLC and SCADA, field instruments, control rooms and FAT and SAT.
-- [Civil and Structure](https://www.brillante-engineers.com/services/civil-structural-engineering/): Civil and structural design for industrial plants: site grading, foundations, steel and concrete structures, pipe racks, tank dikes and flare stacks.
-- [3D Modelling](https://www.brillante-engineers.com/services/3d-modelling/): 3D plant modelling in E3D, SP3D, CADWorx and AutoCAD Plant 3D, plus point cloud models, for oil and gas, petrochemical and power facilities.
+- [Process Engineering](https://www.brillante-engineers.com/services/process-engineering/): Process engineering services from concept selection and FEED to simulation, heat and material balances, PFDs, P&IDs, flare networks and field engineering.
+- [Piping Engineering](https://www.brillante-engineers.com/services/piping-engineering/): Piping engineering services, from plot plans and conceptual layouts to isometrics, CAESAR II stress analysis, pipe supports, 3D models and as-built drawings.
+- [Mechanical and Static Equipment](https://www.brillante-engineers.com/services/mechanical-engineering/): Mechanical engineering services: design of pressure vessels, drums, columns, TEMA heat exchangers and storage tanks, from specification to as-built records.
+- [Pipeline Engineering](https://www.brillante-engineers.com/services/pipeline-engineering/): Pipeline engineering services for oil and gas projects: pipeline design, network hydraulics, flowlines and trunk lines, alongside the piping team.
+- [Electrical Engineering](https://www.brillante-engineers.com/services/electrical-engineering/): Electrical engineering services for plants: hazardous area classification, single line diagrams, substations, lighting, earthing and cathodic protection.
+- [Instrumentation and Controls](https://www.brillante-engineers.com/services/instrumentation-control-engineering/): Instrumentation and control engineering services: process control, ESD and fire and gas systems, PLC and SCADA, field instruments, control rooms, FAT and SAT.
+- [Civil and Structure](https://www.brillante-engineers.com/services/civil-structural-engineering/): Civil and structural engineering services for plants: site grading, foundations, steel and concrete structures, pipe racks, tank dikes and flare stacks.
+- [3D Modelling](https://www.brillante-engineers.com/services/3d-modelling/): 3D plant modelling services in E3D, SP3D, CADWorx and AutoCAD Plant 3D, with point cloud models, for oil and gas, petrochemical and power facilities.
 - [EPC Proposal Support](https://www.brillante-engineers.com/services/epc-proposal-support/): Pre-bid engineering for EPC contractors: ITB review, FEED verification, simulations, P&IDs, vendor quotes, bid evaluation, cost estimates and compilation.
 
 ## Projects
