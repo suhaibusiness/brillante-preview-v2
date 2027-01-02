@@ -553,6 +553,254 @@ URL: https://www.brillante-engineers.com/projects/
 - Wellheads and Flowlines: Engineering for wellheads and the flowlines that carry production to the processing facilities.
 - Oil Trunk Lines: Engineering for oil trunk lines connecting production areas.
 
+## How to choose oil and gas engineering consultants: a scoring sheet and ten questions
+URL: https://www.brillante-engineers.com/news/how-to-choose-oil-and-gas-engineering-consultants/
+Date: 2027-01-02
+
+Choose oil and gas engineering consultants by scoring the named team, the written scope and the checking method before you open the price. The fee is a small part of the project. The mistakes it prevents, or lets through, are not. This guide gives you a scoring sheet to copy, the proof to ask for, and a worked comparison of three offers.
+
+**Key points**
+
+- Score the people who will do your work, not the company brochure. World Bank rules normally give the firm’s own experience at most <span data-nofact>10%</span> of the technical score.
+- Fix the weights and the pass mark before any offer arrives.
+- Keep the price sealed until the technical scores are written down.
+- Ask for a sample calculation with its checking record. It shows more than a certificate.
+- Start with one small package before you hand over the whole scope.
+
+## What do oil and gas engineering consultants do, and which kind do you need?
+
+They design what a contractor will buy and build, or they advise on a decision before design starts. The two jobs need different firms. Decide first whether you want an answer, such as a study, or a package, such as drawings and data sheets for one unit, then shortlist only firms that produce that.
+
+| What you need | Firm to look for | What you should receive |
+|---|---|---|
+| A decision: is the change worth making? | A process or study team | A report with options, costs and a recommendation |
+| A defined design to price | A firm with every discipline the job touches | A FEED package |
+| Documents to buy and build from | A design office with piping, mechanical, civil, electrical and instrument teams | Issued-for-construction drawings, data sheets and calculations |
+| Answers about the reservoir or the well | A subsurface consultant, not a plant design firm | Reserves, well design or production forecasts |
+
+If you are between the second and third rows, read [FEED or detailed engineering](/news/feed-or-detailed-engineering/) first. Sending the wrong stage out to quote is a common reason why offers cannot be compared.
+
+## How do you shortlist engineering consultants?
+
+Write a one-page brief, drop every firm that fails a must-have check, and ask at least three of the rest for an offer. The Alberta engineering regulator, APEGA, suggests at least three for a medium-sized project. World Bank rules normally ask for five to eight on projects the bank funds. Must-have checks are yes or no. They earn no points.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Flow chart of choosing an engineering consultant">
+<svg viewBox="0 0 680 640" width="100%" role="img" aria-labelledby="cec-flow-t cec-flow-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cec-flow-t">Steps for choosing an engineering consultant</title>
+<desc id="cec-flow-d">A top to bottom flow chart. Write the brief and fix the weights, then make a long list. A decision asks whether the firm passes every must-have check; if no, it is dropped and told why. If yes, score the written offer with the price sealed, then meet the named team and call references. A second decision asks whether the score reaches the pass mark; if no, the price is returned unopened. If yes, open the prices and combine the scores, then agree the scope and start with one small package.</desc>
+<defs><marker id="cec-flow-ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#33415c"/></marker></defs>
+<g fill="#eaf2fa" stroke="#0054a2" stroke-width="2"><rect x="70" y="16" width="280" height="44" rx="6"/><rect x="70" y="88" width="280" height="44" rx="6"/><rect x="70" y="262" width="280" height="44" rx="6"/><rect x="70" y="334" width="280" height="44" rx="6"/><rect x="70" y="508" width="280" height="44" rx="6"/></g>
+<g fill="#ffffff" stroke="#33415c" stroke-width="1.5"><rect x="460" y="173" width="200" height="44" rx="6"/><rect x="460" y="419" width="200" height="44" rx="6"/></g>
+<rect x="70" y="580" width="280" height="44" rx="6" fill="#0054a2" stroke="#0054a2" stroke-width="2"/>
+<g fill="#ffffff" stroke="#6f8f1c" stroke-width="2"><path d="M210 156L330 195L210 234L90 195z"/><path d="M210 402L330 441L210 480L90 441z"/></g>
+<g fill="none" stroke="#33415c" stroke-width="1.5" marker-end="url(#cec-flow-ar)"><path d="M210 60V86"/><path d="M210 132V154"/><path d="M210 234V260"/><path d="M210 306V332"/><path d="M210 378V400"/><path d="M210 480V506"/><path d="M210 552V578"/><path d="M330 195H458"/><path d="M330 441H458"/></g>
+<g text-anchor="middle"><text x="210" y="34">Write the brief, fix the weights</text><text x="210" y="51">and the pass mark</text><text x="210" y="106">Long list: firms that produce</text><text x="210" y="123">the package you need</text><text x="210" y="191">Passes every</text><text x="210" y="207">must-have?</text><text x="210" y="280">Score the written offer,</text><text x="210" y="297">price still sealed</text><text x="210" y="352">Meet the named team,</text><text x="210" y="369">call the references</text><text x="210" y="437">Score reaches</text><text x="210" y="453">the pass mark?</text><text x="210" y="526">Open the prices,</text><text x="210" y="543">combine the scores</text><text x="210" y="598" fill="#ffffff">Agree the scope, start with</text><text x="210" y="615" fill="#ffffff">one small package</text><text x="560" y="191">Drop the firm</text><text x="560" y="208">and tell it why</text><text x="560" y="437">Return the price</text><text x="560" y="454">unopened</text></g>
+<g font-size="12" fill="#33415c"><text x="342" y="187">No</text><text x="218" y="252">Yes</text><text x="342" y="433">No</text><text x="218" y="498">Yes</text></g>
+</svg>
+</div>
+<figcaption>The price stays sealed until the technical score is written down. Once people have seen a low price, they tend to find reasons to like the offer that came with it.</figcaption>
+</figure>
+
+Must-have checks for a plant design job:
+
+- **Right to practise.** The firm, the engineer who signs, or both hold whatever registration the law of the plant’s location requires.
+- **Disciplines.** Every discipline in your scope is in the firm, or its partner is named in the offer.
+- **Software.** It can hand over native files in the version you use, not only PDFs.
+- **Independence.** It has no stake in the equipment or contractor it may recommend.
+- **Insurance and confidentiality.** Cover suits the job, and a non-disclosure agreement can be signed before you send drawings.
+
+## What should the scoring sheet hold?
+
+Five lines are enough: the named team, the approach and scope, the checking method, tools and files, and the firm’s similar work. The team carries the most weight. The sheet below stays inside the World Bank’s ranges for consulting work: <span data-nofact>30</span> to <span data-nofact>60%</span> for key staff, <span data-nofact>20</span> to <span data-nofact>50%</span> for method, and no more than <span data-nofact>10%</span> for the firm.
+
+| Criterion | Weight | Proof to ask for | What a five looks like |
+|---|---|---|---|
+| Named team | <span data-nofact>45</span> | CVs, roles, hours each person gives to your job | Each lead has done this type of unit, in this role, and is free on your dates |
+| Approach and scope | <span data-nofact>25</span> | Deliverables list, assumptions, exclusions, schedule, how HAZOP actions are closed | The offer names your real risks, safety included, and asks sharp questions |
+| Checking method | <span data-nofact>15</span> | One past calculation with its check record, client name removed | A second engineer checked it, and the comments and fixes can be seen |
+| Tools and files | <span data-nofact>5</span> | Software list with versions, a sample native file | Opens in your system with no conversion |
+| Firm’s similar work | <span data-nofact>10</span> | Three jobs like yours, with a person to call | Same kind of plant, same stage, client answers the phone |
+| **Total** | <span data-nofact>100</span> | | |
+
+Rate each line from one to five, divide by five and multiply by the weight. Two people should score alone, then compare. The lender’s rules put the usual pass mark between <span data-nofact>70</span> and <span data-nofact>85</span> out of <span data-nofact>100</span>.
+
+Approach, checking and tools together count as method: <span data-nofact>45</span>. These weights are ours, not the bank’s, so move them to suit the job. In a running plant, give more to the team’s site experience. On a routine package, price can count for more.
+
+The published ranges, for anyone who has to defend the sheet in a tender file:
+
+| Item | Published figure | Source |
+|---|---|---|
+| Key staff, share of technical score | <span data-nofact>30</span> to <span data-nofact>60%</span> | World Bank |
+| Method and work plan | <span data-nofact>20</span> to <span data-nofact>50%</span> | World Bank |
+| Firm’s own experience | <span data-nofact>0</span> to <span data-nofact>10%</span> | World Bank |
+| Same three items in a full proposal | <span data-nofact>50</span> to <span data-nofact>70%</span>, <span data-nofact>20</span> to <span data-nofact>40%</span>, <span data-nofact>10</span> to <span data-nofact>20%</span> | Asian Development Bank, out of <span data-nofact>1,000</span> points |
+| Pass mark | <span data-nofact>70</span> to <span data-nofact>85%</span> | World Bank |
+| Quality to price, complex work | <span data-nofact>90</span> to <span data-nofact>10</span> | World Bank |
+| Quality to price, moderate work | <span data-nofact>70</span> to <span data-nofact>80</span> against <span data-nofact>30</span> to <span data-nofact>20</span> | World Bank |
+| Quality to price, routine work | <span data-nofact>50</span> to <span data-nofact>60</span> against <span data-nofact>50</span> to <span data-nofact>40</span> | World Bank |
+| Firms on the shortlist | <span data-nofact>5</span> to <span data-nofact>8</span> | World Bank |
+| Firms on the shortlist, medium-sized project | At least <span data-nofact>3</span> | APEGA |
+
+## How much should price count?
+
+For complex design, <span data-nofact>10</span> to <span data-nofact>20%</span> of the total score. For routine work, up to half. The split can decide the winner, so agree it before the offers arrive. In the example below, the same three offers give a different winner once price counts for more than about <span data-nofact>42%</span>.
+
+These three offers are made up to show the sum. Firm A is well known and cheapest, but offers a less experienced team. Firm B costs <span data-nofact>30%</span> more and names a strong team. Firm C sits between them.
+
+| What is scored | Firm A | Firm B | Firm C |
+|---|---|---|---|
+| Named team, out of <span data-nofact>45</span> | <span data-nofact>27</span> | <span data-nofact>45</span> | <span data-nofact>36</span> |
+| Approach and scope, out of <span data-nofact>25</span> | <span data-nofact>20</span> | <span data-nofact>20</span> | <span data-nofact>20</span> |
+| Checking method, out of <span data-nofact>15</span> | <span data-nofact>9</span> | <span data-nofact>12</span> | <span data-nofact>9</span> |
+| Tools and files, out of <span data-nofact>5</span> | <span data-nofact>5</span> | <span data-nofact>5</span> | <span data-nofact>4</span> |
+| Firm’s similar work, out of <span data-nofact>10</span> | <span data-nofact>10</span> | <span data-nofact>6</span> | <span data-nofact>8</span> |
+| **Technical score** | <span data-nofact>71</span> | <span data-nofact>88</span> | <span data-nofact>77</span> |
+| Price, cheapest = <span data-nofact>100</span> | <span data-nofact>100</span> | <span data-nofact>130</span> | <span data-nofact>115</span> |
+| **Price score** | <span data-nofact>100</span> | <span data-nofact>76.9</span> | <span data-nofact>87.0</span> |
+
+The example assumes a pass mark of <span data-nofact>70</span>. At <span data-nofact>75</span>, Firm A would be out before its price was opened.
+
+The price score is the lowest price divided by the firm’s price, times <span data-nofact>100</span>. The total is the technical score times its weight, plus the price score times its weight. For Firm B at <span data-nofact>80</span> to <span data-nofact>20</span>: <span data-nofact>88 × 0.8 + 76.9 × 0.2 = 85.8</span>.
+
+<figure class="flow">
+<div class="flow__scroll" tabindex="0" role="region" aria-label="Column chart of total scores for three firms at four weightings">
+<svg viewBox="0 0 680 350" width="100%" role="img" aria-labelledby="cec-bar-t cec-bar-d" font-family="inherit" font-size="13" fill="#0b1b33">
+<title id="cec-bar-t">Total score of three offers as price counts for more</title>
+<desc id="cec-bar-d">Groups of three columns. Price 10 percent: Firm A 73.9, Firm B 86.9, Firm C 78.0. Price 20 percent: Firm A 76.8, Firm B 85.8, Firm C 79.0. Price 40 percent: Firm A 82.6, Firm B 83.6, Firm C 81.0. Price 50 percent: Firm A 85.5, Firm B 82.5, Firm C 82.0.</desc>
+<rect x="40" y="98" width="36" height="192" fill="#33415c" stroke="#33415c" stroke-width="2"/><text x="58" y="91" text-anchor="middle">73.9</text>
+<rect x="84" y="64" width="36" height="226" fill="#0054a2" stroke="#0054a2" stroke-width="2"/><text x="102" y="57" text-anchor="middle" font-weight="700">86.9</text>
+<rect x="128" y="87" width="36" height="203" fill="#ffffff" stroke="#6f8f1c" stroke-width="2"/><text x="146" y="80" text-anchor="middle">78.0</text>
+<text x="102" y="310" text-anchor="middle" font-weight="650">Price 10%</text>
+<rect x="200" y="90" width="36" height="200" fill="#33415c" stroke="#33415c" stroke-width="2"/><text x="218" y="83" text-anchor="middle">76.8</text>
+<rect x="244" y="67" width="36" height="223" fill="#0054a2" stroke="#0054a2" stroke-width="2"/><text x="262" y="60" text-anchor="middle" font-weight="700">85.8</text>
+<rect x="288" y="85" width="36" height="205" fill="#ffffff" stroke="#6f8f1c" stroke-width="2"/><text x="306" y="78" text-anchor="middle">79.0</text>
+<text x="262" y="310" text-anchor="middle" font-weight="650">Price 20%</text>
+<rect x="360" y="75" width="36" height="215" fill="#33415c" stroke="#33415c" stroke-width="2"/><text x="378" y="68" text-anchor="middle">82.6</text>
+<rect x="404" y="73" width="36" height="217" fill="#0054a2" stroke="#0054a2" stroke-width="2"/><text x="422" y="66" text-anchor="middle" font-weight="700">83.6</text>
+<rect x="448" y="79" width="36" height="211" fill="#ffffff" stroke="#6f8f1c" stroke-width="2"/><text x="466" y="72" text-anchor="middle">81.0</text>
+<text x="422" y="310" text-anchor="middle" font-weight="650">Price 40%</text>
+<rect x="520" y="68" width="36" height="222" fill="#33415c" stroke="#33415c" stroke-width="2"/><text x="538" y="61" text-anchor="middle" font-weight="700">85.5</text>
+<rect x="564" y="76" width="36" height="214" fill="#0054a2" stroke="#0054a2" stroke-width="2"/><text x="582" y="69" text-anchor="middle">82.5</text>
+<rect x="608" y="77" width="36" height="213" fill="#ffffff" stroke="#6f8f1c" stroke-width="2"/><text x="626" y="70" text-anchor="middle">82.0</text>
+<text x="582" y="310" text-anchor="middle" font-weight="650">Price 50%</text>
+<path d="M30 290H660" stroke="#33415c" stroke-width="1.5"/>
+<rect x="180" y="326" width="16" height="16" fill="#33415c" stroke="#33415c" stroke-width="2"/><text x="203" y="339">Firm A</text>
+<rect x="300" y="326" width="16" height="16" fill="#0054a2" stroke="#0054a2" stroke-width="2"/><text x="323" y="339">Firm B</text>
+<rect x="420" y="326" width="16" height="16" fill="#ffffff" stroke="#6f8f1c" stroke-width="2"/><text x="443" y="339">Firm C</text>
+</svg>
+</div>
+<figcaption>Same three offers, four ways to weigh price. Firm B leads until price counts for about <span data-nofact>42%</span>. Beyond that the cheapest offer wins, although its team scored lowest.</figcaption>
+</figure>
+
+There is another route. APEGA recommends ranking firms on qualifications alone, then settling the scope and the fee with the first choice, and moving to the second if you cannot agree. It suits work that is hard to define at the start.
+
+Whichever route you take, settle these before you choose and sign:
+
+- **Fee basis.** A lump sum suits a fixed scope. Payment by the hour with a ceiling suits a scope that is still moving, if you agree how the ceiling changes when the scope does.
+- **Payment.** Tie payments to documents issued, not to months passed.
+- **Files and liability.** Say who owns the native files, and what the limit of liability is. Take legal advice on both.
+- **Your own time.** When you compare prices, add the cost of the hours your engineers will spend on reviews.
+
+## Is a better engineering consultant worth a higher fee?
+
+Often yes, because design mistakes are paid for at construction prices. The Construction Industry Institute studied nine fast-track industrial projects. Rework, repair and replacement took <span data-nofact>12.4%</span> of the installed cost on average, and design changes, errors and omissions made up <span data-nofact>79%</span> of that. Together that is close to a tenth of the project.
+
+Put that beside the fee. Suppose the design fee is <span data-nofact>10%</span> of the project cost. A <span data-nofact>30%</span> dearer firm then adds <span data-nofact>3%</span> to the project. It pays for itself if it avoids about a third of the design-related rework in that study.
+
+Two cautions. The study was published in <span data-nofact>1987</span>, and some of those design changes may have come from owners, not designers, so no consultant can remove them all. And a high fee proves nothing by itself. That is why the checking method has its own line on the sheet.
+
+A later study of <span data-nofact>68</span> projects by the research arm of the American engineering firms’ association points the same way. Engineering firms put the projects forward themselves. Where firms were picked on qualifications first, cost grew by <span data-nofact>3%</span> on average, against <span data-nofact>6%</span> nationally. Nearly all those projects had public owners, and the association’s members gain from the result, so treat it as a sign, not proof.
+
+## What should you ask on the first call?
+
+Ask about your job, not about the company. A good consultant answers the first two questions with details of your plant and has questions of its own. Use the same ten with every firm, and write the answers down, so that the calls can be scored like the offers.
+
+1. Which part of our scope worries you most, and why?
+2. What do you need from us before you can give a firm price?
+3. Who will lead each discipline, and what share of their week do we get?
+4. Which of them has done this type of unit before, and in what role?
+5. What will be done by a partner or a freelancer?
+6. Who checks a calculation, and can we see one with its comments?
+7. What is not included in your price?
+8. How do you price a change, and who must approve it first?
+9. What happens if a lead engineer leaves in the middle of the job?
+10. Which past client can we call about a job like this one?
+
+Question six is the strongest test. The American nuclear regulator requires a design to be checked by someone other than the person who made it, though that person may work in the same company. The same rule is sensible for a pressure vessel or a pipe rack. A firm that works this way can show you the record in a day.
+
+## Which warning signs should stop you?
+
+Stop when the offer could have been sent to anyone. An offer with no questions, no exclusions and no names means the scope has not been read, and the gaps come back later as change orders. One sign is a reason to ask. Two or more are a reason to move on.
+
+| Warning sign | What it often means | What to ask |
+|---|---|---|
+| Lead engineers “to be confirmed” | The team will be found after you sign | Names and CVs, with your consent needed for any swap |
+| Fixed price with no questions | The scope was guessed | The assumptions list behind the price |
+| Price far below the others | Something is left out | Deliverables and hours, line by line |
+| No sample of checked work | Checking is not recorded | A calculation with its check sheet |
+| A certificate, but no scope on it | It may not cover engineering design | The certificate number, then look it up |
+| Only logos as references | The firm had a small part, or none | A named person and the firm’s exact role |
+
+On certificates: the International Organization for Standardization issues none itself. Independent bodies do. It points buyers to a database, IAF CertSearch, where an accredited certificate can be looked up. Check that it is active and that its scope names engineering design. If it is not there, ask the body that issued it.
+
+## What should you send to get a firm quote?
+
+Send what the designer would otherwise have to guess. Every gap turns into a margin, an exclusion or a later change order, and two firms will guess differently, so their prices cannot be compared. One page and a folder of files is enough for most packages. Mark anything you do not have as missing.
+
+- What the job must achieve, in one sentence, with the capacity or duty.
+- Where the plant is, and whether it is new or running.
+- The stage: study, FEED or detailed engineering.
+- The deliverables you expect, by discipline.
+- Process data: flows, pressures, temperatures and compositions, with the range.
+- Existing drawings, P&IDs, plot plan, scans or models, with their dates.
+- The codes and the client standards that apply, with revisions.
+- File formats, software versions and document numbering.
+- Dates: offer, first issue, final issue, and any shutdown.
+- Who reviews the documents, and how many days they take.
+- How offers will be scored, with the weights.
+
+## How do you judge the work once it starts?
+
+Judge it on a small first package, before the large scope is signed. Pick one that touches real risk, such as the line list and stress check for one tie-in. Give it a fixed price and a date. You learn how the firm asks, checks and corrects, and you can still leave.
+
+Look at four things when it comes back:
+
+- **Traceable inputs.** Each figure in a calculation names the document it came from.
+- **Visible checking.** Made by, checked by and approved by are different people, with dates.
+- **Open points.** What is not yet known is listed as a hold, not hidden.
+- **Closed comments.** Each of your comments has a written answer.
+
+If the firm is in another country, the review route matters as much as the design. Our guide to [working with a Lahore design office from the Gulf](/news/working-with-lahore-design-office-from-gulf/) covers working hours, templates and query registers.
+
+## Why consider Brillante Engineers?
+
+Two risks on this page are gaps between disciplines and unchecked work, so test us on those. Brillante Engineers has <span data-src="S2">process, piping, mechanical, pipeline, electrical, instrumentation, civil and structural engineering and 3D modelling</span> in one company, so a change to a line can be checked against the steel and the cable route without going to a second firm. <span data-src="S1">Every design and document is checked against the applicable codes, standards and client requirements.</span> Our major projects include <span data-src="S2">a 70 MMSCFD Amine Sweetening Unit and 20 x 100 MMSCFD Gas Dehydration Units</span>.
+
+Put the ten questions above to us as well. Start with our [process engineering services](/services/process-engineering/), or [send us your scope](/contact/?discipline=process-engineering#enquiry).
+
+## Frequently asked questions
+
+### What do oil and gas engineering consultants do?
+
+They turn a need, such as more gas throughput or a replacement vessel, into checked calculations, data sheets, drawings and models that a contractor can buy and build from. Some advise only. Others produce the full design. Ask which of the two you are being offered.
+
+### How many engineering firms should I invite to quote?
+
+At least three that have passed the must-have checks. The Alberta engineering regulator suggests at least three for a medium-sized project, and World Bank rules normally ask for five to eight on the projects it funds. More offers than you can read properly add work, not choice.
+
+### Should I choose the cheapest engineering consultant?
+
+Only when the work is routine and every offer covers the same scope. For complex work the World Bank gives quality up to <span data-nofact>90%</span> of the score and price <span data-nofact>10%</span>. The saving on a low fee can be lost in rework on site.
+
+### How do I check an engineering firm’s references?
+
+Call a client whose job was like yours. Ask which engineers did the work, what had to be corrected after issue, how late comments were closed, and whether the client would use the same team again. Then ask if that team is on your job.
+
+***
+
+Before you shortlist anyone, write the one-page brief. If you would like a second pair of eyes on it, our [process engineering](/services/process-engineering/) team can tell you [what is still missing for a firm price](/contact/?discipline=process-engineering#enquiry).
+
 ## Slug catcher design: finger or vessel, and what sets the volume?
 URL: https://www.brillante-engineers.com/news/slug-catcher-design-finger-or-vessel/
 Date: 2027-01-01
@@ -2412,7 +2660,7 @@ The register should show document number, revision, status and date for every is
 
 A Lahore office is one or two hours ahead of the Gulf, shares four or five working days a week with its clients there, and covers most of their working day. Brillante Engineers has offices in <span data-src="S1">Lahore and Karachi</span> and lists <span data-src="S2">clients in the Middle East, Europe and North America</span>.
 
-The work goes smoothly when the kickoff meeting settles the standards list, the shared calendar, the Ramadan and Eid plan, the deliverable templates and the query process. For tender work on a short clock, see [EPC proposal engineering](/news/epc-proposal-engineering-win-bids/).
+The work goes smoothly when the kickoff meeting settles the standards list, the shared calendar, the Ramadan and Eid plan, the deliverable templates and the query process. For tender work on a short clock, see [EPC proposal engineering](/news/epc-proposal-engineering-win-bids/). If you are still comparing firms, start with [how to choose oil and gas engineering consultants](/news/how-to-choose-oil-and-gas-engineering-consultants/).
 
 ## Frequently asked questions
 
@@ -4987,6 +5235,28 @@ The package should prove the train holds its dew point in summer, at full rate, 
 Ask for the dew point depression calculation at design and turndown, the hydrate check for low dew point specifications, the lean TEG purity with and without stripping gas, the circulation rate in gallons per pound of water, the reboiler duty and fuel use, the tray count with the efficiency used, the contactor diameter check, the flash tank residence time and the BTEX estimate at the still vent.
 
 These calculations are [process engineering](/services/process-engineering/) work, done during FEED and detailed design.
+
+## What should you send to get a firm quote for a TEG unit?
+
+Send the gas, the limits and the site. A designer who has to guess the hottest inlet temperature or the outlet dew point will add margin to the price, and two firms will guess differently. One page and the latest gas analysis are enough to start. Mark what you do not have.
+
+- Gas rate at design and turndown, and the number of trains.
+- Inlet pressure and temperature, with the summer maximum temperature and the lowest pressure.
+- Gas analysis, including hydrogen sulphide, carbon dioxide and aromatics.
+- The water dew point or water content the sales contract asks for, and at what pressure.
+- What is upstream: separator, compressor or amine unit.
+- Emission limits for the still vent, and the fuel gas you have.
+- Plot space, and any existing drawings or 3D model.
+- Codes and client standards, with revisions.
+- The stage you want priced: study, FEED or detailed engineering.
+
+Judge the answers by what they ask back. A sound offer names the lean glycol purity it assumes, the case that sets it and what is left out.
+
+## Why consider Brillante Engineers for gas dehydration?
+
+A TEG train goes wrong where disciplines meet: the purity is a process choice, the contactor is a pressure vessel, and the fire tube needs room to come out. Brillante Engineers covers <span data-src="S2">process, mechanical and piping engineering and 3D modelling</span> in one company, and lists <span data-src="S2">Aspen HYSYS, PV Elite and CAESAR II</span> among its software. Its major projects include <span data-src="S2">20 x 100 MMSCFD Gas Dehydration Units</span>. <span data-src="S1">Every design and document is checked against the applicable codes, standards and client requirements.</span>
+
+See our [process engineering services](/services/process-engineering/), or [send us the list above](/contact/?discipline=process-engineering#enquiry).
 
 ## Frequently asked questions
 

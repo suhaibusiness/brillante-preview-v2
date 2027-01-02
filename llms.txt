@@ -32,6 +32,7 @@ Contact: info@brillante-engineers.com, Lahore Office +92 42 35313338, Karachi Of
 ## News
 
 - [News and engineering notes](https://www.brillante-engineers.com/news/): Technical notes from the design office.
+- [How to choose oil and gas engineering consultants: a scoring sheet and ten questions](https://www.brillante-engineers.com/news/how-to-choose-oil-and-gas-engineering-consultants/): How to choose oil and gas engineering consultants: a scoring sheet, the proof to ask for, warning signs, first-call questions and how to weigh price.
 - [Slug catcher design: finger or vessel, and what sets the volume?](https://www.brillante-engineers.com/news/slug-catcher-design-finger-or-vessel/): Slug catcher design worked on one wet gas pipeline: the pigging, ramp-up and slug flow volumes compared, then finger and vessel types sized for the same duty.
 - [Heat exchanger design: which data sheet lines decide the size and the TEMA type?](https://www.brillante-engineers.com/news/heat-exchanger-design-tema-data-sheet/): Heat exchanger design worked from the data sheet: one oil cooler sized step by step, then one line changed at a time to show what moves the area and TEMA type.
 - [Line sizing: which limit decides the pipe, velocity or pressure drop?](https://www.brillante-engineers.com/news/line-sizing-velocity-pressure-drop/): Line sizing worked for liquid, gas and two-phase pipe: which limit decides each size, why velocity alone misleads, and what the erosional C factor really means.
